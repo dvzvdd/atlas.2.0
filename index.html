@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f6f7f9">
+<title>Atlas — Espaço de estudos</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar">
+    <a class="brand" href="#" id="go-home"><span class="brand-symbol">a.</span><span>atlas<small>ESPAÇO DE ESTUDOS</small></span></a>
+    <div class="side-caption">MENU</div>
+    <button class="side-link selected" id="home-link"><span class="side-icon">⌂</span> Visão geral</button>
+    <button class="side-link" id="errors-link"><span class="side-icon">!</span> Meus erros <span class="nav-error-count" id="nav-error-count">0</span></button>
+    <div class="side-caption subjects-caption">SUAS MATÉRIAS</div>
+    <nav id="subject-nav" class="subject-nav"></nav>
+    <div class="sidebar-bottom">
+      <div class="save-indicator"><span class="save-dot"></span><div><b>Progresso salvo</b><small>Neste navegador</small></div></div>
+      <button class="side-link utility-link" id="backup-export"><span class="side-icon">↧</span> Exportar backup</button>
+      <label class="side-link utility-link import-link"><span class="side-icon">↥</span> Importar backup<input id="backup-import" type="file" accept="application/json"></label>
+      <button class="side-link utility-link danger-text" id="reset-open"><span class="side-icon">↻</span> Zerar progresso</button>
+    </div>
+  </aside>
+
+  <main class="main">
+    <header class="topbar">
+      <div class="mobile-brand"><span class="brand-symbol">a.</span> atlas</div>
+      <div class="top-context"><span class="top-kicker">SEU AMBIENTE</span><span class="top-title" id="top-title">Visão geral</span></div>
+      <div class="top-actions"><span class="local-status"><i></i> SALVO AUTOMATICAMENTE</span><div class="user-avatar">E</div></div>
+    </header>
+
+    <section id="dashboard" class="page">
+      <div class="intro">
+        <div>
+          <div class="eyebrow">APRENDIZADO COM INTENÇÃO</div>
+          <h1>Um passo de cada vez.<br><span>Uma matéria por vez.</span></h1>
+          <p>Escolha o que estudar, pratique e acompanhe sua evolução com clareza.</p>
+        </div>
+        <div class="intro-note"><span class="note-line"></span><span>CONSTÂNCIA<br>SUPERA PRESSA</span></div>
+      </div>
+
+      <div class="overview-grid">
+        <article class="overview-card main-metric">
+          <div class="metric-label">SEU APROVEITAMENTO</div>
+          <div class="metric-value" id="global-accuracy">—<small>%</small></div>
+          <div class="metric-description" id="global-description">Responda às primeiras questões para começar a medir seu desempenho.</div>
+          <div class="progress-track"><span id="global-progress"></span></div>
+        </article>
+        <article class="overview-card">
+          <div class="metric-label">QUESTÕES RESPONDIDAS</div>
+          <div class="metric-value" id="global-answered">0<small> / 400</small></div>
+          <div class="metric-description">Seu histórico de prática</div>
+        </article>
+        <article class="overview-card">
+          <div class="metric-label">ACERTOS</div>
+          <div class="metric-value" id="global-correct">0</div>
+          <div class="metric-description">Respostas corretas registradas</div>
+        </article>
+      </div>
+
+      <div class="section-head">
+        <div><div class="eyebrow">BIBLIOTECA</div><h2>Escolha uma matéria</h2><p>400 questões distribuídas em quatro áreas.</p></div>
+      </div>
+      <div class="subject-grid" id="subject-grid"></div>
+
+      <section class="recommendation-section">
+        <div class="section-head compact">
+          <div><div class="eyebrow">LEITURA DO SEU DESEMPENHO</div><h2>Onde concentrar seus estudos</h2><p>O Atlas destaca os pontos que merecem mais atenção.</p></div>
+        </div>
+        <div class="analysis-grid" id="analysis-grid"></div>
+      </section>
+    </section>
+
+    <section id="errors-page" class="page hidden">
+      <div class="section-head errors-page-head">
+        <div><div class="eyebrow">REVISÃO INTELIGENTE</div><h2>Meus erros</h2><p>Veja as questões que você errou, organizadas por matéria.</p></div>
+        <span class="errors-total" id="errors-total">0 erros</span>
+      </div>
+      <div class="error-filters" id="error-filters"></div>
+      <div class="errors-list" id="errors-list"></div>
+    </section>
+
+    <section id="study-page" class="page hidden">
+      <div class="study-top">
+        <button class="back-link" id="back-home">← Visão geral</button>
+        <div class="study-course" id="study-course">MATÉRIA</div>
+      </div>
+      <div class="study-intro">
+        <div><div class="eyebrow" id="study-eyebrow">ESTUDO</div><h1 id="study-name">Matéria</h1><p id="study-desc">Pratique no seu ritmo. Seu progresso fica salvo.</p></div>
+        <div class="subject-completion"><strong id="completion-value">0%</strong><span>concluído</span></div>
+      </div>
+      <div class="study-layout">
+        <aside class="question-index">
+          <div class="index-heading"><b>QUESTÕES</b><span id="index-count">0 / 100</span></div>
+          <div id="question-index-list" class="index-grid"></div>
+          <div class="index-legend"><span><i class="legend-done"></i>Respondida</span><span><i class="legend-current"></i>Atual</span></div>
+        </aside>
+        <article class="exercise">
+          <div class="exercise-meta"><span id="module-label" class="module-label">MÓDULO</span><span id="question-label">QUESTÃO 01</span></div>
+          <h2 id="question-heading"></h2>
+          <div id="question-prompt" class="question-prompt"></div>
+          <div id="answer-list" class="answer-list"></div>
+          <div id="answer-feedback" class="answer-feedback hidden"></div>
+          <div class="exercise-footer">
+            <span id="save-message">Sua resposta será salva automaticamente.</span>
+            <div class="exercise-actions"><button class="button-quiet hidden" id="retry-button">Refazer questão</button><button class="button-primary" id="continue-button" disabled>Próxima questão <span>→</span></button></div>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+</div>
+
+<div class="toast" id="toast"></div>
+<div class="modal-backdrop hidden" id="reset-modal">
+  <div class="modal">
+    <div class="modal-mark">↻</div><h2>Recomeçar do zero?</h2>
+    <p>Isso apagará todas as respostas e estatísticas salvas neste navegador. As questões permanecerão disponíveis.</p>
+    <div class="modal-actions"><button class="button-quiet" id="reset-cancel">Cancelar</button><button class="button-danger" id="reset-confirm">Apagar progresso</button></div>
+  </div>
+</div>
+<script src="app.js"></script>
+</body></html>

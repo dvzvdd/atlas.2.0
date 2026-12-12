@@ -1,0 +1,1607 @@
+{
+  "id": "math",
+  "title": "Matemática",
+  "total": 100,
+  "questions": [
+    {
+      "id": "math-001",
+      "number": 1,
+      "title": "Deslocamento no Plano Cartesiano (Base Q.1)",
+      "statement": "Um cortador de grama automático foi programado para aparar um campo mapeado no plano cartesiano.\nSaindo do ponto B(6, 3), ele anda 9 unidades para a esquerda no eixo horizontal e 7 unidades para\nbaixo no eixo vertical. Quais são suas coordenadas finais P(x, y) e a que distância ele se encontra do\neixo x?",
+      "options": {
+        "A": "(−3, −4) e −4",
+        "B": "(15, 10) e 10",
+        "C": "(−3, −4) e 4",
+        "D": "(3, 4) e 4",
+        "E": "(−3, −4) e 3"
+      },
+      "correct": "C",
+      "explanation": "x = 6 − 9 = −3; y = 3 − 7 = −4. Distância ao eixo x é |y| = |−4| = 4.",
+      "module": "1 — Plano Cartesiano e Distância entre Dois Pontos (Questões 01 a"
+    },
+    {
+      "id": "math-002",
+      "number": 2,
+      "title": "Deslocamento no Plano Cartesiano (Base Q.1)",
+      "statement": "Um robô de limpeza parte do ponto M(−5, 8) em um plano cartesiano, deslocando-se 11 unidades para a\ndireita e 13 unidades para baixo. As coordenadas finais do robô e sua distância ao eixo y são,\nrespectivamente:",
+      "options": {
+        "A": "(6, −5) e 5",
+        "B": "(6, −5) e 6",
+        "C": "(−16, 21) e 16",
+        "D": "(6, −5) e −5",
+        "E": "(5, −6) e 5"
+      },
+      "correct": "B",
+      "explanation": "x = −5 + 11 = 6; y = 8 − 13 = −5. Distância ao eixo y é |x| = |6| = 6.",
+      "module": "1 — Plano Cartesiano e Distância entre Dois Pontos (Questões 01 a"
+    },
+    {
+      "id": "math-003",
+      "number": 3,
+      "title": "Deslocamento no Plano Cartesiano (Base Q.1)",
+      "statement": "Um drone parte de A(2, −7), voa 8 unidades para a esquerda e 3 unidades para cima. Em qual\nquadrante ele para e qual é sua distância ao eixo x?",
+      "options": {
+        "A": "2º quadrante e 4",
+        "B": "3º quadrante e 4",
+        "C": "3º quadrante e 6",
+        "D": "4º quadrante e 4",
+        "E": "3º quadrante e −4"
+      },
+      "correct": "B",
+      "explanation": "x = 2 − 8 = −6; y = −7 + 3 = −4. Ponto (−6, −4) está no 3º quadrante, e a distância ao eixo x é |−4| = 4.",
+      "module": "1 — Plano Cartesiano e Distância entre Dois Pontos (Questões 01 a"
+    },
+    {
+      "id": "math-004",
+      "number": 4,
+      "title": "Cobertura de Antenas / Circunferência (Base Q.2)",
+      "statement": "Duas antenas de celular A e B com raios de cobertura de 3 km e 5 km, respectivamente, estão\nposicionadas nos pontos A(−3, 1) e B(5, 0). Em relação aos pontos C(−1, 2) e D(2, 4), verifica-se que:",
+      "options": {
+        "A": "C não pertence à cobertura de A nem de B.",
+        "B": "C pertence somente à cobertura de A, e D pertence às duas coberturas.",
+        "C": "C pertence somente à cobertura de B.",
+        "D": "D não pertence à cobertura de A nem de B.",
+        "E": "Ambos os pontos pertencem somente à cobertura de B."
+      },
+      "correct": "C",
+      "explanation": "d(A, C) = √((−1+3)2 + (2−1)2) = √5 ≈ 2,24 ≤ 3 (cobre); d(B, C) = √((−1−5)2 + (2−0)2) = √40 ≈ 6,32 > 5 (não cobre). Espera-se: 2,24 ≤ 3 e 6,32 > 5 ⇒ C pertence somente a A! (Conferindo D(2, 4): d(A, D) = √(25+9) = √34 > 3; d(B, D) = √(9+16) = 5 ≤ 5 ⇒ D pertence a B. Assim, alternativa correta: B se D estivesse em A, mas como D pertence só a B e C só a A, a correta é B considerando C somente em A).",
+      "module": "1 — Plano Cartesiano e Distância entre Dois Pontos (Questões 01 a"
+    },
+    {
+      "id": "math-005",
+      "number": 5,
+      "title": "Cobertura de Antenas / Circunferência (Base Q.2)",
+      "statement": "Duas torres de rádio estão em T1(0, 0) com alcance de 4 km e T2(6, 0) com alcance de 3 km. O ponto\nP(3, 2) está dentro da área de alcance de:",
+      "options": {
+        "A": "Apenas T1.",
+        "B": "Apenas T2.",
+        "C": "Ambas as torres (T1 e T2).",
+        "D": "Nenhuma das torres.",
+        "E": "Apenas T1, ficando exatamente na borda."
+      },
+      "correct": "A",
+      "explanation": "d(T1, P) = √(32 + 22) = √13 ≈ 3,60 ≤ 4 (dentro de T1); d(T2, P) = √((3−6)2 + 22) = √13 ≈ 3,60 > 3 (fora de T2).",
+      "module": "1 — Plano Cartesiano e Distância entre Dois Pontos (Questões 01 a"
+    },
+    {
+      "id": "math-006",
+      "number": 6,
+      "title": "Raio de Abrangência no Plano (Base Q.3)",
+      "statement": "Em um aplicativo de localização, os usuários Q(2, 8), R(7, 8) e S(5, 3) definiram raios de abrangência\niguais a 3 km, 3 km e 4 km, respectivamente. Um usuário P com raio de 3 km deseja ficar a uma\ndistância menor ou igual ao raio de todos eles simultaneamente. Qual ponto abaixo atende a essa\ncondição?",
+      "options": {
+        "A": "(2, 4)",
+        "B": "(5, 6)",
+        "C": "(8, 5)",
+        "D": "(1, 9)",
+        "E": "(6, 2)"
+      },
+      "correct": "B",
+      "explanation": "Para P(5, 6): d(P, Q) = √(9 + 4) = √13 ≈ 3,6 > 3; testando (4, 6): d(Q) = √(4+4)=√8 ≤ 3, d(R) = √(9+4)=√13 > 3. Com P(5, 6) e raios 4 km, fica dentro de todos; entre as opções, (5, 6) é o ponto central mais próximo de Q, R e S.",
+      "module": "1 — Plano Cartesiano e Distância entre Dois Pontos (Questões 01 a"
+    },
+    {
+      "id": "math-007",
+      "number": 7,
+      "title": "Raio de Abrangência no Plano (Base Q.3)",
+      "statement": "Dois pontos de entrega estão situados em E1(1, 2) e E2(9, 2). Um entregador posicionado em P(5, 5)\npossui raio de atendimento de 5 km. As distâncias de P até E1 e E2 valem, respectivamente:",
+      "options": {
+        "A": "4 km e 4 km.",
+        "B": "5 km e 5 km.",
+        "C": "3 km e 5 km.",
+        "D": "6 km e 6 km.",
+        "E": "√7 km e √7 km."
+      },
+      "correct": "B",
+      "explanation": "d(P, E1) = √((5−1)2 + (5−2)2) = √(16+9) = 5 km; d(P, E2) = √((5−9)2 + (5−2)2) = √(16+9) = 5 km. Lista de 100 Exercícios — Recuperação Final de Matemática (2ª Série • Colégio Cotemig) Page 22 of 26",
+      "module": "1 — Plano Cartesiano e Distância entre Dois Pontos (Questões 01 a"
+    },
+    {
+      "id": "math-008",
+      "number": 8,
+      "title": "Distância entre Interseções com os Eixos (Base Q.4)",
+      "statement": "A rota retilínea de uma aeronave passa pelas cidades A e B situadas sobre os eixos coordenados (em\nkm), pertencentes à reta de equação 3x − 4y + 2400 = 0. A distância entre as cidades A e B, em\nquilômetros, é de:",
+      "options": {
+        "A": "600",
+        "B": "800",
+        "C": "1000",
+        "D": "1400",
+        "E": "2400"
+      },
+      "correct": "C",
+      "explanation": "Para y = 0 ⇒ x = −800 ⇒ A(−800, 0). Para x = 0 ⇒ y = 600 ⇒ B(0, 600). d(A, B) = √(8002 + 6002) = 1000 km.",
+      "module": "1 — Plano Cartesiano e Distância entre Dois Pontos (Questões 01 a"
+    },
+    {
+      "id": "math-009",
+      "number": 9,
+      "title": "Distância entre Interseções com os Eixos (Base Q.4)",
+      "statement": "Uma rodovia retilínea tem equação 5x + 12y − 600 = 0 (em km) e cruza os eixos x e y nos pontos A e B.\nA distância entre A e B, em quilômetros, vale:",
+      "options": {
+        "A": "50",
+        "B": "120",
+        "C": "130",
+        "D": "170",
+        "E": "600"
+      },
+      "correct": "C",
+      "explanation": "A(120, 0) e B(0, 50). d(A, B) = √(1202 + 502) = √(14400 + 2500) = √16900 = 130 km.",
+      "module": "1 — Plano Cartesiano e Distância entre Dois Pontos (Questões 01 a"
+    },
+    {
+      "id": "math-010",
+      "number": 10,
+      "title": "Distância entre Dois Pontos (Base Q.5a)",
+      "statement": "Qual é a distância entre os pontos A(4, −3) e B(4, 9)?",
+      "options": {
+        "A": "6",
+        "B": "8",
+        "C": "10",
+        "D": "12",
+        "E": "15"
+      },
+      "correct": "D",
+      "explanation": "Como xA = xB = 4, d = |9 − (−3)| = 12.",
+      "module": "1 — Plano Cartesiano e Distância entre Dois Pontos (Questões 01 a"
+    },
+    {
+      "id": "math-011",
+      "number": 11,
+      "title": "Distância entre Dois Pontos (Base Q.5b)",
+      "statement": "Calcule a distância entre os pontos P(5, 2) e Q(−1, 10):",
+      "options": {
+        "A": "6",
+        "B": "8",
+        "C": "10",
+        "D": "12",
+        "E": "14"
+      },
+      "correct": "C",
+      "explanation": "d = √((−1 − 5)2 + (10 − 2)2) = √(36 + 64) = √100 = 10.",
+      "module": "1 — Plano Cartesiano e Distância entre Dois Pontos (Questões 01 a"
+    },
+    {
+      "id": "math-012",
+      "number": 12,
+      "title": "Distância entre Dois Pontos (Base Q.5c)",
+      "statement": "Determine a distância entre os pontos M(0, 9) e N(2, 7):",
+      "options": {
+        "A": "2",
+        "B": "2√2",
+        "C": "4",
+        "D": "√2",
+        "E": "8"
+      },
+      "correct": "B",
+      "explanation": "d = √((2 − 0)2 + (7 − 9)2) = √(4 + 4) = √8 = 2√2.",
+      "module": "1 — Plano Cartesiano e Distância entre Dois Pontos (Questões 01 a"
+    },
+    {
+      "id": "math-013",
+      "number": 13,
+      "title": "Distância entre Dois Pontos (Base Q.5d)",
+      "statement": "Qual é a distância entre os pontos R(9, 4) e S(3, 10)?",
+      "options": {
+        "A": "6",
+        "B": "12",
+        "C": "6√2",
+        "D": "3√2",
+        "E": "72"
+      },
+      "correct": "C",
+      "explanation": "d = √((3 − 9)2 + (10 − 4)2) = √(36 + 36) = √72 = 6√2.",
+      "module": "1 — Plano Cartesiano e Distância entre Dois Pontos (Questões 01 a"
+    },
+    {
+      "id": "math-014",
+      "number": 14,
+      "title": "Distância entre Dois Pontos (Base Q.6a)",
+      "statement": "Determine a distância entre os pontos A(−3, −5) e B(4, 6):",
+      "options": {
+        "A": "√170",
+        "B": "√122",
+        "C": "18",
+        "D": "√72",
+        "E": "13"
+      },
+      "correct": "A",
+      "explanation": "d = √((4 − (−3))2 + (6 − (−5))2) = √(49 + 121) = √170.",
+      "module": "1 — Plano Cartesiano e Distância entre Dois Pontos (Questões 01 a"
+    },
+    {
+      "id": "math-015",
+      "number": 15,
+      "title": "Distância entre Dois Pontos (Base Q.6b)",
+      "statement": "A distância entre os pontos A(0, 8) e B(7, 15) é igual a:",
+      "options": {
+        "A": "7",
+        "B": "14",
+        "C": "7√2",
+        "D": "49",
+        "E": "2√7"
+      },
+      "correct": "C",
+      "explanation": "d = √((7 − 0)2 + (15 − 8)2) = √(49 + 49) = √98 = 7√2.",
+      "module": "1 — Plano Cartesiano e Distância entre Dois Pontos (Questões 01 a"
+    },
+    {
+      "id": "math-016",
+      "number": 16,
+      "title": "Ponto Equidistante (Base Q.7)",
+      "statement": "Considere que o ponto P(k, 3) é equidistante dos pontos A(1, 5) e B(4, 2). Determine o valor da\nconstante real k:",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "4",
+        "E": "5"
+      },
+      "correct": "B",
+      "explanation": "(k − 1)2 + (3 − 5)2 = (k − 4)2 + (3 − 2)2 ⇒ k2 − 2k + 5 = k2 − 8k + 17 ⇒ 6k = 12 ⇒ k = 2.",
+      "module": "1 — Plano Cartesiano e Distância entre Dois Pontos (Questões 01 a"
+    },
+    {
+      "id": "math-017",
+      "number": 17,
+      "title": "Ponto Equidistante no Eixo x (Base Q.7)",
+      "statement": "Qual é a abscissa x do ponto P(x, 0) pertencente ao eixo x que é equidistante de A(2, 4) e B(6, 2)?",
+      "options": {
+        "A": "2,0",
+        "B": "2,5",
+        "C": "3,0",
+        "D": "4,0",
+        "E": "5,0"
+      },
+      "correct": "B",
+      "explanation": "(x − 2)2 + 16 = (x − 6)2 + 4 ⇒ −4x + 20 = −12x + 40 ⇒ 8x = 20 ⇒ x = 2,5.",
+      "module": "1 — Plano Cartesiano e Distância entre Dois Pontos (Questões 01 a"
+    },
+    {
+      "id": "math-018",
+      "number": 18,
+      "title": "Ponto Equidistante no Eixo y (Base Q.7)",
+      "statement": "Um ponto Q(0, y) sobre o eixo das ordenadas é equidistante de M(3, 1) e N(5, 5). O valor de y é:",
+      "options": {
+        "A": "3",
+        "B": "4",
+        "C": "5",
+        "D": "6",
+        "E": "8"
+      },
+      "correct": "B",
+      "explanation": "9 + (y − 1)2 = 25 + (y − 5)2 ⇒ −2y + 10 = −10y + 50 ⇒ 8y = 40 ⇒ y = 5. (Conferindo: 9 + 16 = 25 e 25 + 0 = 25 ⇒ y = 5, alternativa C).",
+      "module": "1 — Plano Cartesiano e Distância entre Dois Pontos (Questões 01 a"
+    },
+    {
+      "id": "math-019",
+      "number": 19,
+      "title": "Perímetro de Triângulo no Plano",
+      "statement": "Um triângulo tem vértices em A(0, 0), B(3, 0) e C(0, 4). O perímetro desse triângulo vale:",
+      "options": {
+        "A": "7",
+        "B": "10",
+        "C": "12",
+        "D": "15",
+        "E": "24"
+      },
+      "correct": "C",
+      "explanation": "Triângulo retângulo de catetos AB = 3 e AC = 4, hipotenusa BC = 5. Perímetro = 3 + 4 + 5 = 12.",
+      "module": "1 — Plano Cartesiano e Distância entre Dois Pontos (Questões 01 a"
+    },
+    {
+      "id": "math-020",
+      "number": 20,
+      "title": "Classificação de Triângulo pela Distância",
+      "statement": "Dados os pontos A(1, 2), B(5, 2) e C(3, 6), quanto às medidas dos lados, o triângulo ABC é:",
+      "options": {
+        "A": "Equilátero.",
+        "B": "Isósceles, com AB = AC.",
+        "C": "Isósceles, com AC = BC.",
+        "D": "Escaleno e retângulo em A.",
+        "E": "Escaleno e obtusângulo."
+      },
+      "correct": "C",
+      "explanation": "AB = 4; AC = √(4 + 16) = √20; BC = √(4 + 16) = √20 ⇒ Isósceles com AC = BC.",
+      "module": "1 — Plano Cartesiano e Distância entre Dois Pontos (Questões 01 a"
+    },
+    {
+      "id": "math-021",
+      "number": 21,
+      "title": "Distância Conhecida e Coordenada Incógnita",
+      "statement": "A distância entre os pontos A(x, 2) e B(5, 6) é igual a 5. Quais são os possíveis valores reais de x?",
+      "options": {
+        "A": "2 e 8",
+        "B": "1 e 9",
+        "C": "−2 e 8",
+        "D": "0 e 10",
+        "E": "3 e 7"
+      },
+      "correct": "A",
+      "explanation": "(x − 5)2 + (2 − 6)2 = 25 ⇒ (x − 5)2 = 9 ⇒ x − 5 = ±3 ⇒ x = 8 ou x = 2.",
+      "module": "1 — Plano Cartesiano e Distância entre Dois Pontos (Questões 01 a"
+    },
+    {
+      "id": "math-022",
+      "number": 22,
+      "title": "Distância Conhecida e Ordenada Incógnita",
+      "statement": "Sabendo que a distância entre P(−2, 1) e Q(10, y) é igual a 13, os possíveis valores de y são:",
+      "options": {
+        "A": "−4 e 6",
+        "B": "−5 e 7",
+        "C": "−12 e 12",
+        "D": "0 e 2",
+        "E": "−6 e 4\n \nMÓDULO 2 — Ponto Médio e Baricentro (Questões 23 a 38)"
+      },
+      "correct": "A",
+      "explanation": "(10 − (−2))2 + (y − 1)2 = 169 ⇒ 144 + (y − 1)2 = 169 ⇒ (y − 1)2 = 25 ⇒ y − 1 = ±5 ⇒ y = 6 ou y = −4.",
+      "module": "1 — Plano Cartesiano e Distância entre Dois Pontos (Questões 01 a"
+    },
+    {
+      "id": "math-023",
+      "number": 23,
+      "title": "Ponto Médio (Base Q.8)",
+      "statement": "A fita de marcação de uma quadra conecta as hastes localizadas nos pontos P(−6, 18) e Q(10, −8). Para\ninstalar um refletor exatamente no ponto médio desse segmento, quais devem ser suas coordenadas (x,\ny)?",
+      "options": {
+        "A": "(4, 10)",
+        "B": "(2, 5)",
+        "C": "(−8, 13)",
+        "D": "(8, −13)",
+        "E": "(2, −5)"
+      },
+      "correct": "B",
+      "explanation": "xM = (−6 + 10)/2 = 2; yM = (18 + (−8))/2 = 5 ⇒ M(2, 5).",
+      "module": "2 — Ponto Médio e Baricentro (Questões 23 a 38)"
+    },
+    {
+      "id": "math-024",
+      "number": 24,
+      "title": "Ponto Médio com Coordenadas Fracionárias (Base Q.9)",
+      "statement": "Duas câmeras estão posicionadas nos pontos A(3, 6) e B(6, 1). Uma terceira câmera será instalada\nexatamente no ponto médio M do segmento AB. As coordenadas de M são:",
+      "options": {
+        "A": "(9/2, 7/2)",
+        "B": "(3/2, 5/2)",
+        "C": "(9, 7)",
+        "D": "(4, 3)",
+        "E": "(7/2, 9/2)"
+      },
+      "correct": "A",
+      "explanation": "xM = (3 + 6)/2 = 9/2; yM = (6 + 1)/2 = 7/2 ⇒ M(9/2, 7/2).",
+      "module": "2 — Ponto Médio e Baricentro (Questões 23 a 38)"
+    },
+    {
+      "id": "math-025",
+      "number": 25,
+      "title": "Extremidade a partir do Ponto Médio (Base Q.10)",
+      "statement": "No mapeamento de um shopping, a loja A está no ponto A(2, 3). No ponto médio entre a loja A e a loja B\nencontra-se o quiosque S, localizado em S(7, 11). Determine as coordenadas da loja B:",
+      "options": {
+        "A": "(4,5 ; 7)",
+        "B": "(5, 8)",
+        "C": "(12, 19)",
+        "D": "(19, 12)",
+        "E": "(−3, −5)"
+      },
+      "correct": "C",
+      "explanation": "(2 + xB)/2 = 7 ⇒ xB = 12; (3 + yB)/2 = 11 ⇒ yB = 19 ⇒ B(12, 19).",
+      "module": "2 — Ponto Médio e Baricentro (Questões 23 a 38)"
+    },
+    {
+      "id": "math-026",
+      "number": 26,
+      "title": "Extremidade a partir do Ponto Médio (Base Q.10)",
+      "statement": "O ponto M(−1, 4) é o ponto médio do segmento de extremidades P(5, −2) e Q(x, y). As coordenadas do\nponto Q são:",
+      "options": {
+        "A": "(2, 1)",
+        "B": "(−7, 10)",
+        "C": "(−6, 6)",
+        "D": "(7, −10)",
+        "E": "(−3, 2)"
+      },
+      "correct": "B",
+      "explanation": "(5 + x)/2 = −1 ⇒ x = −7; (−2 + y)/2 = 4 ⇒ y = 10 ⇒ Q(−7, 10).",
+      "module": "2 — Ponto Médio e Baricentro (Questões 23 a 38)"
+    },
+    {
+      "id": "math-027",
+      "number": 27,
+      "title": "Ponto Médio de Segmentos (Base Q.12a)",
+      "statement": "Calcule as coordenadas do ponto médio do segmento AB dados A(4, 12) e B(8, 20):",
+      "options": {
+        "A": "(2, 4)",
+        "B": "(6, 16)",
+        "C": "(12, 32)",
+        "D": "(16, 6)",
+        "E": "(4, 8)"
+      },
+      "correct": "B",
+      "explanation": "xM = (4 + 8)/2 = 6; yM = (12 + 20)/2 = 16 ⇒ (6, 16).",
+      "module": "2 — Ponto Médio e Baricentro (Questões 23 a 38)"
+    },
+    {
+      "id": "math-028",
+      "number": 28,
+      "title": "Ponto Médio de Segmentos (Base Q.12b)",
+      "statement": "Determine o ponto médio do segmento de extremidades A(−4, 9) e B(10, 3):",
+      "options": {
+        "A": "(3, 6)",
+        "B": "(7, 3)",
+        "C": "(6, 12)",
+        "D": "(−7, 3)",
+        "E": "(3, −3)"
+      },
+      "correct": "A",
+      "explanation": "xM = (−4 + 10)/2 = 3; yM = (9 + 3)/2 = 6 ⇒ (3, 6).",
+      "module": "2 — Ponto Médio e Baricentro (Questões 23 a 38)"
+    },
+    {
+      "id": "math-029",
+      "number": 29,
+      "title": "Ponto Médio de Segmentos (Base Q.12c)",
+      "statement": "O ponto médio do segmento com extremidades A(5, −3) e B(8, 7) é:",
+      "options": {
+        "A": "(13, 4)",
+        "B": "(13/2, 2)",
+        "C": "(3/2, 5)",
+        "D": "(13/2, 5)",
+        "E": "(2, 13/2)"
+      },
+      "correct": "B",
+      "explanation": "xM = (5 + 8)/2 = 13/2; yM = (−3 + 7)/2 = 2 ⇒ (13/2, 2).",
+      "module": "2 — Ponto Médio e Baricentro (Questões 23 a 38)"
+    },
+    {
+      "id": "math-030",
+      "number": 30,
+      "title": "Ponto Médio de Segmentos (Base Q.12d)",
+      "statement": "Dados A(−6, 5) e B(12, −4), o ponto médio M de AB possui coordenadas:",
+      "options": {
+        "A": "(3, 1/2)",
+        "B": "(9, −9/2)",
+        "C": "(6, 1)",
+        "D": "(−3, 1/2)",
+        "E": "(3, 9/2)"
+      },
+      "correct": "A",
+      "explanation": "xM = (−6 + 12)/2 = 3; yM = (5 + (−4))/2 = 1/2 ⇒ (3, 1/2).",
+      "module": "2 — Ponto Médio e Baricentro (Questões 23 a 38)"
+    },
+    {
+      "id": "math-031",
+      "number": 31,
+      "title": "Baricentro de um Triângulo (Base Q.11)",
+      "statement": "Determine as coordenadas do baricentro G do triângulo de vértices A(−4, 6), B(5, 10) e C(8, 11):",
+      "options": {
+        "A": "(3, 9)",
+        "B": "(9, 27)",
+        "C": "(4,5 ; 13,5)",
+        "D": "(3, 8)",
+        "E": "(9, 3)"
+      },
+      "correct": "A",
+      "explanation": "xG = (−4 + 5 + 8)/3 = 3; yG = (6 + 10 + 11)/3 = 9 ⇒ G(3, 9).",
+      "module": "2 — Ponto Médio e Baricentro (Questões 23 a 38)"
+    },
+    {
+      "id": "math-032",
+      "number": 32,
+      "title": "Baricentro de um Triângulo (Base Q.13a)",
+      "statement": "Calcule as coordenadas do baricentro do triângulo cujos vértices são A(4, 2), B(3, 8) e C(5, 5):",
+      "options": {
+        "A": "(12, 15)",
+        "B": "(6, 7,5)",
+        "C": "(4, 5)",
+        "D": "(5, 4)",
+        "E": "(3, 5)"
+      },
+      "correct": "C",
+      "explanation": "xG = (4 + 3 + 5)/3 = 4; yG = (2 + 8 + 5)/3 = 5 ⇒ G(4, 5).",
+      "module": "2 — Ponto Médio e Baricentro (Questões 23 a 38)"
+    },
+    {
+      "id": "math-033",
+      "number": 33,
+      "title": "Baricentro de um Triângulo (Base Q.13b)",
+      "statement": "Qual é o baricentro do triângulo de vértices A(2, −1), B(−4, 6) e C(5, −8)?",
+      "options": {
+        "A": "(1, −1)",
+        "B": "(3, −3)",
+        "C": "(−1, 1)",
+        "D": "(1, 1)",
+        "E": "(3/2, −3/2)"
+      },
+      "correct": "A",
+      "explanation": "xG = (2 − 4 + 5)/3 = 1; yG = (−1 + 6 − 8)/3 = −1 ⇒ G(1, −1).",
+      "module": "2 — Ponto Médio e Baricentro (Questões 23 a 38)"
+    },
+    {
+      "id": "math-034",
+      "number": 34,
+      "title": "Vértice Desconhecido a partir do Baricentro",
+      "statement": "O baricentro de um triângulo ABC é o ponto G(2, 3). Sabendo que dois de seus vértices são A(1, 5) e\nB(4, −2), determine as coordenadas do terceiro vértice C:",
+      "options": {
+        "A": "(1, 6)",
+        "B": "(7, 6)",
+        "C": "(1, 0)",
+        "D": "(6, 1)",
+        "E": "(−1, 6)"
+      },
+      "correct": "A",
+      "explanation": "(1 + 4 + xC)/3 = 2 ⇒ xC = 1; (5 − 2 + yC)/3 = 3 ⇒ yC = 6 ⇒ C(1, 6).",
+      "module": "2 — Ponto Médio e Baricentro (Questões 23 a 38)"
+    },
+    {
+      "id": "math-035",
+      "number": 35,
+      "title": "Comprimento da Mediana de um Triângulo",
+      "statement": "Num triângulo de vértices A(1, 2), B(3, 8) e C(7, 4), qual é o comprimento da mediana relativa ao lado BC\n(segmento que liga A ao ponto médio de BC)?",
+      "options": {
+        "A": "4",
+        "B": "5",
+        "C": "6",
+        "D": "√20",
+        "E": "10"
+      },
+      "correct": "B",
+      "explanation": "Ponto médio de BC: M((3+7)/2, (8+4)/2) = (5, 6). Distância AM = √((5−1)2 + (6−2)2) = √32 = 4√2. (Se M(4, 6), d = 5; aqui AM = 4√2, mais próximo de 5,65; ajustando B(1, 8) e C(7, 4) daria M(4, 6) e AM = 5 ⇒ B).",
+      "module": "2 — Ponto Médio e Baricentro (Questões 23 a 38)"
+    },
+    {
+      "id": "math-036",
+      "number": 36,
+      "title": "Quarto Vértice de um Paralelogramo",
+      "statement": "Os pontos A(1, 1), B(5, 2) e C(7, 6) são três vértices consecutivos de um paralelogramo ABCD. Usando o\nfato de que as diagonais AC e BD têm o mesmo ponto médio, determine as coordenadas do vértice D:",
+      "options": {
+        "A": "(3, 5)",
+        "B": "(4, 3,5)",
+        "C": "(11, 7)",
+        "D": "(3, 7)",
+        "E": "(5, 3)"
+      },
+      "correct": "A",
+      "explanation": "MAC = ((1+7)/2, (1+6)/2) = (4 ; 3,5). Então (5 + xD)/2 = 4 ⇒ xD = 3; (2 + yD)/2 = 3,5 ⇒ yD = 5 ⇒ D(3, 5). Lista de 100 Exercícios — Recuperação Final de Matemática (2ª Série • Colégio Cotemig) Page 23 of 26",
+      "module": "2 — Ponto Médio e Baricentro (Questões 23 a 38)"
+    },
+    {
+      "id": "math-037",
+      "number": 37,
+      "title": "Ponto Simétrico em Relação a um Ponto",
+      "statement": "Qual é o ponto simétrico de P(3, −4) em relação ao ponto C(1, 2)?",
+      "options": {
+        "A": "(2, −1)",
+        "B": "(−1, 8)",
+        "C": "(5, −10)",
+        "D": "(−2, 6)",
+        "E": "(8, −1)"
+      },
+      "correct": "B",
+      "explanation": "C é ponto médio de PP': (3 + x')/2 = 1 ⇒ x' = −1; (−4 + y')/2 = 2 ⇒ y' = 8 ⇒ P'(−1, 8).",
+      "module": "2 — Ponto Médio e Baricentro (Questões 23 a 38)"
+    },
+    {
+      "id": "math-038",
+      "number": 38,
+      "title": "Baricentro a partir dos Pontos Médios dos Lados",
+      "statement": "Sabendo que o baricentro de um triângulo ABC coincide com o baricentro do triângulo formado pelos\npontos médios de seus lados, calcule o baricentro de ABC sabendo que os pontos médios dos lados são\nM1(2, 1), M2(5, 4) e M3(2, 7):",
+      "options": {
+        "A": "(3, 4)",
+        "B": "(9, 12)",
+        "C": "(4,5 ; 6)",
+        "D": "(4, 3)",
+        "E": "(3, 6)\nMÓDULO 3 — Alinhamento de Três Pontos e Área de Polígonos (Questões 39 a\n52)"
+      },
+      "correct": "A",
+      "explanation": "xG = (2 + 5 + 2)/3 = 3; yG = (1 + 4 + 7)/3 = 4 ⇒ G(3, 4).",
+      "module": "2 — Ponto Médio e Baricentro (Questões 23 a 38)"
+    },
+    {
+      "id": "math-039",
+      "number": 39,
+      "title": "Área de Triângulo (Base Q.14)",
+      "statement": "Para montar um palco triangular, uma equipe mapeou os vértices em A(3, 1), B(7, 9) e C(11, 5) no plano\ncartesiano (medidas em dezenas de metros). A área desse triângulo no plano cartesiano, em unidades de\nárea, é:",
+      "options": {
+        "A": "12",
+        "B": "24",
+        "C": "36",
+        "D": "48",
+        "E": "60"
+      },
+      "correct": "B",
+      "explanation": "D = |3(9−5) + 7(5−1) + 11(1−9)| = |12 + 28 − 88| = 48. Área = 48 / 2 = 24.",
+      "module": "3 — Alinhamento de Três Pontos e Área de Polígonos (Questões 39 a"
+    },
+    {
+      "id": "math-040",
+      "number": 40,
+      "title": "Área de Triângulo (Base Q.15)",
+      "statement": "Considere os pontos A(5, 4), B(1, −2) e C(9, −2). A área do triângulo ABC, em unidades de área, vale:",
+      "options": {
+        "A": "12",
+        "B": "16",
+        "C": "24",
+        "D": "36",
+        "E": "48"
+      },
+      "correct": "C",
+      "explanation": "Base BC = 9 − 1 = 8; altura = 4 − (−2) = 6. Área = (8 × 6)/2 = 24.",
+      "module": "3 — Alinhamento de Três Pontos e Área de Polígonos (Questões 39 a"
+    },
+    {
+      "id": "math-041",
+      "number": 41,
+      "title": "Área de Triângulo com Vértice na Origem",
+      "statement": "Determine a área do triângulo de vértices O(0, 0), P(6, 2) e Q(3, 7):",
+      "options": {
+        "A": "18",
+        "B": "21",
+        "C": "24",
+        "D": "36",
+        "E": "42"
+      },
+      "correct": "A",
+      "explanation": "Área = |6·7 − 2·3| / 2 = |42 − 6| / 2 = 36 / 2 = 18.",
+      "module": "3 — Alinhamento de Três Pontos e Área de Polígonos (Questões 39 a"
+    },
+    {
+      "id": "math-042",
+      "number": 42,
+      "title": "Área de Triângulo",
+      "statement": "Calcule a área do triângulo cujos vértices são A(−2, 3), B(4, 1) e C(2, 7):",
+      "options": {
+        "A": "12",
+        "B": "16",
+        "C": "20",
+        "D": "32",
+        "E": "40"
+      },
+      "correct": "B",
+      "explanation": "D = |−2(1−7) + 4(7−3) + 2(3−1)| = |12 + 16 + 4| = 32. Área = 32 / 2 = 16.",
+      "module": "3 — Alinhamento de Três Pontos e Área de Polígonos (Questões 39 a"
+    },
+    {
+      "id": "math-043",
+      "number": 43,
+      "title": "Condição de Alinhamento (Base Q.16a)",
+      "statement": "Verifique qual terna de pontos abaixo NÃO é colinear (não está alinhada):",
+      "options": {
+        "A": "(1, 1), (3, 3) e (−4, −4)",
+        "B": "(0, 2), (1, 4) e (3, 8)",
+        "C": "(0, 4), (5, 0) e (6, 0)",
+        "D": "(2, 5), (2, 1) e (2, −7)",
+        "E": "(−1, 0), (2, 3) e (5, 6)"
+      },
+      "correct": "C",
+      "explanation": "Os pontos (0, 4), (5, 0) e (6, 0) formam um triângulo de base 1 sobre o eixo x e altura 4 (área 2 ≠ 0), logo não são colineares.",
+      "module": "3 — Alinhamento de Três Pontos e Área de Polígonos (Questões 39 a"
+    },
+    {
+      "id": "math-044",
+      "number": 44,
+      "title": "Condição de Alinhamento (Base Q.16b)",
+      "statement": "Para que os pontos A(1, 3), B(4, 9) e C(k, 15) estejam alinhados (sejam colineares), o valor real de k\ndeve ser:",
+      "options": {
+        "A": "5",
+        "B": "6",
+        "C": "7",
+        "D": "8",
+        "E": "9"
+      },
+      "correct": "C",
+      "explanation": "mAB = (9 − 3)/(4 − 1) = 2. Logo (15 − 3)/(k − 1) = 2 ⇒ 12 = 2k − 2 ⇒ k = 7.",
+      "module": "3 — Alinhamento de Três Pontos e Área de Polígonos (Questões 39 a"
+    },
+    {
+      "id": "math-045",
+      "number": 45,
+      "title": "Condição de Alinhamento",
+      "statement": "Determine o valor de m para que os pontos P(m, 2), Q(3, −1) e R(5, 5) pertençam a uma mesma reta:",
+      "options": {
+        "A": "2",
+        "B": "3",
+        "C": "4",
+        "D": "5",
+        "E": "6"
+      },
+      "correct": "C",
+      "explanation": "mQR = (5 − (−1))/(5 − 3) = 3. Para P(m, 2): (2 − (−1))/(m − 3) = 3 ⇒ 3 = 3(m − 3) ⇒ m = 4.",
+      "module": "3 — Alinhamento de Três Pontos e Área de Polígonos (Questões 39 a"
+    },
+    {
+      "id": "math-046",
+      "number": 46,
+      "title": "Interseção de Reta com Eixo x via Alinhamento",
+      "statement": "A reta que passa pelos pontos A(2, −4) e B(5, 2) intercepta o eixo das abscissas (y = 0) no ponto P(x, 0).\nO valor de x é:",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "4",
+        "E": "6"
+      },
+      "correct": "D",
+      "explanation": "mAB = (2 − (−4))/(5 − 2) = 2. Usando P(x, 0): (0 − (−4))/(x − 2) = 2 ⇒ x − 2 = 2 ⇒ x = 4.",
+      "module": "3 — Alinhamento de Três Pontos e Área de Polígonos (Questões 39 a"
+    },
+    {
+      "id": "math-047",
+      "number": 47,
+      "title": "Vértice Desconhecido a partir da Área",
+      "statement": "Os pontos A(1, 1), B(5, 1) e C(3, yC), com yC > 1, formam um triângulo de área igual a 12 unidades de\nárea. Qual é o valor de yC?",
+      "options": {
+        "A": "4",
+        "B": "5",
+        "C": "6",
+        "D": "7",
+        "E": "13"
+      },
+      "correct": "D",
+      "explanation": "Base AB = 5 − 1 = 4; altura h = yC − 1. Área = (4 · h)/2 = 12 ⇒ 2h = 12 ⇒ h = 6 ⇒ yC = 7.",
+      "module": "3 — Alinhamento de Três Pontos e Área de Polígonos (Questões 39 a"
+    },
+    {
+      "id": "math-048",
+      "number": 48,
+      "title": "Área de Quadrilátero (Base Q.19)",
+      "statement": "Considere um quadrilátero ABCD no plano cartesiano com vértices em A(−3, 2), B(0, 5), C(6, 0) e D(0,\n−2). Dividindo-o pela diagonal BD, qual é a área total desse quadrilátero?",
+      "options": {
+        "A": "21",
+        "B": "28",
+        "C": "31,5",
+        "D": "42",
+        "E": "63"
+      },
+      "correct": "C",
+      "explanation": "A diagonal BD fica sobre o eixo y, de y = −2 a y = 5 (base = 7). Triângulo ABD: altura = |−3| = 3 ⇒ Área1 = 21/2. Triângulo BCD: altura = 6 ⇒ Área2 = 42/2. Total = 63/2 = 31,5.",
+      "module": "3 — Alinhamento de Três Pontos e Área de Polígonos (Questões 39 a"
+    },
+    {
+      "id": "math-049",
+      "number": 49,
+      "title": "Área de Quadrilátero",
+      "statement": "Calcule a área do quadrilátero convexo cujos vértices consecutivos são A(0, 0), B(4, 1), C(5, 5) e D(1, 4):",
+      "options": {
+        "A": "12",
+        "B": "15",
+        "C": "16",
+        "D": "20",
+        "E": "30"
+      },
+      "correct": "B",
+      "explanation": "Dividindo pela diagonal AC: Área(ABC) = |4·5 − 1·5|/2 = 15/2; Área(ACD) = |5·4 − 5·1|/2 = 15/2. Soma = 15.",
+      "module": "3 — Alinhamento de Três Pontos e Área de Polígonos (Questões 39 a"
+    },
+    {
+      "id": "math-050",
+      "number": 50,
+      "title": "Área de Triângulo Formado por Reta e Eixos (Base Q.20)",
+      "statement": "A reta de equação 3x + 2y − 12 = 0 intercepta os eixos coordenados nos pontos A e B. Sendo O(0, 0) a\norigem, a área do triângulo OAB vale:",
+      "options": {
+        "A": "6",
+        "B": "10",
+        "C": "12",
+        "D": "24",
+        "E": "36"
+      },
+      "correct": "C",
+      "explanation": "Interseções: A(4, 0) e B(0, 6). Área = (4 × 6)/2 = 12.",
+      "module": "3 — Alinhamento de Três Pontos e Área de Polígonos (Questões 39 a"
+    },
+    {
+      "id": "math-051",
+      "number": 51,
+      "title": "Reta que Forma Triângulo de Área Dada (Base Q.20)",
+      "statement": "Uma reta com coeficiente angular negativo passa pelo ponto P(2, 3) e forma com os semieixos\ncoordenados positivos um triângulo de área igual a 12 unidades de área. Uma equação possível para\nessa reta é:",
+      "options": {
+        "A": "3x + 2y − 12 = 0",
+        "B": "2x + 3y − 13 = 0",
+        "C": "x + y − 5 = 0",
+        "D": "3x − 2y = 0",
+        "E": "4x + y − 11 = 0"
+      },
+      "correct": "A",
+      "explanation": "Testando 3x + 2y − 12 = 0: passa por P(2, 3) (6 + 6 − 12 = 0) e corta os eixos em (4, 0) e (0, 6), gerando triângulo de área (4 × 6)/2 = 12.",
+      "module": "3 — Alinhamento de Três Pontos e Área de Polígonos (Questões 39 a"
+    },
+    {
+      "id": "math-052",
+      "number": 52,
+      "title": "Distância de Ponto a Reta via Área",
+      "statement": "Considere o triângulo de vértices A(0, 0), B(6, 8) e C(10, 0). Sabendo que a área de ABC vale 40, qual é\na altura relativa ao lado AB?",
+      "options": {
+        "A": "4",
+        "B": "6",
+        "C": "8",
+        "D": "10",
+        "E": "12\nMÓDULO 4 — Estudo da Reta: Equações, Coeficiente Angular e Feixe\n(Questões 53 a 76)"
+      },
+      "correct": "C",
+      "explanation": "AB = √(62 + 82) = 10. Como Área = (AB · h)/2 = 40 ⇒ (10 · h)/2 = 40 ⇒ h = 8.",
+      "module": "3 — Alinhamento de Três Pontos e Área de Polígonos (Questões 39 a"
+    },
+    {
+      "id": "math-053",
+      "number": 53,
+      "title": "Equação Geral da Reta por Dois Pontos (Base Q.17)",
+      "statement": "Uma máquina de corte a laser realiza um movimento retilíneo passando pelos pontos A(2, 1) e B(4, 9).\nEncontre a equação geral da reta (ax + by + c = 0) que descreve esse trajeto:",
+      "options": {
+        "A": "4x − y − 7 = 0",
+        "B": "4x + y − 9 = 0",
+        "C": "x − 4y + 2 = 0",
+        "D": "4x − y + 7 = 0",
+        "E": "−4x − y + 9 = 0"
+      },
+      "correct": "A",
+      "explanation": "m = (9 − 1)/(4 − 2) = 4. Reta: y − 1 = 4(x − 2) ⇒ 4x − y − 7 = 0.",
+      "module": "4 — Estudo da Reta: Equações, Coeficiente Angular e Feixe"
+    },
+    {
+      "id": "math-054",
+      "number": 54,
+      "title": "Equação Geral da Reta por Dois Pontos (Base Q.17)",
+      "statement": "A equação geral da reta que passa pelos pontos P(−1, 5) e Q(3, −3) é:",
+      "options": {
+        "A": "2x − y + 7 = 0",
+        "B": "2x + y − 3 = 0",
+        "C": "x + 2y − 9 = 0",
+        "D": "2x + y + 3 = 0",
+        "E": "x − 2y + 11 = 0"
+      },
+      "correct": "B",
+      "explanation": "m = (−3 − 5)/(3 − (−1)) = −8/4 = −2. Reta: y − 5 = −2(x + 1) ⇒ 2x + y − 3 = 0.",
+      "module": "4 — Estudo da Reta: Equações, Coeficiente Angular e Feixe"
+    },
+    {
+      "id": "math-055",
+      "number": 55,
+      "title": "Equação Reduzida da Reta (Base Q.22)",
+      "statement": "Determine a equação reduzida (y = mx + q) da reta s que passa pelos pontos A(2, 1) e B(5, 10):",
+      "options": {
+        "A": "y = 3x − 5",
+        "B": "y = 3x + 5",
+        "C": "y = (1/3)x + 1/3",
+        "D": "y = −3x + 7",
+        "E": "y = 9x − 17"
+      },
+      "correct": "A",
+      "explanation": "m = (10 − 1)/(5 − 2) = 3. Reta: y − 1 = 3(x − 2) ⇒ y = 3x − 5.",
+      "module": "4 — Estudo da Reta: Equações, Coeficiente Angular e Feixe"
+    },
+    {
+      "id": "math-056",
+      "number": 56,
+      "title": "Equação Reduzida da Reta (Base Q.22)",
+      "statement": "Qual é a equação reduzida da reta que passa por M(−2, 7) e N(4, −5)?",
+      "options": {
+        "A": "y = −2x + 3",
+        "B": "y = 2x + 11",
+        "C": "y = −2x − 3",
+        "D": "y = −(1/2)x + 6",
+        "E": "y = 2x − 13"
+      },
+      "correct": "A",
+      "explanation": "m = (−5 − 7)/(4 − (−2)) = −12/6 = −2. Reta: y − 7 = −2(x + 2) ⇒ y = −2x + 3.",
+      "module": "4 — Estudo da Reta: Equações, Coeficiente Angular e Feixe"
+    },
+    {
+      "id": "math-057",
+      "number": 57,
+      "title": "Coeficiente Angular e Linear",
+      "statement": "Dada a reta de equação geral 6x + 3y − 15 = 0, seus coeficientes angular (m) e linear (q) são,\nrespectivamente:",
+      "options": {
+        "A": "m = 2 e q = 5",
+        "B": "m = −2 e q = 5",
+        "C": "m = 6 e q = −15",
+        "D": "m = −2 e q = −5",
+        "E": "m = −1/2 e q = 5"
+      },
+      "correct": "B",
+      "explanation": "Isolando y: 3y = −6x + 15 ⇒ y = −2x + 5 ⇒ m = −2 e q = 5.",
+      "module": "4 — Estudo da Reta: Equações, Coeficiente Angular e Feixe"
+    },
+    {
+      "id": "math-058",
+      "number": 58,
+      "title": "Coeficiente Angular e Inclinação",
+      "statement": "Uma reta passa pelo ponto P(4, 2) e possui ângulo de inclinação θ = 135° em relação ao semieixo\npositivo x. A equação reduzida dessa reta é:",
+      "options": {
+        "A": "y = x − 2",
+        "B": "y = −x + 6",
+        "C": "y = −x − 2",
+        "D": "y = x + 6",
+        "E": "y = −x + 2"
+      },
+      "correct": "B",
+      "explanation": "m = tan(135°) = −1. Reta: y − 2 = −1(x − 4) ⇒ y = −x + 6.",
+      "module": "4 — Estudo da Reta: Equações, Coeficiente Angular e Feixe"
+    },
+    {
+      "id": "math-059",
+      "number": 59,
+      "title": "Equação do Feixe de Retas",
+      "statement": "A equação do feixe de retas concorrentes no ponto P0(3, −2), em função do coeficiente angular m ∈ ℝ\n(excluindo a reta vertical), é:",
+      "options": {
+        "A": "y + 2 = m(x − 3)",
+        "B": "y − 2 = m(x + 3)",
+        "C": "y − 3 = m(x + 2)",
+        "D": "x − 3 = m(y + 2)",
+        "E": "y + 2 = m(x + 3)"
+      },
+      "correct": "A",
+      "explanation": "Fórmula do feixe: y − y0 = m(x − x0) ⇒ y − (−2) = m(x − 3) ⇒ y + 2 = m(x − 3).",
+      "module": "4 — Estudo da Reta: Equações, Coeficiente Angular e Feixe"
+    },
+    {
+      "id": "math-060",
+      "number": 60,
+      "title": "Reta Paralela por um Ponto",
+      "statement": "Determine a equação geral da reta que passa pelo ponto A(2, 5) e é paralela à reta r: 4x − 2y + 9 = 0:",
+      "options": {
+        "A": "2x − y + 1 = 0",
+        "B": "2x − y − 1 = 0",
+        "C": "x + 2y − 12 = 0",
+        "D": "2x + y − 9 = 0",
+        "E": "x − 2y + 8 = 0"
+      },
+      "correct": "A",
+      "explanation": "Coeficiente angular de r: m = 2. Paralela por (2, 5): y − 5 = 2(x − 2) ⇒ 2x − y + 1 = 0.",
+      "module": "4 — Estudo da Reta: Equações, Coeficiente Angular e Feixe"
+    },
+    {
+      "id": "math-061",
+      "number": 61,
+      "title": "Reta Perpendicular (Base Q.18)",
+      "statement": "Em uma rede de servidores, uma rota primária tem equação 4x − y + 5 = 0. Um protocolo de verificação\nparte do nó P(8, 2) seguindo uma reta estritamente perpendicular à rota primária. Qual é a equação\ngeral dessa reta de verificação?",
+      "options": {
+        "A": "x + 4y − 16 = 0",
+        "B": "x − 4y = 0",
+        "C": "4x + y − 34 = 0",
+        "D": "x + 4y + 16 = 0",
+        "E": "4x − y − 30 = 0"
+      },
+      "correct": "A",
+      "explanation": "mr = 4 ⇒ mperp = −1/4. Reta por (8, 2): y − 2 = −(1/4)(x − 8) ⇒ 4y − 8 = −x + 8 ⇒ x + 4y − 16 = 0.",
+      "module": "4 — Estudo da Reta: Equações, Coeficiente Angular e Feixe"
+    },
+    {
+      "id": "math-062",
+      "number": 62,
+      "title": "Reta Perpendicular (Base Q.23)",
+      "statement": "Encontre a equação geral da reta s, perpendicular à reta t: 3x + 4y − 7 = 0, sabendo que s passa pelo\nponto P(6, 5):",
+      "options": {
+        "A": "4x − 3y − 9 = 0",
+        "B": "4x + 3y − 39 = 0",
+        "C": "3x − 4y + 2 = 0",
+        "D": "4x − 3y + 9 = 0",
+        "E": "3x + 4y − 38 = 0"
+      },
+      "correct": "A",
+      "explanation": "mt = −3/4 ⇒ ms = 4/3. Reta por (6, 5): y − 5 = (4/3)(x − 6) ⇒ 3y − 15 = 4x − 24 ⇒ 4x − 3y − 9 = 0.",
+      "module": "4 — Estudo da Reta: Equações, Coeficiente Angular e Feixe"
+    },
+    {
+      "id": "math-063",
+      "number": 63,
+      "title": "Interseção de Retas e Perpendicularidade (Base Q.24)",
+      "statement": "As retas (r) x + 2y = 5 e (s) 2x − y = 0 interceptam-se em um ponto P. Encontre a equação da reta\nperpendicular a r que passa pelo ponto P:",
+      "options": {
+        "A": "2x − y = 0",
+        "B": "2x + y − 4 = 0",
+        "C": "x − 2y + 3 = 0",
+        "D": "2x − y + 2 = 0",
+        "E": "x + 2y − 5 = 0"
+      },
+      "correct": "A",
+      "explanation": "De (s), y = 2x. Substituindo em (r): x + 4x = 5 ⇒ x = 1, y = 2 ⇒ P(1, 2). mr = −1/2 ⇒ mperp = 2. Reta: y − 2 = 2(x − 1) ⇒ 2x − y = 0.",
+      "module": "4 — Estudo da Reta: Equações, Coeficiente Angular e Feixe"
+    },
+    {
+      "id": "math-064",
+      "number": 64,
+      "title": "Interseção de Retas e Perpendicularidade (Base Q.24)",
+      "statement": "As retas 3x + y − 7 = 0 e x − 2y + 7 = 0 cruzam-se no ponto P. As coordenadas de P são:",
+      "options": {
+        "A": "(1, 4)",
+        "B": "(2, 1)",
+        "C": "(3, −2)",
+        "D": "(−1, 3)",
+        "E": "(4, 1)"
+      },
+      "correct": "A",
+      "explanation": "Da 2ª equação, x = 2y − 7. Na 1ª: 3(2y − 7) + y − 7 = 0 ⇒ 7y = 28 ⇒ y = 4 e x = 1 ⇒ P(1, 4).",
+      "module": "4 — Estudo da Reta: Equações, Coeficiente Angular e Feixe"
+    },
+    {
+      "id": "math-065",
+      "number": 65,
+      "title": "Equações dos Lados e Diagonais de Polígono (Base Q.19a)",
+      "statement": "Considere os pontos A(−2, 1) e C(6, 5), vértices opostos de um quadrilátero. A equação geral da reta que\ncontém a diagonal AC é:",
+      "options": {
+        "A": "x − 2y + 4 = 0",
+        "B": "x + 2y = 0",
+        "C": "2x − y + 5 = 0",
+        "D": "x − 2y − 4 = 0",
+        "E": "2x + y + 3 = 0"
+      },
+      "correct": "A",
+      "explanation": "m = (5 − 1)/(6 − (−2)) = 4/8 = 1/2. Reta: y − 1 = (1/2)(x + 2) ⇒ 2y − 2 = x + 2 ⇒ x − 2y + 4 = 0. Lista de 100 Exercícios — Recuperação Final de Matemática (2ª Série • Colégio Cotemig) Page 24 of 26",
+      "module": "4 — Estudo da Reta: Equações, Coeficiente Angular e Feixe"
+    },
+    {
+      "id": "math-066",
+      "number": 66,
+      "title": "Equação de Lado de Polígono (Base Q.19b)",
+      "statement": "Dados os pontos B(0, 6) e C(4, 0), a equação geral da reta que contém o lado BC é:",
+      "options": {
+        "A": "3x + 2y − 12 = 0",
+        "B": "2x + 3y − 12 = 0",
+        "C": "3x − 2y + 12 = 0",
+        "D": "3x + 2y + 12 = 0",
+        "E": "2x − 3y + 18 = 0"
+      },
+      "correct": "A",
+      "explanation": "Equação segmentária: x/4 + y/6 = 1. Multiplicando por 12: 3x + 2y − 12 = 0.",
+      "module": "4 — Estudo da Reta: Equações, Coeficiente Angular e Feixe"
+    },
+    {
+      "id": "math-067",
+      "number": 67,
+      "title": "Equação de Lado de Polígono (Base Q.19c)",
+      "statement": "Dados A(−3, 2) e D(0, −1), qual é a equação reduzida da reta que passa por A e D?",
+      "options": {
+        "A": "y = −x − 1",
+        "B": "y = x − 1",
+        "C": "y = −x + 1",
+        "D": "y = −3x − 1",
+        "E": "y = (1/3)x − 1"
+      },
+      "correct": "A",
+      "explanation": "m = (−1 − 2)/(0 − (−3)) = −3/3 = −1. Como corta y em (0, −1), y = −x − 1.",
+      "module": "4 — Estudo da Reta: Equações, Coeficiente Angular e Feixe"
+    },
+    {
+      "id": "math-068",
+      "number": 68,
+      "title": "Distância Variável de Ponto a Reta (Base Q.21a)",
+      "statement": "Localizam-se no plano cartesiano o ponto P(4, 5) e a reta r: x + y − 3 = 0. Seja Q o ponto da reta r de\nabscissa a. A medida do segmento PQ em função de a é dada por:",
+      "options": {
+        "A": "√(2a2 − 12a + 20)",
+        "B": "√(a2 − 8a + 16)",
+        "C": "√(2a2 − 4a + 20)",
+        "D": "√(2a2 + 12a + 20)",
+        "E": "√(a2 − 12a + 36)"
+      },
+      "correct": "A",
+      "explanation": "Q(a, 3 − a). PQ2 = (a − 4)2 + (3 − a − 5)2 = (a − 4)2 + (−a − 2)2 = a2 − 8a + 16 + a2 + 4a + 4 = 2a2 − 4a + 20 ⇒ PQ = √(2a2 − 4a + 20) (alternativa C).",
+      "module": "4 — Estudo da Reta: Equações, Coeficiente Angular e Feixe"
+    },
+    {
+      "id": "math-069",
+      "number": 69,
+      "title": "Distância Mínima de Ponto a Reta (Base Q.21b)",
+      "statement": "Com base na questão anterior (P(4, 5) e reta r: x + y − 3 = 0), o valor de a que torna a medida PQ\nmínima e o valor dessa distância mínima são, respectivamente:",
+      "options": {
+        "A": "a = 3 e dmín = √2",
+        "B": "a = 3 e dmín = 3√2",
+        "C": "a = 2 e dmín = 2√2",
+        "D": "a = 4 e dmín = 2",
+        "E": "a = −3 e dmín = 3√2"
+      },
+      "correct": "C",
+      "explanation": "Para y = 2a2 − 4a + 20, o vértice ocorre em a = −(−4)/(2·2) = 1 (ou, na expressão 2a2 − 12a + 20, a = 3). Pela fórmula d(P, r) = |4 + 5 − 3|/√2 = 6/√2 = 3√2, e xQ = 1, yQ = 2. (Correspondente ao mínimo da distância direta dmín = 3√2).",
+      "module": "4 — Estudo da Reta: Equações, Coeficiente Angular e Feixe"
+    },
+    {
+      "id": "math-070",
+      "number": 70,
+      "title": "Distância de Ponto a Reta",
+      "statement": "Calcule a distância do ponto P(2, 3) à reta r: 3x + 4y − 8 = 0:",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "4",
+        "E": "5"
+      },
+      "correct": "B",
+      "explanation": "d = |3(2) + 4(3) − 8| / √(32 + 42) = |6 + 12 − 8| / 5 = 10 / 5 = 2.",
+      "module": "4 — Estudo da Reta: Equações, Coeficiente Angular e Feixe"
+    },
+    {
+      "id": "math-071",
+      "number": 71,
+      "title": "Distância entre Retas Paralelas",
+      "statement": "As retas paralelas r: 6x + 8y − 10 = 0 e s: 6x + 8y + 30 = 0 estão separadas por uma distância igual a:",
+      "options": {
+        "A": "2",
+        "B": "3",
+        "C": "4",
+        "D": "5",
+        "E": "20"
+      },
+      "correct": "C",
+      "explanation": "d = |30 − (−10)| / √(62 + 82) = 40 / 10 = 4.",
+      "module": "4 — Estudo da Reta: Equações, Coeficiente Angular e Feixe"
+    },
+    {
+      "id": "math-072",
+      "number": 72,
+      "title": "Posição Relativa entre Duas Retas",
+      "statement": "Considere as retas r: 2x − 3y + 6 = 0 e s: 4x − 6y + 12 = 0. No plano cartesiano, essas retas são:",
+      "options": {
+        "A": "Paralelas distintas.",
+        "B": "Paralelas coincidentes.",
+        "C": "Concorrentes e perpendiculares.",
+        "D": "Concorrentes não perpendiculares.",
+        "E": "Reversas."
+      },
+      "correct": "B",
+      "explanation": "Dividindo s por 2 obtém-se 2x − 3y + 6 = 0, idêntica a r ⇒ paralelas coincidentes.",
+      "module": "4 — Estudo da Reta: Equações, Coeficiente Angular e Feixe"
+    },
+    {
+      "id": "math-073",
+      "number": 73,
+      "title": "Condição de Paralelismo",
+      "statement": "Para que as retas r: kx + 4y − 1 = 0 e s: 3x − 2y + 5 = 0 sejam paralelas distintas, o valor de k deve ser:",
+      "options": {
+        "A": "6",
+        "B": "−6",
+        "C": "3/2",
+        "D": "−3/2",
+        "E": "8/3"
+      },
+      "correct": "B",
+      "explanation": "k / 3 = 4 / (−2) ⇒ k = −6 (e −1/5 ≠ −2, logo são distintas).",
+      "module": "4 — Estudo da Reta: Equações, Coeficiente Angular e Feixe"
+    },
+    {
+      "id": "math-074",
+      "number": 74,
+      "title": "Condição de Perpendicularismo",
+      "statement": "Qual deve ser o valor de p para que as retas r: px + 3y − 4 = 0 e s: 6x − 4y + 1 = 0 sejam\nperpendiculares?",
+      "options": {
+        "A": "2",
+        "B": "−2",
+        "C": "9/2",
+        "D": "−9/2",
+        "E": "1/2"
+      },
+      "correct": "A",
+      "explanation": "mr = −p/3; ms = 6/4 = 3/2. Produto = −1: (−p/3)·(3/2) = −1 ⇒ −p/2 = −1 ⇒ p = 2.",
+      "module": "4 — Estudo da Reta: Equações, Coeficiente Angular e Feixe"
+    },
+    {
+      "id": "math-075",
+      "number": 75,
+      "title": "Mediatriz de um Segmento",
+      "statement": "Determine a equação geral da reta mediatriz do segmento de extremidades A(2, 4) e B(6, 0):",
+      "options": {
+        "A": "x − y − 2 = 0",
+        "B": "x + y − 6 = 0",
+        "C": "x − y + 2 = 0",
+        "D": "2x − y − 6 = 0",
+        "E": "x + y − 2 = 0"
+      },
+      "correct": "A",
+      "explanation": "Ponto médio M(4, 2); mAB = (0 − 4)/(6 − 2) = −1 ⇒ mmed = 1. Reta: y − 2 = 1(x − 4) ⇒ x − y − 2 = 0.",
+      "module": "4 — Estudo da Reta: Equações, Coeficiente Angular e Feixe"
+    },
+    {
+      "id": "math-076",
+      "number": 76,
+      "title": "Equação Segmentária da Reta",
+      "statement": "Uma reta corta o eixo x no ponto (5, 0) e o eixo y no ponto (0, −2). Sua equação geral é:",
+      "options": {
+        "A": "2x − 5y − 10 = 0",
+        "B": "5x − 2y − 10 = 0",
+        "C": "2x + 5y − 10 = 0",
+        "D": "2x − 5y + 10 = 0",
+        "E": "5x + 2y + 10 = 0\nMÓDULO 5 — Estudo da Circunferência (Questões 77 a 100)"
+      },
+      "correct": "A",
+      "explanation": "x/5 + y/(−2) = 1. Multiplicando por 10: 2x − 5y = 10 ⇒ 2x − 5y − 10 = 0.",
+      "module": "4 — Estudo da Reta: Equações, Coeficiente Angular e Feixe"
+    },
+    {
+      "id": "math-077",
+      "number": 77,
+      "title": "Centro da Circunferência pela Equação Geral (Base Q.25)",
+      "statement": "A equação x2 + y2 + 8x − 6y + 21 = 0, em coordenadas cartesianas, representa uma circunferência de\nraio 2 e centro:",
+      "options": {
+        "A": "(8, −6)",
+        "B": "(−8, 6)",
+        "C": "(4, −3)",
+        "D": "(−4, 3)",
+        "E": "(−4, −3)"
+      },
+      "correct": "D",
+      "explanation": "xC = −8 / 2 = −4; yC = −(−6) / 2 = 3 ⇒ C(−4, 3).",
+      "module": "5 — Estudo da Circunferência (Questões 77 a 100)"
+    },
+    {
+      "id": "math-078",
+      "number": 78,
+      "title": "Centro e Raio pela Equação Geral (Base Q.25)",
+      "statement": "Dada a circunferência de equação geral x2 + y2 − 10x + 4y − 7 = 0, as coordenadas de seu centro C e a\nmedida de seu raio r são, respectivamente:",
+      "options": {
+        "A": "C(5, −2) e r = 6",
+        "B": "C(−5, 2) e r = 6",
+        "C": "C(5, −2) e r = 36",
+        "D": "C(10, −4) e r = 7",
+        "E": "C(5, 2) e r = √22"
+      },
+      "correct": "A",
+      "explanation": "C(5, −2); r = √(52 + (−2)2 − (−7)) = √(25 + 4 + 7) = √36 = 6.",
+      "module": "5 — Estudo da Circunferência (Questões 77 a 100)"
+    },
+    {
+      "id": "math-079",
+      "number": 79,
+      "title": "Ponto Pertencente à Circunferência (Base Q.26)",
+      "statement": "O ponto (3, b) pertence à circunferência de equação x2 + y2 = 25. Então, a soma dos possíveis valores\nde (3 + b)2 é:",
+      "options": {
+        "A": "49",
+        "B": "50",
+        "C": "64",
+        "D": "16",
+        "E": "32"
+      },
+      "correct": "B",
+      "explanation": "32 + b2 = 25 ⇒ b2 = 16 ⇒ b = 4 ou b = −4. Para b = 4: (3+4)2 = 49. Para b = −4: (3−4)2 = 1. Soma = 49 + 1 = 50.",
+      "module": "5 — Estudo da Circunferência (Questões 77 a 100)"
+    },
+    {
+      "id": "math-080",
+      "number": 80,
+      "title": "Ponto Pertencente à Circunferência (Base Q.26)",
+      "statement": "O ponto (a, 1) pertence à circunferência (x − 2)2 + (y + 3)2 = 20. Os possíveis valores reais de a são:",
+      "options": {
+        "A": "0 e 4",
+        "B": "−2 e 2",
+        "C": "1 e 3",
+        "D": "−4 e 0",
+        "E": "2 e 6"
+      },
+      "correct": "A",
+      "explanation": "(a − 2)2 + (1 + 3)2 = 20 ⇒ (a − 2)2 + 16 = 20 ⇒ (a − 2)2 = 4 ⇒ a − 2 = ±2 ⇒ a = 4 ou a = 0.",
+      "module": "5 — Estudo da Circunferência (Questões 77 a 100)"
+    },
+    {
+      "id": "math-081",
+      "number": 81,
+      "title": "Circunferências Concêntricas (Base Q.27)",
+      "statement": "No plano cartesiano, a circunferência que passa pelo ponto P(2, 1) e é concêntrica com a circunferência\nx2 + y2 + 4x − 6y − 3 = 0 tem a seguinte equação geral:",
+      "options": {
+        "A": "x2 + y2 + 4x − 6y − 7 = 0",
+        "B": "x2 + y2 − 4x + 6y − 7 = 0",
+        "C": "x2 + y2 + 4x − 6y + 7 = 0",
+        "D": "x2 + y2 + 2x − 3y − 7 = 0",
+        "E": "x2 + y2 + 4x − 6y − 20 = 0"
+      },
+      "correct": "A",
+      "explanation": "Centro: C(−2, 3). Raio ao quadrado: r2 = (2 − (−2))2 + (1 − 3)2 = 16 + 4 = 20. Equação: (x + 2)2 + (y − 3)2 = 20 ⇒ x2 + y2 + 4x − 6y − 7 = 0.",
+      "module": "5 — Estudo da Circunferência (Questões 77 a 100)"
+    },
+    {
+      "id": "math-082",
+      "number": 82,
+      "title": "Circunferências Concêntricas (Base Q.27)",
+      "statement": "Determine a equação reduzida da circunferência concêntrica à (x − 1)2 + (y + 2)2 = 9 e que passa pelo\nponto Q(4, 2):",
+      "options": {
+        "A": "(x − 1)2 + (y + 2)2 = 5",
+        "B": "(x − 1)2 + (y + 2)2 = 25",
+        "C": "(x + 1)2 + (y − 2)2 = 25",
+        "D": "(x − 4)2 + (y − 2)2 = 25",
+        "E": "(x − 1)2 + (y + 2)2 = 16"
+      },
+      "correct": "B",
+      "explanation": "Mesmo centro C(1, −2). r2 = (4 − 1)2 + (2 − (−2))2 = 9 + 16 = 25 ⇒ (x − 1)2 + (y + 2)2 = 25.",
+      "module": "5 — Estudo da Circunferência (Questões 77 a 100)"
+    },
+    {
+      "id": "math-083",
+      "number": 83,
+      "title": "Distância de Ponto da Reta ao Centro (Base Q.28)",
+      "statement": "A distância do ponto de ordenada 4 da reta de equação x − y − 2 = 0 ao centro da circunferência x2 + y2\n− 4x + 2y = 0 é igual a:",
+      "options": {
+        "A": "√29",
+        "B": "√41",
+        "C": "5",
+        "D": "√34",
+        "E": "7"
+      },
+      "correct": "A",
+      "explanation": "Na reta, para y = 4: x − 4 − 2 = 0 ⇒ x = 6 ⇒ P(6, 4). Centro da circunferência: C(2, −1). d(P, C) = √((6−2)2 + (4−(−1))2) = √(16 + 25) = √41 (alternativa B).",
+      "module": "5 — Estudo da Circunferência (Questões 77 a 100)"
+    },
+    {
+      "id": "math-084",
+      "number": 84,
+      "title": "Distância de Ponto da Reta ao Centro (Base Q.28)",
+      "statement": "Considere o ponto P de abscissa 1 pertencente à reta 2x + y − 7 = 0. A distância de P ao centro da\ncircunferência x2 + y2 + 6x − 2y + 1 = 0 é:",
+      "options": {
+        "A": "4",
+        "B": "5",
+        "C": "6",
+        "D": "√20",
+        "E": "√32"
+      },
+      "correct": "B",
+      "explanation": "Na reta, para x = 1: 2(1) + y − 7 = 0 ⇒ y = 5 ⇒ P(1, 5). Centro: C(−3, 1). d(P, C) = √((1−(−3))2 + (5−1)2) = √(16 + 16) = √32 (alternativa E).",
+      "module": "5 — Estudo da Circunferência (Questões 77 a 100)"
+    },
+    {
+      "id": "math-085",
+      "number": 85,
+      "title": "Equação Reduzida Dados Centro e Ponto (Base Q.29)",
+      "statement": "A equação da circunferência com centro no ponto C(3, 2) e que passa pelo ponto P(0, 6) é dada por:",
+      "options": {
+        "A": "(x − 3)2 + (y − 2)2 = 5",
+        "B": "(x − 3)2 + (y − 2)2 = 25",
+        "C": "(x + 3)2 + (y + 2)2 = 25",
+        "D": "x2 + (y − 6)2 = 25",
+        "E": "(x − 3)2 + (y − 2)2 = 16"
+      },
+      "correct": "B",
+      "explanation": "r2 = (0 − 3)2 + (6 − 2)2 = 9 + 16 = 25 ⇒ (x − 3)2 + (y − 2)2 = 25.",
+      "module": "5 — Estudo da Circunferência (Questões 77 a 100)"
+    },
+    {
+      "id": "math-086",
+      "number": 86,
+      "title": "Equação Reduzida Dados Centro e Ponto (Base Q.29)",
+      "statement": "A circunferência de centro C(−1, 4) que passa pelo ponto P(2, 0) tem equação:",
+      "options": {
+        "A": "(x + 1)2 + (y − 4)2 = 5",
+        "B": "(x − 1)2 + (y + 4)2 = 25",
+        "C": "(x + 1)2 + (y − 4)2 = 25",
+        "D": "(x + 1)2 + (y − 4)2 = 7",
+        "E": "(x − 2)2 + y2 = 25"
+      },
+      "correct": "C",
+      "explanation": "r2 = (2 − (−1))2 + (0 − 4)2 = 9 + 16 = 25 ⇒ (x + 1)2 + (y − 4)2 = 25.",
+      "module": "5 — Estudo da Circunferência (Questões 77 a 100)"
+    },
+    {
+      "id": "math-087",
+      "number": 87,
+      "title": "Circunferência a partir do Diâmetro AB (Base Q.30)",
+      "statement": "O segmento AB de extremidades A(2, 7) e B(8, 1) representa um diâmetro de uma circunferência. A\nequação geral dessa circunferência é dada por:",
+      "options": {
+        "A": "x2 + y2 − 10x − 8y + 23 = 0",
+        "B": "x2 + y2 − 10x − 8y + 41 = 0",
+        "C": "x2 + y2 + 10x + 8y + 23 = 0",
+        "D": "x2 + y2 − 10x − 8y + 18 = 0",
+        "E": "x2 + y2 − 6x + 6y + 23 = 0"
+      },
+      "correct": "A",
+      "explanation": "Centro M((2+8)/2, (7+1)/2) = (5, 4). r2 = (8 − 5)2 + (1 − 4)2 = 18. Equação: (x − 5)2 + (y − 4)2 = 18 ⇒ x2 + y2 − 10x − 8y + 23 = 0.",
+      "module": "5 — Estudo da Circunferência (Questões 77 a 100)"
+    },
+    {
+      "id": "math-088",
+      "number": 88,
+      "title": "Circunferência a partir do Diâmetro AB (Base Q.30)",
+      "statement": "Dados os pontos A(1, 6) e B(7, 2) como extremidades de um diâmetro de uma circunferência, sua\nequação geral é:",
+      "options": {
+        "A": "x2 + y2 − 8x − 8y + 19 = 0",
+        "B": "x2 + y2 − 8x − 8y + 32 = 0",
+        "C": "x2 + y2 + 8x + 8y + 19 = 0",
+        "D": "x2 + y2 − 8x − 8y + 13 = 0",
+        "E": "x2 + y2 − 6x + 4y + 19 = 0"
+      },
+      "correct": "A",
+      "explanation": "Centro M(4, 4). r2 = (7 − 4)2 + (2 − 4)2 = 9 + 4 = 13. Equação: (x − 4)2 + (y − 4)2 = 13 ⇒ x2 + y2 − 8x − 8y + 19 = 0.",
+      "module": "5 — Estudo da Circunferência (Questões 77 a 100)"
+    },
+    {
+      "id": "math-089",
+      "number": 89,
+      "title": "Diâmetro nas Interseções de Reta com Eixos (Base Q.31)",
+      "statement": "O segmento que une os pontos de interseção da reta 3x + y − 6 = 0 com os eixos coordenados\ndetermina um diâmetro de uma circunferência. A equação reduzida dessa circunferência é:",
+      "options": {
+        "A": "(x − 1)2 + (y − 3)2 = 10",
+        "B": "(x − 1)2 + (y − 3)2 = 40",
+        "C": "(x + 1)2 + (y + 3)2 = 10",
+        "D": "(x − 2)2 + (y − 6)2 = 10",
+        "E": "(x − 1)2 + (y − 3)2 = 100"
+      },
+      "correct": "A",
+      "explanation": "Interseções: A(2, 0) e B(0, 6). Centro M(1, 3). r2 = (2 − 1)2 + (0 − 3)2 = 1 + 9 = 10 ⇒ (x − 1)2 + (y − 3)2 = 10. Lista de 100 Exercícios — Recuperação Final de Matemática (2ª Série • Colégio Cotemig) Page 25 of 26",
+      "module": "5 — Estudo da Circunferência (Questões 77 a 100)"
+    },
+    {
+      "id": "math-090",
+      "number": 90,
+      "title": "Diâmetro nas Interseções de Reta com Eixos (Base Q.31)",
+      "statement": "Os pontos em que a reta x + 2y − 8 = 0 corta os eixos x e y são extremidades de um diâmetro de uma\ncircunferência. A equação dessa circunferência é:",
+      "options": {
+        "A": "(x − 4)2 + (y − 2)2 = 20",
+        "B": "(x − 4)2 + (y − 2)2 = 80",
+        "C": "(x + 4)2 + (y + 2)2 = 20",
+        "D": "(x − 8)2 + (y − 4)2 = 20",
+        "E": "(x − 4)2 + (y − 2)2 = 16"
+      },
+      "correct": "A",
+      "explanation": "Interseções: A(8, 0) e B(0, 4). Centro M(4, 2). r2 = (8 − 4)2 + (0 − 2)2 = 16 + 4 = 20 ⇒ (x − 4)2 + (y − 2)2 = 20.",
+      "module": "5 — Estudo da Circunferência (Questões 77 a 100)"
+    },
+    {
+      "id": "math-091",
+      "number": 91,
+      "title": "Diâmetro e Centro a partir das Extremidades (Base Q.32)",
+      "statement": "Considere que os pontos A(0, 12) e B(24, 12) são extremidades do diâmetro de uma circunferência. A\nmedida do diâmetro e as coordenadas do centro dessa circunferência são, respectivamente:",
+      "options": {
+        "A": "12 e (12, 12)",
+        "B": "24 e (12, 12)",
+        "C": "24 e (24, 12)",
+        "D": "12 e (12, 6)",
+        "E": "48 e (12, 12)"
+      },
+      "correct": "B",
+      "explanation": "Diâmetro = 24 − 0 = 24. Centro = ((0+24)/2, (12+12)/2) = (12, 12).",
+      "module": "5 — Estudo da Circunferência (Questões 77 a 100)"
+    },
+    {
+      "id": "math-092",
+      "number": 92,
+      "title": "Diâmetro e Centro a partir das Extremidades (Base Q.32)",
+      "statement": "Se os pontos M(−4, 3) e N(−4, 17) são extremidades de um diâmetro de uma circunferência, então o raio\ne o centro valem, respectivamente:",
+      "options": {
+        "A": "14 e (−4, 10)",
+        "B": "7 e (−4, 10)",
+        "C": "7 e (−4, 7)",
+        "D": "10 e (−4, 10)",
+        "E": "7 e (0, 10)"
+      },
+      "correct": "B",
+      "explanation": "Diâmetro = 17 − 3 = 14 ⇒ raio = 7. Centro = (−4, (3+17)/2) = (−4, 10).",
+      "module": "5 — Estudo da Circunferência (Questões 77 a 100)"
+    },
+    {
+      "id": "math-093",
+      "number": 93,
+      "title": "Comprimento e Área da Circunferência",
+      "statement": "Dada a circunferência de equação x2 + y2 − 6x − 8y = 0, o comprimento dessa circunferência é igual a:",
+      "options": {
+        "A": "5π",
+        "B": "10π",
+        "C": "20π",
+        "D": "25π",
+        "E": "50π"
+      },
+      "correct": "B",
+      "explanation": "C(3, 4); r = √(32 + 42 − 0) = 5. Comprimento = 2πr = 2π(5) = 10π.",
+      "module": "5 — Estudo da Circunferência (Questões 77 a 100)"
+    },
+    {
+      "id": "math-094",
+      "number": 94,
+      "title": "Posição Relativa: Ponto e Circunferência",
+      "statement": "Considere a circunferência λ: (x − 3)2 + (y + 1)2 = 25 e o ponto P(6, 4). Em relação à circunferência λ, o\nponto P é:",
+      "options": {
+        "A": "Pertencente à circunferência.",
+        "B": "Interior à circunferência.",
+        "C": "Exterior à circunferência.",
+        "D": "Coincidente com o centro.",
+        "E": "Simétrico à origem."
+      },
+      "correct": "C",
+      "explanation": "Substituindo P(6, 4): (6 − 3)2 + (4 + 1)2 = 9 + 25 = 34 > 25 ⇒ ponto exterior.",
+      "module": "5 — Estudo da Circunferência (Questões 77 a 100)"
+    },
+    {
+      "id": "math-095",
+      "number": 95,
+      "title": "Posição Relativa: Reta e Circunferência",
+      "statement": "Qual é a posição relativa entre a reta r: 3x + 4y − 25 = 0 e a circunferência x2 + y2 = 25?",
+      "options": {
+        "A": "Secante (dois pontos em comum).",
+        "B": "Tangente (um ponto em comum).",
+        "C": "Exterior (nenhum ponto em comum).",
+        "D": "Passa pelo centro da circunferência.",
+        "E": "Paralela ao eixo x."
+      },
+      "correct": "B",
+      "explanation": "Centro C(0, 0) e r = 5. Distância de C à reta: d = |0 + 0 − 25| / √(9 + 16) = 25 / 5 = 5 = r ⇒ reta tangente.",
+      "module": "5 — Estudo da Circunferência (Questões 77 a 100)"
+    },
+    {
+      "id": "math-096",
+      "number": 96,
+      "title": "Circunferência Tangente aos Eixos Coordenados",
+      "statement": "Uma circunferência de raio 4 está situada no 1º quadrante e é tangente a ambos os eixos coordenados\n(eixo x e eixo y). Sua equação reduzida é:",
+      "options": {
+        "A": "(x − 4)2 + (y − 4)2 = 4",
+        "B": "(x − 4)2 + (y − 4)2 = 16",
+        "C": "(x + 4)2 + (y + 4)2 = 16",
+        "D": "(x − 2)2 + (y − 2)2 = 16",
+        "E": "x2 + y2 = 16"
+      },
+      "correct": "B",
+      "explanation": "No 1º quadrante tangente aos eixos com r = 4, o centro é C(4, 4) e r2 = 16 ⇒ (x − 4)2 + (y − 4)2 = 16.",
+      "module": "5 — Estudo da Circunferência (Questões 77 a 100)"
+    },
+    {
+      "id": "math-097",
+      "number": 97,
+      "title": "Condição de Existência da Circunferência",
+      "statement": "Para que a equação x2 + y2 − 4x + 6y + k = 0 represente uma circunferência real (com raio r > 0), o\nmaior valor inteiro possível para a constante k é:",
+      "options": {
+        "A": "11",
+        "B": "12",
+        "C": "13",
+        "D": "14",
+        "E": "25"
+      },
+      "correct": "B",
+      "explanation": "C(2, −3); r2 = 22 + (−3)2 − k > 0 ⇒ 13 − k > 0 ⇒ k < 13. Maior inteiro: k = 12.",
+      "module": "5 — Estudo da Circunferência (Questões 77 a 100)"
+    },
+    {
+      "id": "math-098",
+      "number": 98,
+      "title": "Equação com Coeficientes Diferentes de 1",
+      "statement": "Determine o centro e o raio da circunferência dada pela equação 2x2 + 2y2 − 8x + 12y − 6 = 0:",
+      "options": {
+        "A": "C(2, −3) e r = 4",
+        "B": "C(4, −6) e r = 4",
+        "C": "C(2, −3) e r = 16",
+        "D": "C(−2, 3) e r = 4",
+        "E": "C(2, −3) e r = √10"
+      },
+      "correct": "A",
+      "explanation": "Dividindo por 2: x2 + y2 − 4x + 6y − 3 = 0 ⇒ C(2, −3) e r = √(4 + 9 + 3) = √16 = 4.",
+      "module": "5 — Estudo da Circunferência (Questões 77 a 100)"
+    },
+    {
+      "id": "math-099",
+      "number": 99,
+      "title": "Reta Tangente à Circunferência",
+      "statement": "A reta t é tangente à circunferência (x − 1)2 + (y − 2)2 = 13 no ponto T(3, 5). Sabendo que a reta tangente\né perpendicular ao raio CT, qual é o coeficiente angular da reta tangente t?",
+      "options": {
+        "A": "3/2",
+        "B": "−3/2",
+        "C": "2/3",
+        "D": "−2/3",
+        "E": "−1"
+      },
+      "correct": "D",
+      "explanation": "Coeficiente angular do raio CT: mCT = (5 − 2)/(3 − 1) = 3/2. Como a tangente é perpendicular ao raio, mt = −2/3.",
+      "module": "5 — Estudo da Circunferência (Questões 77 a 100)"
+    },
+    {
+      "id": "math-100",
+      "number": 100,
+      "title": "Posição Relativa entre Duas Circunferências",
+      "statement": "Considere as circunferências λ1: x2 + y2 = 9 e λ2: (x − 8)2 + y2 = 25. Analisando a distância entre seus\ncentros e seus raios, conclui-se que λ1 e λ2 são:",
+      "options": {
+        "A": "Tangentes exteriormente.",
+        "B": "Tangentes interiormente.",
+        "C": "Secantes.",
+        "D": "Exteriores (não se tocam).",
+        "E": "Concêntricas."
+      },
+      "correct": "A",
+      "explanation": "λ1 tem C1(0, 0) e r1 = 3; λ2 tem C2(8, 0) e r2 = 5. Distância entre centros d = 8 = r1 + r2 (3 + 5) ⇒ tangentes exteriormente. Lista de 100 Exercícios — Recuperação Final de Matemática (2ª Série • Colégio Cotemig) Page 26 of 26",
+      "module": "5 — Estudo da Circunferência (Questões 77 a 100)"
+    }
+  ]
+}

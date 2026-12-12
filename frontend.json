@@ -1,0 +1,1607 @@
+{
+  "id": "frontend",
+  "title": "Front End",
+  "total": 100,
+  "questions": [
+    {
+      "id": "frontend-001",
+      "number": 1,
+      "title": "O que é JavaScript",
+      "statement": "O que é JavaScript no contexto do desenvolvimento web moderno?",
+      "options": {
+        "A": "Um sistema operacional voltado exclusivamente para servidores web.",
+        "B": "Uma linguagem de programação interpretada, amplamente executada em navegadores para adicionar\ninteratividade e lógica às páginas.",
+        "C": "Uma linguagem de marcação usada para estruturar parágrafos, títulos e tabelas.",
+        "D": "Um banco de dados relacional utilizado para armazenar tabelas em discos locais.",
+        "E": "Um protocolo de rede responsável por traduzir endereços IP em nomes de domínio."
+      },
+      "correct": "B",
+      "explanation": "JavaScript é uma linguagem interpretada/executada no navegador que dá interatividade e lógica às páginas web.",
+      "module": "1 — Introdução ao JavaScript (Questões 01 a 10)"
+    },
+    {
+      "id": "frontend-002",
+      "number": 2,
+      "title": "Para que serve JavaScript no desenvolvimento Front End",
+      "statement": "Qual das alternativas apresenta uma função típica do JavaScript no Front End?",
+      "options": {
+        "A": "Substituir completamente o HTML na criação da estrutura de documentos web.",
+        "B": "Compilar arquivos binários diretamente no disco rígido do servidor antes de enviar o site.",
+        "C": "Validar formulários, reagir a cliques, atualizar o DOM e consumir dados de forma dinâmica.",
+        "D": "Definir o esquema de cores padrão do sistema operacional do usuário.",
+        "E": "Gerenciar permissões de usuários no kernel do sistema operacional."
+      },
+      "correct": "C",
+      "explanation": "No Front End, JavaScript manipula o DOM, responde a eventos do usuário, valida entradas e atualiza a interface dinamicamente.",
+      "module": "1 — Introdução ao JavaScript (Questões 01 a 10)"
+    },
+    {
+      "id": "frontend-003",
+      "number": 3,
+      "title": "Integração entre HTML, CSS e JavaScript",
+      "statement": "Em uma aplicação web Front End, como HTML, CSS e JavaScript costumam trabalhar juntos?",
+      "options": {
+        "A": "O HTML define o comportamento lógico, o CSS armazena dados no navegador e o JavaScript cria\ntags semânticas.",
+        "B": "O HTML estrutura o conteúdo, o CSS cuida da apresentação visual e o JavaScript controla o\ncomportamento e a interatividade.",
+        "C": "O CSS executa loops e condições, enquanto o HTML substitui variáveis.",
+        "D": "O JavaScript define apenas fontes e margens, e o CSS controla eventos de teclado.",
+        "E": "Eles não se comunicam; cada tecnologia funciona em abas separadas do navegador."
+      },
+      "correct": "B",
+      "explanation": "HTML estrutura, CSS estiliza e JavaScript adiciona comportamento dinâmico.",
+      "module": "1 — Introdução ao JavaScript (Questões 01 a 10)"
+    },
+    {
+      "id": "frontend-004",
+      "number": 4,
+      "title": "Integração entre HTML, CSS e JavaScript",
+      "statement": "Qual é a forma recomendada de vincular um arquivo JavaScript externo chamado app.js ao final do\n<body> de um documento HTML?",
+      "options": {
+        "A": "<link rel=\"script\" href=\"app.js\">",
+        "B": "<style src=\"app.js\"></style>",
+        "C": "<script src=\"app.js\"></script>",
+        "D": "<javascript file=\"app.js\"></javascript>",
+        "E": "<import js=\"app.js\" />"
+      },
+      "correct": "C",
+      "explanation": "A tag <script src=\"app.js\"></script> inclui um arquivo JavaScript externo.",
+      "module": "1 — Introdução ao JavaScript (Questões 01 a 10)"
+    },
+    {
+      "id": "frontend-005",
+      "number": 5,
+      "title": "Funcionamento básico do JavaScript",
+      "statement": "Considere o código HTML abaixo:\n  <button id=\"btn-acao\">Clique aqui</button>\n  <script src=\"script.js\"></script>\nPor que colocar <script src=\"script.js\"></script> ao final do <body> é uma prática comum em\nprojetos Front End?",
+      "options": {
+        "A": "Porque o navegador ignora scripts colocados no <head> .",
+        "B": "Porque o CSS só carrega após o término do JavaScript.",
+        "C": "Porque os elementos HTML acima já foram carregados no DOM quando o script começa a rodar.",
+        "D": "Porque scripts no final do <body> são executados automaticamente no servidor.",
+        "E": "Porque isso converte automaticamente o código JavaScript em HTML estático."
+      },
+      "correct": "C",
+      "explanation": "Colocar o <script> ao final do <body> garante que os elementos anteriores já existam no DOM quando o script for executado.",
+      "module": "1 — Introdução ao JavaScript (Questões 01 a 10)"
+    },
+    {
+      "id": "frontend-006",
+      "number": 6,
+      "title": "Funcionamento básico do JavaScript",
+      "statement": "Observe o trecho de código JavaScript:\n  console.log(\"Início\");\n  console.log(\"Meio\");\n  console.log(\"Fim\");\nO que acontece quando esse código é executado no navegador?",
+      "options": {
+        "A": "Exibe apenas \"Fim\" no console, pois os comandos anteriores são sobrescritos.",
+        "B": "Exibe \"Início\" , \"Meio\" e \"Fim\" no console do navegador, em sequência.",
+        "C": "Gera um erro de sintaxe por faltar ponto e vírgula ou função principal.",
+        "D": "Abre três janelas alert na tela do usuário.",
+        "E": "Apaga o conteúdo visível da página HTML."
+      },
+      "correct": "B",
+      "explanation": "Os três console.log executam em ordem sequencial, imprimindo \"Início\" , \"Meio\" e \"Fim\" .",
+      "module": "1 — Introdução ao JavaScript (Questões 01 a 10)"
+    },
+    {
+      "id": "frontend-007",
+      "number": 7,
+      "title": "O que é JavaScript",
+      "statement": "Qual afirmação descreve corretamente o ambiente de execução padrão do JavaScript no Front End?",
+      "options": {
+        "A": "Ele é executado dentro do motor JavaScript do navegador web.",
+        "B": "Ele exige instalação obrigatória de um compilador C++ no computador do visitante.",
+        "C": "Ele roda apenas em terminais Linux sem interface gráfica.",
+        "D": "Ele é executado exclusivamente antes de o usuário abrir o navegador.",
+        "E": "Ele funciona apenas dentro de editores de código como o VS Code."
+      },
+      "correct": "A",
+      "explanation": "Nos navegadores, o JavaScript roda no motor JS integrado (como V8, SpiderMonkey, JavaScriptCore). Lista de 100 Exercícios — Recuperação Final de Desenvolvimento Front End (JS) Page 27 of 31",
+      "module": "1 — Introdução ao JavaScript (Questões 01 a 10)"
+    },
+    {
+      "id": "frontend-008",
+      "number": 8,
+      "title": "Integração entre HTML, CSS e JavaScript",
+      "statement": "Um aluno altera a classe de um elemento HTML via JavaScript para aplicar um novo visual definido em\num arquivo .css . Qual relação entre as tecnologias está ocorrendo?",
+      "options": {
+        "A": "O CSS altera o código-fonte .js no disco.",
+        "B": "O JavaScript manipula a estrutura/classes do documento e o CSS aplica as regras visuais\ncorrespondentes.",
+        "C": "O HTML bloqueia a execução do CSS sempre que o JavaScript é carregado.",
+        "D": "O CSS intercepta o clique do mouse e reescreve o arquivo HTML.",
+        "E": "Não há relação; classes CSS só funcionam em arquivos estáticos sem script."
+      },
+      "correct": "B",
+      "explanation": "O JavaScript altera classes/elementos no DOM e o CSS define como esses estados visuais são renderizados.",
+      "module": "1 — Introdução ao JavaScript (Questões 01 a 10)"
+    },
+    {
+      "id": "frontend-009",
+      "number": 9,
+      "title": "Funcionamento básico do JavaScript",
+      "statement": "Dado o código abaixo:\n  // Mensagem inicial para o usuário\n  alert(\"Bem-vindo ao sistema!\");\nQual é o papel da primeira linha no funcionamento do código?",
+      "options": {
+        "A": "Exibir um texto na barra de título do navegador.",
+        "B": "Criar uma variável chamada Mensagem .",
+        "C": "Inserir um comentário ignorado durante a execução do programa.",
+        "D": "Interromper a execução do alert .",
+        "E": "Declarar uma função obrigatória."
+      },
+      "correct": "C",
+      "explanation": "Linhas iniciadas com // são comentários de linha única e não são executadas.",
+      "module": "1 — Introdução ao JavaScript (Questões 01 a 10)"
+    },
+    {
+      "id": "frontend-010",
+      "number": 10,
+      "title": "Para que serve JavaScript no desenvolvimento Front End",
+      "statement": "Em uma página de cadastro de alunos, qual tarefa é tipicamente executada com JavaScript no lado do\ncliente?",
+      "options": {
+        "A": "Salvar permanentemente os dados em um servidor remoto sem requisição de rede.",
+        "B": "Verificar se campos obrigatórios foram preenchidos e exibir mensagens de feedback na tela.",
+        "C": "Configurar o firewall do servidor de hospedagem.",
+        "D": "Criar o banco de dados SQL no servidor.",
+        "E": "Definir o certificado SSL do domínio.\nMÓDULO 2 — Variáveis, tipos de dados e lógica (Questões 11 a 30)"
+      },
+      "correct": "B",
+      "explanation": "Validações de campos e mensagens de feedback na tela são tarefas clássicas de JavaScript no Front End.",
+      "module": "1 — Introdução ao JavaScript (Questões 01 a 10)"
+    },
+    {
+      "id": "frontend-011",
+      "number": 11,
+      "title": "let, const e var",
+      "statement": "Qual declaração cria uma constante cujo identificador não pode ser reatribuído após a inicialização?",
+      "options": {
+        "A": "var taxa = 0.1;",
+        "B": "let taxa = 0.1;",
+        "C": "const taxa = 0.1;",
+        "D": "fixed taxa = 0.1;",
+        "E": "static taxa = 0.1;"
+      },
+      "correct": "C",
+      "explanation": "const declara uma constante que não permite reatribuição ( identificador = novoValor ).",
+      "module": "2 — Variáveis, tipos de dados e lógica (Questões 11 a 30)"
+    },
+    {
+      "id": "frontend-012",
+      "number": 12,
+      "title": "Tipos de dados",
+      "statement": "Qual é o tipo primitivo retornado por typeof \"Cotemig\" no JavaScript?",
+      "options": {
+        "A": "\"text\"",
+        "B": "\"string\"",
+        "C": "\"char\"",
+        "D": "\"String\"",
+        "E": "\"word\""
+      },
+      "correct": "B",
+      "explanation": "typeof \"Cotemig\" retorna \"string\" .",
+      "module": "2 — Variáveis, tipos de dados e lógica (Questões 11 a 30)"
+    },
+    {
+      "id": "frontend-013",
+      "number": 13,
+      "title": "Tipos de dados",
+      "statement": "Observe as declarações abaixo:\n  let a;\n  let b = null;\n  let c = true;\n  let d = 42;\nQuais são, respectivamente, os tipos ( typeof ) de a , b , c e d ?",
+      "options": {
+        "A": "\"undefined\" , \"null\" , \"boolean\" , \"number\"",
+        "B": "\"undefined\" , \"object\" , \"boolean\" , \"number\"",
+        "C": "\"empty\" , \"object\" , \"bool\" , \"int\"",
+        "D": "\"null\" , \"undefined\" , \"boolean\" , \"number\"",
+        "E": "\"undefined\" , \"undefined\" , \"boolean\" , \"float\""
+      },
+      "correct": "B",
+      "explanation": "a sem valor é \"undefined\" ; typeof null é historicamente \"object\" ; true é \"boolean\" ; 42 é \"number\" .",
+      "module": "2 — Variáveis, tipos de dados e lógica (Questões 11 a 30)"
+    },
+    {
+      "id": "frontend-014",
+      "number": 14,
+      "title": "Operadores aritméticos",
+      "statement": "Qual será o valor armazenado em resultado ?\n  let resultado = 10 + 5 * 2;",
+      "options": {
+        "A": "30",
+        "B": "25",
+        "C": "20",
+        "D": "17",
+        "E": "15"
+      },
+      "correct": "C",
+      "explanation": "Multiplicação tem precedência sobre adição: 5 * 2 = 10 , depois 10 + 10 = 20 .",
+      "module": "2 — Variáveis, tipos de dados e lógica (Questões 11 a 30)"
+    },
+    {
+      "id": "frontend-015",
+      "number": 15,
+      "title": "Operadores aritméticos",
+      "statement": "Qual será o valor de resto na expressão abaixo?\n  let resto = 17 % 5;",
+      "options": {
+        "A": "3.4",
+        "B": "3",
+        "C": "2",
+        "D": "5",
+        "E": "0"
+      },
+      "correct": "C",
+      "explanation": "O operador % (módulo) retorna o resto da divisão inteira: 17 = 5 * 3 + 2 , resto 2 .",
+      "module": "2 — Variáveis, tipos de dados e lógica (Questões 11 a 30)"
+    },
+    {
+      "id": "frontend-016",
+      "number": 16,
+      "title": "Operadores relacionais",
+      "statement": "Qual é o resultado da expressão \"10\" === 10 em JavaScript?",
+      "options": {
+        "A": "true , porque ambos representam o número dez.",
+        "B": "false , porque === compara valor e tipo sem conversão implícita.",
+        "C": "true , porque o JavaScript converte string para number em === .",
+        "D": "\"1010\" , porque concatena os valores.",
+        "E": "Gera TypeError ."
+      },
+      "correct": "B",
+      "explanation": "=== é igualdade estrita; \"10\" (string) e 10 (number) têm tipos diferentes, resultando em false .",
+      "module": "2 — Variáveis, tipos de dados e lógica (Questões 11 a 30)"
+    },
+    {
+      "id": "frontend-017",
+      "number": 17,
+      "title": "Operadores lógicos",
+      "statement": "Qual será o valor booleano de podeEntrar ?\n  let idade = 17;\n  let temAutorizacao = true;\n  let podeEntrar = idade >= 18 && temAutorizacao;",
+      "options": {
+        "A": "true",
+        "B": "false",
+        "C": "17",
+        "D": "undefined",
+        "E": "null"
+      },
+      "correct": "B",
+      "explanation": "17 >= 18 é false ; em false && true , o operador && avalia como false .",
+      "module": "2 — Variáveis, tipos de dados e lógica (Questões 11 a 30)"
+    },
+    {
+      "id": "frontend-018",
+      "number": 18,
+      "title": "Operadores lógicos",
+      "statement": "Qual será o valor de acesso ?\n  let isAdmin = false;\n  let isModerador = true;\n  let acesso = isAdmin || isModerador;",
+      "options": {
+        "A": "false",
+        "B": "true",
+        "C": "null",
+        "D": "NaN",
+        "E": "\"true\""
+      },
+      "correct": "B",
+      "explanation": "Em false || true , o operador || retorna true se ao menos um operando for verdadeiro.",
+      "module": "2 — Variáveis, tipos de dados e lógica (Questões 11 a 30)"
+    },
+    {
+      "id": "frontend-019",
+      "number": 19,
+      "title": "Estruturas condicionais",
+      "statement": "O que será exibido no console?\n  let nota = 65;\n  if (nota >= 70) {\n    console.log(\"Aprovado\");\n  } else if (nota >= 50) {\n    console.log(\"Recuperação\");\n  } else {\n    console.log(\"Reprovado\");\n  }",
+      "options": {
+        "A": "\"Aprovado\"",
+        "B": "\"Recuperação\"",
+        "C": "\"Reprovado\"",
+        "D": "Nada será exibido.",
+        "E": "\"Recuperação\" e depois \"Reprovado\" ."
+      },
+      "correct": "B",
+      "explanation": "65 >= 70 é false ; passa para else if (65 >= 50) , que é true , imprimindo \"Recuperação\" .",
+      "module": "2 — Variáveis, tipos de dados e lógica (Questões 11 a 30)"
+    },
+    {
+      "id": "frontend-020",
+      "number": 20,
+      "title": "Interpretação de expressões e resultados",
+      "statement": "Qual será o resultado impresso no console?\n  let x = \"8\";\n  let y = 2;\n  console.log(x + y);\n  console.log(Number(x) + y);",
+      "options": {
+        "A": "10 e 10",
+        "B": "\"82\" e 10",
+        "C": "82 e \"10\"",
+        "D": "\"10\" e \"82\"",
+        "E": "NaN e 10"
+      },
+      "correct": "B",
+      "explanation": "Com string \"8\" e número 2 , + concatena ( \"82\" ); Number(\"8\") + 2 soma numericamente ( 10 ).",
+      "module": "2 — Variáveis, tipos de dados e lógica (Questões 11 a 30)"
+    },
+    {
+      "id": "frontend-021",
+      "number": 21,
+      "title": "let, const e var",
+      "statement": "Qual código provoca erro em tempo de execução ao tentar reatribuir uma variável?",
+      "options": {
+        "A": "let pontos = 10; pontos = 20;",
+        "B": "var pontos = 10; pontos = 20;",
+        "C": "const pontos = 10; pontos = 20;",
+        "D": "let pontos; pontos = 15;",
+        "E": "const lista = [1, 2]; lista.push(3);"
+      },
+      "correct": "C",
+      "explanation": "Reatribuir uma variável declarada com const ( pontos = 20 ) lança TypeError .",
+      "module": "2 — Variáveis, tipos de dados e lógica (Questões 11 a 30)"
+    },
+    {
+      "id": "frontend-022",
+      "number": 22,
+      "title": "Tipos de dados",
+      "statement": "Qual das opções representa corretamente um Object literal em JavaScript?",
+      "options": {
+        "A": "let aluno = (\"Ana\", 16);",
+        "B": "let aluno = { nome: \"Ana\", idade: 16 };",
+        "C": "let aluno = [\"nome: Ana\", \"idade: 16\"];",
+        "D": "let aluno = <nome>Ana</nome>;",
+        "E": "let aluno = nome => \"Ana\";"
+      },
+      "correct": "B",
+      "explanation": "Objetos literais em JavaScript usam chaves {} e pares chave: valor .",
+      "module": "2 — Variáveis, tipos de dados e lógica (Questões 11 a 30)"
+    },
+    {
+      "id": "frontend-023",
+      "number": 23,
+      "title": "Operadores lógicos e relacionais",
+      "statement": "Qual será o valor final de situacao ?\n  let frequencia = 80;\n  let media = 7;\n  let situacao = !(frequencia < 75) && media >= 7;",
+      "options": {
+        "A": "false",
+        "B": "true",
+        "C": "80",
+        "D": "7",
+        "E": "undefined"
+      },
+      "correct": "B",
+      "explanation": "frequencia < 75 ( 80 < 75 ) é false ; !false vira true ; media >= 7 ( 7 >= 7 ) é true ; true && true resulta em true .",
+      "module": "2 — Variáveis, tipos de dados e lógica (Questões 11 a 30)"
+    },
+    {
+      "id": "frontend-024",
+      "number": 24,
+      "title": "Estruturas condicionais",
+      "statement": "Analise o código:\n  let saldo = 0;\n  if (saldo) {\n    console.log(\"Tem saldo\");\n  } else {\n    console.log(\"Sem saldo\");\n  }\nPor que \"Sem saldo\" é exibido?",
+      "options": {
+        "A": "Porque 0 é considerado um valor falsy em contextos booleanos no JavaScript.",
+        "B": "Porque o operador if exige sempre uma comparação com === .",
+        "C": "Porque 0 equivale a undefined .",
+        "D": "Porque else executa sempre que há números inteiros.",
+        "E": "Porque saldo não foi declarado com const ."
+      },
+      "correct": "A",
+      "explanation": "O número 0 é um valor falsy em JavaScript, fazendo o if (saldo) entrar no bloco else .",
+      "module": "2 — Variáveis, tipos de dados e lógica (Questões 11 a 30)"
+    },
+    {
+      "id": "frontend-025",
+      "number": 25,
+      "title": "Interpretação de expressões e resultados",
+      "statement": "Qual será a saída no console?\n  let a = 5;\n  let b = 3;\n  let c = (a > b) ? a * 2 : b * 2;\n  console.log(c);",
+      "options": {
+        "A": "6",
+        "B": "8",
+        "C": "10",
+        "D": "true",
+        "E": "false"
+      },
+      "correct": "C",
+      "explanation": "5 > 3 é true , então o operador ternário executa a * 2 ( 5 * 2 = 10 ).",
+      "module": "2 — Variáveis, tipos de dados e lógica (Questões 11 a 30)"
+    },
+    {
+      "id": "frontend-026",
+      "number": 26,
+      "title": "Estruturas condicionais",
+      "statement": "Observe o trecho abaixo:\n \n  let temperatura = 32;\n  if (temperatura > 30) {\n    console.log(\"Quente\");\n  } else if (temperatura > 20) {\n    console.log(\"Agradável\");\n  } else {\n    console.log(\"Frio\");\n  }\nO que é impresso e por quê?",
+      "options": {
+        "A": "\"Agradável\" , porque 32 é maior que 20 .",
+        "B": "\"Quente\" , porque a primeira condição temperatura > 30 é verdadeira e encerra a cadeia if /\nelse if .",
+        "C": "\"Frio\" , porque nenhuma condição é atendida.",
+        "D": "\"Quente\" e \"Agradável\" , porque ambas são verdadeiras.",
+        "E": "Erro de sintaxe por usar dois > na mesma variável."
+      },
+      "correct": "B",
+      "explanation": "Como 32 > 30 é verdadeiro logo no primeiro if , ele imprime \"Quente\" e ignora os ramos seguintes.",
+      "module": "2 — Variáveis, tipos de dados e lógica (Questões 11 a 30)"
+    },
+    {
+      "id": "frontend-027",
+      "number": 27,
+      "title": "Operadores relacionais",
+      "statement": "Qual expressão avalia como true ?",
+      "options": {
+        "A": "10 != \"10\"",
+        "B": "10 !== \"10\"",
+        "C": "5 > 5",
+        "D": "3 <= 2",
+        "E": "\"abc\" === \"ABC\""
+      },
+      "correct": "B",
+      "explanation": "10 !== \"10\" é true porque os tipos ( number vs string ) são diferentes.",
+      "module": "2 — Variáveis, tipos de dados e lógica (Questões 11 a 30)"
+    },
+    {
+      "id": "frontend-028",
+      "number": 28,
+      "title": "Declaração de variáveis",
+      "statement": "Qual nome de variável é inválido em JavaScript por violar regras de identificadores?",
+      "options": {
+        "A": "nomeCompleto",
+        "B": "_contador",
+        "C": "$precoTotal",
+        "D": "2lugar",
+        "E": "anoLetivo2026"
+      },
+      "correct": "D",
+      "explanation": "Identificadores não podem começar com dígito numérico ( 2lugar é inválido).",
+      "module": "2 — Variáveis, tipos de dados e lógica (Questões 11 a 30)"
+    },
+    {
+      "id": "frontend-029",
+      "number": 29,
+      "title": "Interpretação de expressões e resultados",
+      "statement": "Qual será o resultado da expressão abaixo?\n  console.log(10 - \"4\" + 2);",
+      "options": {
+        "A": "\"1042\"",
+        "B": "8",
+        "C": "4",
+        "D": "NaN",
+        "E": "\"62\""
+      },
+      "correct": "B",
+      "explanation": "\"4\" com - é convertido para número 4 : 10 - 4 = 6 , depois 6 + 2 = 8 .",
+      "module": "2 — Variáveis, tipos de dados e lógica (Questões 11 a 30)"
+    },
+    {
+      "id": "frontend-030",
+      "number": 30,
+      "title": "Estruturas condicionais",
+      "statement": "Em qual cenário o uso de else if é mais adequado que vários if independentes?",
+      "options": {
+        "A": "Quando várias ações independentes podem ocorrer ao mesmo tempo.",
+        "B": "Quando há faixas mutuamente exclusivas de avaliação (como faixas de nota ou desconto).",
+        "C": "Quando se deseja repetir um bloco de código 10 vezes.",
+        "D": "Quando não há nenhuma condição a ser testada.",
+        "E": "Quando se quer declarar constantes globais.\nMÓDULO 3 — Funções e métodos (Questões 31 a 46)"
+      },
+      "correct": "B",
+      "explanation": "else if encadeia condições mutuamente exclusivas, escolhendo a primeira que for verdadeira. Lista de 100 Exercícios — Recuperação Final de Desenvolvimento Front End (JS) Page 28 of 31",
+      "module": "2 — Variáveis, tipos de dados e lógica (Questões 11 a 30)"
+    },
+    {
+      "id": "frontend-031",
+      "number": 31,
+      "title": "O que são funções",
+      "statement": "O que é uma função em JavaScript?",
+      "options": {
+        "A": "Um tipo de dado usado apenas para armazenar cores hexadecimais.",
+        "B": "Um bloco de código reutilizável projetado para executar uma tarefa específica quando chamado.",
+        "C": "Uma tag HTML obrigatória para criar botões.",
+        "D": "Um comando que apaga variáveis do navegador.",
+        "E": "Uma estrutura de repetição infinita."
+      },
+      "correct": "B",
+      "explanation": "Funções encapsulam trechos de código reutilizáveis para executar tarefas sob demanda.",
+      "module": "3 — Funções e métodos (Questões 31 a 46)"
+    },
+    {
+      "id": "frontend-032",
+      "number": 32,
+      "title": "Parâmetros e argumentos",
+      "statement": "No código abaixo, o que são a e b , e o que são 4 e 6 ?\n  function somar(a, b) {\n    return a + b;\n  }\n  const total = somar(4, 6);",
+      "options": {
+        "A": "a e b são argumentos; 4 e 6 são parâmetros.",
+        "B": "a e b são parâmetros; 4 e 6 são argumentos.",
+        "C": "Ambos são chamados apenas de variáveis globais.",
+        "D": "4 e 6 são tipos de retorno; a e b são eventos.",
+        "E": "Nenhum dos dois possui valor durante a execução."
+      },
+      "correct": "B",
+      "explanation": "a e b na definição são parâmetros; 4 e 6 passados na chamada são argumentos.",
+      "module": "3 — Funções e métodos (Questões 31 a 46)"
+    },
+    {
+      "id": "frontend-033",
+      "number": 33,
+      "title": "Return",
+      "statement": "Qual é o efeito da palavra-chave return dentro de uma função?",
+      "options": {
+        "A": "Imprime automaticamente o valor na tela do usuário.",
+        "B": "Encerra a execução da função e devolve um valor para quem a chamou.",
+        "C": "Reinicia a página HTML inteira.",
+        "D": "Transforma qualquer variável local em constante global.",
+        "E": "Cria um novo evento de clique."
+      },
+      "correct": "B",
+      "explanation": "return devolve um valor ao chamador e encerra imediatamente a execução da função.",
+      "module": "3 — Funções e métodos (Questões 31 a 46)"
+    },
+    {
+      "id": "frontend-034",
+      "number": 34,
+      "title": "Funções com e sem retorno explícito",
+      "statement": "Qual será o valor de retorno na execução abaixo?\n  function mostrarAviso(msg) {\n    console.log(msg);\n  }\n  const retorno = mostrarAviso(\"Atenção\");",
+      "options": {
+        "A": "\"Atenção\"",
+        "B": "true",
+        "C": "undefined",
+        "D": "null",
+        "E": "0"
+      },
+      "correct": "C",
+      "explanation": "Funções sem return explícito retornam undefined por padrão.",
+      "module": "3 — Funções e métodos (Questões 31 a 46)"
+    },
+    {
+      "id": "frontend-035",
+      "number": 35,
+      "title": "Arrow Functions",
+      "statement": "Qual das alternativas apresenta uma Arrow Function válida que calcula o dobro de um número n ?",
+      "options": {
+        "A": "const dobro = function -> n * 2;",
+        "B": "const dobro = (n) => { return n * 2; };",
+        "C": "arrow dobro(n) { return n * 2; }",
+        "D": "let dobro <= (n) => n * 2;",
+        "E": "function => dobro(n) { return n * 2; }"
+      },
+      "correct": "B",
+      "explanation": "const dobro = (n) => { return n * 2; }; é uma sintaxe válida de Arrow Function.",
+      "module": "3 — Funções e métodos (Questões 31 a 46)"
+    },
+    {
+      "id": "frontend-036",
+      "number": 36,
+      "title": "Arrow Functions",
+      "statement": "Qual será o resultado impresso?\n  const multiplicar = (x, y) => x * y;\n  console.log(multiplicar(3, 5));",
+      "options": {
+        "A": "8",
+        "B": "15",
+        "C": "35",
+        "D": "undefined",
+        "E": "Erro de sintaxe por faltar return explícito."
+      },
+      "correct": "B",
+      "explanation": "Arrow function com corpo conciso sem chaves retorna implicitamente 3 * 5 = 15 .",
+      "module": "3 — Funções e métodos (Questões 31 a 46)"
+    },
+    {
+      "id": "frontend-037",
+      "number": 37,
+      "title": "Diferença entre funções e métodos",
+      "statement": "Qual é a diferença conceitual principal entre uma função comum e um método em JavaScript?",
+      "options": {
+        "A": "Funções só funcionam com números e métodos só funcionam com strings.",
+        "B": "Um método é uma função associada a um objeto (propriedade que é uma função), enquanto uma\nfunção pode existir de forma independente.",
+        "C": "Métodos não podem receber argumentos e funções não podem retornar valores.",
+        "D": "Funções usam => e métodos nunca podem usar => .",
+        "E": "Não existe diferença; os termos são incompatíveis."
+      },
+      "correct": "B",
+      "explanation": "Métodos são funções vinculadas a objetos; funções podem ser declaradas e chamadas de forma avulsa.",
+      "module": "3 — Funções e métodos (Questões 31 a 46)"
+    },
+    {
+      "id": "frontend-038",
+      "number": 38,
+      "title": "Chamada e execução de funções",
+      "statement": "Observe o código:\n  function saudar(nome = \"Visitante\") {\n    return \"Olá, \" + nome;\n  }\n  console.log(saudar());\n  console.log(saudar(\"Lucas\"));\nO que será exibido no console?",
+      "options": {
+        "A": "\"Olá, undefined\" e \"Olá, Lucas\"",
+        "B": "\"Olá, Visitante\" e \"Olá, Lucas\"",
+        "C": "\"Olá, Visitante\" e \"Olá, Visitante\"",
+        "D": "Erro porque nenhum argumento foi passado na primeira chamada.",
+        "E": "\"Olá, \" e \"Olá, Lucas\""
+      },
+      "correct": "B",
+      "explanation": "Sem argumento, nome assume o valor padrão \"Visitante\" ; com \"Lucas\" , usa \"Lucas\" .",
+      "module": "3 — Funções e métodos (Questões 31 a 46)"
+    },
+    {
+      "id": "frontend-039",
+      "number": 39,
+      "title": "Interpretação de códigos",
+      "statement": "Qual será o valor final de precoFinal ?\n  function aplicarDesconto(valor, percentual) {\n    const desconto = valor * (percentual / 100);\n    return valor - desconto;\n  }\n  const precoFinal = aplicarDesconto(200, 15);",
+      "options": {
+        "A": "30",
+        "B": "185",
+        "C": "170",
+        "D": "215",
+        "E": "15"
+      },
+      "correct": "C",
+      "explanation": "desconto = 200 * (15 / 100) = 30 ; retorno 200 - 30 = 170 .",
+      "module": "3 — Funções e métodos (Questões 31 a 46)"
+    },
+    {
+      "id": "frontend-040",
+      "number": 40,
+      "title": "Declaração de funções",
+      "statement": "Qual das opções declara corretamente uma função tradicional chamada verificarMaioridade que\nrecebe idade ?",
+      "options": {
+        "A": "function verificarMaioridade(idade) { return idade >= 18; }",
+        "B": "def verificarMaioridade(idade): return idade >= 18",
+        "C": "create function verificarMaioridade = (idade) { idade >= 18 }",
+        "D": "function = verificarMaioridade(idade) => idade >= 18",
+        "E": "var verificarMaioridade = function() { idade >= 18 }"
+      },
+      "correct": "A",
+      "explanation": "function verificarMaioridade(idade) { return idade >= 18; } segue a declaração padrão de função.",
+      "module": "3 — Funções e métodos (Questões 31 a 46)"
+    },
+    {
+      "id": "frontend-041",
+      "number": 41,
+      "title": "Interpretação de códigos",
+      "statement": "O que acontece ao executar este código?\n  function somar(a, b) {\n    return a + b;\n    console.log(\"Linha após return\");\n  }\n  console.log(somar(2, 3));",
+      "options": {
+        "A": "Imprime 5 e depois \"Linha após return\" .",
+        "B": "Imprime \"Linha após return\" e depois 5 .",
+        "C": "Imprime 5 , e a linha após return não é executada porque return encerra a função.",
+        "D": "Gera erro por ter console.log dentro da função.",
+        "E": "Retorna undefined ."
+      },
+      "correct": "C",
+      "explanation": "A função retorna 5 e encerra antes de alcançar o console.log(\"Linha após return\") .",
+      "module": "3 — Funções e métodos (Questões 31 a 46)"
+    },
+    {
+      "id": "frontend-042",
+      "number": 42,
+      "title": "Diferença entre funções e métodos",
+      "statement": "Em localStorage.setItem(\"tema\", \"escuro\") e console.log(\"Oi\") , o que setItem e log\nrepresentam?",
+      "options": {
+        "A": "Variáveis constantes.",
+        "B": "Métodos invocados sobre objetos ( localStorage e console ).",
+        "C": "Tags HTML embutidas.",
+        "D": "Operadores lógicos.",
+        "E": "Tipos primitivos."
+      },
+      "correct": "B",
+      "explanation": "setItem é método de localStorage e log é método de console .",
+      "module": "3 — Funções e métodos (Questões 31 a 46)"
+    },
+    {
+      "id": "frontend-043",
+      "number": 43,
+      "title": "Interpretação de códigos",
+      "statement": "Qual será o resultado exibido no console?\n  let contador = 10;\n  function incrementar() {\n    let contador = 5;\n    return contador + 1;\n  }\n  console.log(incrementar());\n  console.log(contador);",
+      "options": {
+        "A": "6 e 6",
+        "B": "11 e 10",
+        "C": "6 e 10",
+        "D": "5 e 5",
+        "E": "11 e 11"
+      },
+      "correct": "C",
+      "explanation": "contador dentro de incrementar() tem escopo local ( 5 + 1 = 6 ), enquanto o contador externo permanece 10 .",
+      "module": "3 — Funções e métodos (Questões 31 a 46)"
+    },
+    {
+      "id": "frontend-044",
+      "number": 44,
+      "title": "Chamada e execução de funções",
+      "statement": "Qual é a diferença entre escrever minhaFuncao (sem parênteses) e minhaFuncao() (com parênteses)?",
+      "options": {
+        "A": "Nenhuma; ambos executam a função imediatamente.",
+        "B": "minhaFuncao referencia a função em si (sem executá-la naquele ponto), enquanto minhaFuncao()\ninvoca e executa a função.",
+        "C": "minhaFuncao() apaga a função da memória.",
+        "D": "minhaFuncao só funciona em arquivos CSS.",
+        "E": "Sem parênteses ocorre erro de compilação obrigatoriamente."
+      },
+      "correct": "B",
+      "explanation": "Sem () , você passa/referencia a função; com () , você a invoca e executa.",
+      "module": "3 — Funções e métodos (Questões 31 a 46)"
+    },
+    {
+      "id": "frontend-045",
+      "number": 45,
+      "title": "Arrow Functions",
+      "statement": "Qual alternativa apresenta uma declaração de Arrow Function com erro de sintaxe?",
+      "options": {
+        "A": "const saudacao = () => \"Oi\";",
+        "B": "const quadrado = x => x * x;",
+        "C": "const soma = (a, b) => a + b;",
+        "D": "const malFormada = => 10;",
+        "E": "const dobro = (n) => { return n * 2; };"
+      },
+      "correct": "D",
+      "explanation": "A sintaxe => exige parênteses quando não há parâmetro único ( () => 10 é válido; => 10 é erro de sintaxe).",
+      "module": "3 — Funções e métodos (Questões 31 a 46)"
+    },
+    {
+      "id": "frontend-046",
+      "number": 46,
+      "title": "Interpretação de códigos",
+      "statement": "Considere a função:\n  function calcularMedia(n1, n2) {\n    return (n1 + n2) / 2;\n  }\n  const mediaFinal = calcularMedia(8, 6);\n  const status = mediaFinal >= 7 ? \"Aprovado\" : \"Em recuperação\";\nQuais são os valores de mediaFinal e status ?",
+      "options": {
+        "A": "7 e \"Aprovado\"",
+        "B": "14 e \"Aprovado\"",
+        "C": "7 e \"Em recuperação\"",
+        "D": "6 e \"Em recuperação\"",
+        "E": "8 e \"Aprovado\"\nMÓDULO 4 — LocalStorage e SessionStorage (Questões 47 a 60)"
+      },
+      "correct": "A",
+      "explanation": "(8 + 6) / 2 = 7 ; como 7 >= 7 , status recebe \"Aprovado\" .",
+      "module": "3 — Funções e métodos (Questões 31 a 46)"
+    },
+    {
+      "id": "frontend-047",
+      "number": 47,
+      "title": "O que são e para que servem",
+      "statement": "Para que servem localStorage e sessionStorage no navegador?",
+      "options": {
+        "A": "Para armazenar dados no lado do cliente (navegador) na forma de pares chave-valor.",
+        "B": "Para criar tabelas SQL em servidores externos.",
+        "C": "Para estilizar botões com animações CSS.",
+        "D": "Para substituir a conexão HTTPS por HTTP.",
+        "E": "Para instalar programas nativos no sistema operacional."
+      },
+      "correct": "A",
+      "explanation": "localStorage e sessionStorage são APIs de armazenamento web no navegador baseadas em chave-valor.",
+      "module": "4 — LocalStorage e SessionStorage (Questões 47 a 60)"
+    },
+    {
+      "id": "frontend-048",
+      "number": 48,
+      "title": "Diferenças entre LocalStorage e SessionStorage",
+      "statement": "Qual é a principal diferença de tempo de vida/persistência entre localStorage e sessionStorage ?",
+      "options": {
+        "A": "sessionStorage dura para sempre e localStorage é apagado ao mover o mouse.",
+        "B": "localStorage persiste mesmo após fechar o navegador ou reiniciar a máquina (até ser\nremovido/limpo), enquanto sessionStorage dura enquanto a aba/sessão estiver aberta.",
+        "C": "localStorage só funciona em modo anônimo e sessionStorage funciona em todas as abas\nsimultaneamente.",
+        "D": "sessionStorage armazena arquivos de vídeo e localStorage armazena apenas números.",
+        "E": "Não há diferença alguma entre eles."
+      },
+      "correct": "B",
+      "explanation": "localStorage persiste entre sessões/fechamento do navegador; sessionStorage é vinculado à sessão da aba.",
+      "module": "4 — LocalStorage e SessionStorage (Questões 47 a 60)"
+    },
+    {
+      "id": "frontend-049",
+      "number": 49,
+      "title": "setItem()",
+      "statement": "Qual comando salva corretamente o valor \"claro\" sob a chave \"tema\" no localStorage ?",
+      "options": {
+        "A": "localStorage.setItem(\"tema\", \"claro\");",
+        "B": "localStorage.save(\"tema\", \"claro\");",
+        "C": "localStorage.setItem(\"tema=claro\");",
+        "D": "localStorage.add(\"tema\", \"claro\");",
+        "E": "localStorage.put(\"tema\", \"claro\");"
+      },
+      "correct": "A",
+      "explanation": "localStorage.setItem(chave, valor) grava um par chave-valor.",
+      "module": "4 — LocalStorage e SessionStorage (Questões 47 a 60)"
+    },
+    {
+      "id": "frontend-050",
+      "number": 50,
+      "title": "getItem()",
+      "statement": "Qual método recupera o valor associado à chave \"usuario\" no sessionStorage ?",
+      "options": {
+        "A": "sessionStorage.read(\"usuario\")",
+        "B": "sessionStorage.getItem(\"usuario\")",
+        "C": "sessionStorage.fetch(\"usuario\")",
+        "D": "sessionStorage.pull(\"usuario\")",
+        "E": "sessionStorage.get(\"usuario\", true)"
+      },
+      "correct": "B",
+      "explanation": "sessionStorage.getItem(chave) lê o valor armazenado para a chave informada.",
+      "module": "4 — LocalStorage e SessionStorage (Questões 47 a 60)"
+    },
+    {
+      "id": "frontend-051",
+      "number": 51,
+      "title": "removeItem()",
+      "statement": "O que faz localStorage.removeItem(\"token\") ?",
+      "options": {
+        "A": "Apaga todos os dados de localStorage e sessionStorage de todos os sites.",
+        "B": "Remove apenas o item cuja chave é \"token\" no localStorage .",
+        "C": "Altera o valor de \"token\" para null sem excluir a chave.",
+        "D": "Fecha a aba atual do navegador.",
+        "E": "Renomeia a chave \"token\" para \"removido\" ."
+      },
+      "correct": "B",
+      "explanation": "removeItem(\"token\") exclui apenas a entrada \"token\" do localStorage .",
+      "module": "4 — LocalStorage e SessionStorage (Questões 47 a 60)"
+    },
+    {
+      "id": "frontend-052",
+      "number": 52,
+      "title": "clear()",
+      "statement": "Qual é o efeito de chamar sessionStorage.clear() ?",
+      "options": {
+        "A": "Remove apenas o primeiro item salvo na sessão.",
+        "B": "Remove todas as chaves e valores armazenados no sessionStorage daquela origem.",
+        "C": "Recarrega a página e mantém todos os dados intactos.",
+        "D": "Exporta os dados para um arquivo .csv .",
+        "E": "Bloqueia novas chamadas a setItem ."
+      },
+      "correct": "B",
+      "explanation": "clear() apaga todos os itens armazenados naquele storage para a origem atual.",
+      "module": "4 — LocalStorage e SessionStorage (Questões 47 a 60)"
+    },
+    {
+      "id": "frontend-053",
+      "number": 53,
+      "title": "Armazenamento e recuperação de informações",
+      "statement": "O que localStorage.getItem(\"chaveInexistente\") retorna quando a chave nunca foi salva?",
+      "options": {
+        "A": "\"\" (string vazia)",
+        "B": "0",
+        "C": "null",
+        "D": "false",
+        "E": "Lança um erro fatal no navegador."
+      },
+      "correct": "C",
+      "explanation": "Quando uma chave não existe no storage, getItem() retorna null .",
+      "module": "4 — LocalStorage e SessionStorage (Questões 47 a 60)"
+    },
+    {
+      "id": "frontend-054",
+      "number": 54,
+      "title": "Persistência dos dados",
+      "statement": "Um usuário preenche um rascunho de post em localStorage e fecha o navegador. Ao abrir o\nnavegador novamente no dia seguinte no mesmo domínio, o que ocorre?",
+      "options": {
+        "A": "O dado continua disponível no localStorage , salvo se o usuário ou aplicação o tiver removido ou\nlimpado os dados do site.",
+        "B": "O dado é apagado automaticamente às 00h de todo dia.",
+        "C": "O dado migra automaticamente para outro navegador (ex.: do Chrome para o Safari).",
+        "D": "O dado é criptografado e fica ilegível para getItem .",
+        "E": "O navegador bloqueia a leitura de localStorage após fechar a janela."
+      },
+      "correct": "A",
+      "explanation": "Dados no localStorage persistem após fechar e reabrir o navegador, salvo limpeza manual ou por código. Lista de 100 Exercícios — Recuperação Final de Desenvolvimento Front End (JS) Page 29 of 31",
+      "module": "4 — LocalStorage e SessionStorage (Questões 47 a 60)"
+    },
+    {
+      "id": "frontend-055",
+      "number": 55,
+      "title": "Exemplos práticos de utilização",
+      "statement": "Qual das situações abaixo é um exemplo adequado de uso de sessionStorage ?",
+      "options": {
+        "A": "Guardar o progresso temporário de um formulário de várias etapas apenas durante a sessão daquela\naba.",
+        "B": "Armazenar senhas em texto puro de clientes de um banco.",
+        "C": "Substituir um banco de dados central compartilhado entre milhares de usuários.",
+        "D": "Controlar o tráfego de rede de um roteador.",
+        "E": "Compilar código TypeScript."
+      },
+      "correct": "A",
+      "explanation": "Dados temporários da sessão de uma aba (como etapas de um fluxo em andamento) combinam com sessionStorage .",
+      "module": "4 — LocalStorage e SessionStorage (Questões 47 a 60)"
+    },
+    {
+      "id": "frontend-056",
+      "number": 56,
+      "title": "Interpretação de códigos",
+      "statement": "Qual será o resultado exibido no console?\n  localStorage.setItem(\"pontos\", 100);\n  const valor = localStorage.getItem(\"pontos\");\n  console.log(typeof valor, valor + 50);",
+      "options": {
+        "A": "\"number\" e 150",
+        "B": "\"string\" e \"10050\"",
+        "C": "\"object\" e 150",
+        "D": "\"number\" e \"10050\"",
+        "E": "\"undefined\" e NaN"
+      },
+      "correct": "B",
+      "explanation": "localStorage retorna strings ( \"100\" , tipo \"string\" ), e \"100\" + 50 concatena gerando \"10050\" .",
+      "module": "4 — LocalStorage e SessionStorage (Questões 47 a 60)"
+    },
+    {
+      "id": "frontend-057",
+      "number": 57,
+      "title": "Interpretação de códigos",
+      "statement": "Analise a sequência de comandos:\n  sessionStorage.setItem(\"curso\", \"Front End\");\n  sessionStorage.setItem(\"curso\", \"JavaScript\");\n  sessionStorage.removeItem(\"curso\");\n  const resultado = sessionStorage.getItem(\"curso\");\nQual é o valor de resultado ao final?",
+      "options": {
+        "A": "\"Front End\"",
+        "B": "\"JavaScript\"",
+        "C": "null",
+        "D": "\"curso\"",
+        "E": "undefined"
+      },
+      "correct": "C",
+      "explanation": "Após definir \"Front End\" , sobrescrever com \"JavaScript\" e remover com removeItem(\"curso\") , getItem retorna null .",
+      "module": "4 — LocalStorage e SessionStorage (Questões 47 a 60)"
+    },
+    {
+      "id": "frontend-058",
+      "number": 58,
+      "title": "Diferenças entre LocalStorage e SessionStorage",
+      "statement": "Se o usuário abrir a mesma página em duas abas diferentes do navegador, o que acontece com\nsessionStorage ?",
+      "options": {
+        "A": "Ambas as abas compartilham exatamente a mesma área de sessionStorage em tempo real.",
+        "B": "Cada aba possui sua própria sessão isolada de sessionStorage (embora duplicar uma aba possa\ncopiar o estado inicial da sessão).",
+        "C": "sessionStorage funciona apenas na primeira aba aberta.",
+        "D": "A segunda aba apaga o sessionStorage da primeira aba.",
+        "E": "sessionStorage só funciona se houver pelo menos três abas abertas."
+      },
+      "correct": "B",
+      "explanation": "Cada aba mantém seu contexto de sessão de sessionStorage isolado.",
+      "module": "4 — LocalStorage e SessionStorage (Questões 47 a 60)"
+    },
+    {
+      "id": "frontend-059",
+      "number": 59,
+      "title": "Exemplos práticos de utilização",
+      "statement": "Qual código recupera um tema salvo e usa \"light\" como padrão caso nada tenha sido salvo?",
+      "options": {
+        "A": "const tema = localStorage.getItem(\"tema\") || \"light\";",
+        "B": "const tema = localStorage.setItem(\"tema\") ?? \"light\";",
+        "C": "const tema = localStorage.get(\"tema\", \"light\");",
+        "D": "const tema = localStorage.clear(\"light\");",
+        "E": "const tema = localStorage.removeItem(\"tema\") || \"light\";"
+      },
+      "correct": "A",
+      "explanation": "localStorage.getItem(\"tema\") || \"light\" retorna o valor salvo ou \"light\" se for null .",
+      "module": "4 — LocalStorage e SessionStorage (Questões 47 a 60)"
+    },
+    {
+      "id": "frontend-060",
+      "number": 60,
+      "title": "Interpretação de códigos",
+      "statement": "Observe o trecho:\n  localStorage.setItem(\"a\", \"1\");\n  localStorage.setItem(\"b\", \"2\");\n  localStorage.clear();\n  localStorage.setItem(\"c\", \"3\");\nQuais chaves permanecem no localStorage ao final?",
+      "options": {
+        "A": "\"a\" , \"b\" e \"c\"",
+        "B": "\"a\" e \"b\"",
+        "C": "Apenas \"c\"",
+        "D": "Nenhuma chave permanece.",
+        "E": "Apenas \"b\" e \"c\" .\nMÓDULO 5 — Modal (Questões 61 a 74)"
+      },
+      "correct": "C",
+      "explanation": "clear() apaga \"a\" e \"b\" , e depois setItem(\"c\", \"3\") salva apenas \"c\" .",
+      "module": "4 — LocalStorage e SessionStorage (Questões 47 a 60)"
+    },
+    {
+      "id": "frontend-061",
+      "number": 61,
+      "title": "O que é um Modal",
+      "statement": "O que é um Modal em interfaces web (Front End)?",
+      "options": {
+        "A": "Um componente ou janela sobreposta ao conteúdo principal da página para exigir atenção, exibir\ninformações ou solicitar confirmação.",
+        "B": "Um tipo de banco de dados NoSQL.",
+        "C": "Uma folha de estilo obrigatória para rodapés.",
+        "D": "Um comando que fecha o sistema operacional.",
+        "E": "Uma função matemática de média estatística."
+      },
+      "correct": "A",
+      "explanation": "Um modal é uma janela/camada sobreposta que exige foco ou exibe informações/ações contextuais.",
+      "module": "5 — Modal (Questões 61 a 74)"
+    },
+    {
+      "id": "frontend-062",
+      "number": 62,
+      "title": "Para que serve",
+      "statement": "Qual é uma utilidade comum de um modal em uma aplicação web?",
+      "options": {
+        "A": "Confirmar a exclusão de um item, exibir avisos importantes ou apresentar um formulário rápido sem\nsair da página.",
+        "B": "Substituir completamente a barra de endereços do navegador.",
+        "C": "Compilar arquivos JavaScript mais rápido.",
+        "D": "Aumentar a resolução física do monitor.",
+        "E": "Enviar e-mails sem servidor."
+      },
+      "correct": "A",
+      "explanation": "Confirmações, avisos e formulários rápidos são usos clássicos de modais.",
+      "module": "5 — Modal (Questões 61 a 74)"
+    },
+    {
+      "id": "frontend-063",
+      "number": 63,
+      "title": "Manipulação de elementos HTML por meio do DOM",
+      "statement": "Como costuma funcionar a abertura e o fechamento de um modal via DOM e CSS?",
+      "options": {
+        "A": "Alterando classes (como adicionar/remover uma classe ativo ou aberto ) ou modificando\nestilos/atributos do elemento do modal no DOM.",
+        "B": "Apagando o arquivo index.html do servidor quando o modal abre.",
+        "C": "Criando um novo arquivo .css a cada clique.",
+        "D": "Usando alert() nativo sempre que uma <div> é clicada.",
+        "E": "Modificando apenas a tag <title> da página."
+      },
+      "correct": "A",
+      "explanation": "Manipular classes CSS (como .aberto ) ou estados visuais no DOM é a forma padrão de abrir/fechar modais.",
+      "module": "5 — Modal (Questões 61 a 74)"
+    },
+    {
+      "id": "frontend-064",
+      "number": 64,
+      "title": "Eventos de clique",
+      "statement": "Qual método do DOM é comumente usado para registrar um evento de clique em um botão de abrir\nmodal?",
+      "options": {
+        "A": "botao.onClickEvent(...)",
+        "B": "botao.addEventListener(\"click\", abrirModal)",
+        "C": "botao.aoClicar(abrirModal)",
+        "D": "botao.listenClick(abrirModal)",
+        "E": "botao.clickEvent(abrirModal)"
+      },
+      "correct": "B",
+      "explanation": "addEventListener(\"click\", handler) registra o ouvinte de clique no elemento.",
+      "module": "5 — Modal (Questões 61 a 74)"
+    },
+    {
+      "id": "frontend-065",
+      "number": 65,
+      "title": "Manipulação de elementos HTML por meio do DOM",
+      "statement": "Qual método seleciona o primeiro elemento HTML que corresponde ao seletor CSS \"#modal-\ncadastro\" ?",
+      "options": {
+        "A": "document.querySelector(\"#modal-cadastro\")",
+        "B": "document.getElement(\"#modal-cadastro\")",
+        "C": "document.selectAll(\"#modal-cadastro\")",
+        "D": "document.find(\"#modal-cadastro\")",
+        "E": "document.pegarId(\"#modal-cadastro\")"
+      },
+      "correct": "A",
+      "explanation": "document.querySelector(\"#modal-cadastro\") seleciona o elemento pelo seletor de ID.",
+      "module": "5 — Modal (Questões 61 a 74)"
+    },
+    {
+      "id": "frontend-066",
+      "number": 66,
+      "title": "Como funciona sua abertura e fechamento",
+      "statement": "Dado o CSS:\n  .modal { display: none; }\n  .modal.aberto { display: flex; }\nE o elemento const modal = document.querySelector(\".modal\"); , qual comando abre o modal?",
+      "options": {
+        "A": "modal.classList.add(\"aberto\");",
+        "B": "modal.classList.remove(\"aberto\");",
+        "C": "modal.style.display = \"none\";",
+        "D": "modal.hidden = true;",
+        "E": "modal.remove();"
+      },
+      "correct": "A",
+      "explanation": "modal.classList.add(\"aberto\") adiciona a classe que ativa display: flex .",
+      "module": "5 — Modal (Questões 61 a 74)"
+    },
+    {
+      "id": "frontend-067",
+      "number": 67,
+      "title": "Como funciona sua abertura e fechamento",
+      "statement": "Com base no mesmo CSS da questão anterior, qual comando fecha o modal removendo a classe\n\"aberto\" ?",
+      "options": {
+        "A": "modal.classList.toggle(\"aberto\");",
+        "B": "modal.classList.remove(\"aberto\");",
+        "C": "modal.classList.contains(\"aberto\");",
+        "D": "modal.style.display = \"block\";",
+        "E": "modal.innerHTML = \"\";"
+      },
+      "correct": "B",
+      "explanation": "modal.classList.remove(\"aberto\") remove a classe e volta o modal para display: none .",
+      "module": "5 — Modal (Questões 61 a 74)"
+    },
+    {
+      "id": "frontend-068",
+      "number": 68,
+      "title": "Interação com JavaScript",
+      "statement": "Observe o código abaixo:\n  const btnAbrir = document.querySelector(\"#abrir\");\n  const btnFechar = document.querySelector(\"#fechar\");\n  const modal = document.querySelector(\"#meuModal\");\n  btnAbrir.addEventListener(\"click\", () => {\n    modal.classList.add(\"visivel\");\n  });\n  btnFechar.addEventListener(\"click\", () => {\n    modal.classList.remove(\"visivel\");\n  });\nQual é o comportamento desse código?",
+      "options": {
+        "A": "Ao clicar em #abrir , adiciona a classe \"visivel\" ao modal; ao clicar em #fechar , remove essa\nclasse.",
+        "B": "Ao clicar em #abrir , remove o elemento #meuModal do DOM.",
+        "C": "Abre o modal automaticamente ao carregar a página, sem clique.",
+        "D": "Alterna entre #abrir e #fechar apagando os dois botões.",
+        "E": "Exibe apenas o texto \"visivel\" no console."
+      },
+      "correct": "A",
+      "explanation": "Cada botão adiciona ou remove a classe \"visivel\" no elemento #meuModal ao ser clicado.",
+      "module": "5 — Modal (Questões 61 a 74)"
+    },
+    {
+      "id": "frontend-069",
+      "number": 69,
+      "title": "Exemplos práticos de utilização",
+      "statement": "Em muitos modais, clicar fora da caixa de diálogo (no fundo escuro/overlay) também deve fechar o\nmodal. Qual verificação detecta que o clique foi exatamente no fundo e não no conteúdo interno?",
+      "options": {
+        "A": "if (event.target === overlay) { fecharModal(); }",
+        "B": "if (event.key === \"Enter\") { fecharModal(); }",
+        "C": "localStorage.clear();",
+        "D": "event.preventDefault(false);",
+        "E": "modal.style.color = \"red\";"
+      },
+      "correct": "A",
+      "explanation": "Comparar event.target === overlay verifica se o clique ocorreu exatamente no fundo e não em um filho interno.",
+      "module": "5 — Modal (Questões 61 a 74)"
+    },
+    {
+      "id": "frontend-070",
+      "number": 70,
+      "title": "Manipulação de elementos HTML por meio do DOM",
+      "statement": "Qual é a diferença entre document.querySelector(\".item\") e\ndocument.querySelectorAll(\".item\") ?",
+      "options": {
+        "A": "querySelector retorna o primeiro elemento correspondente (ou null ), enquanto\nquerySelectorAll retorna uma lista ( NodeList ) com todos os elementos correspondentes.",
+        "B": "querySelectorAll retorna apenas um elemento e querySelector retorna um array de números.",
+        "C": "querySelector só funciona com IDs ( # ) e querySelectorAll só funciona com classes ( . ).",
+        "D": "Não há diferença; ambos retornam exatamente o mesmo valor.",
+        "E": "querySelector apaga os elementos encontrados."
+      },
+      "correct": "A",
+      "explanation": "querySelector retorna apenas o primeiro match; querySelectorAll retorna todos os elementos correspondentes.",
+      "module": "5 — Modal (Questões 61 a 74)"
+    },
+    {
+      "id": "frontend-071",
+      "number": 71,
+      "title": "Interpretação de códigos",
+      "statement": "Qual é o erro no código abaixo caso o botão com ID btn-abrir não exista no HTML no momento da\nexecução?\n  const btn = document.querySelector(\"#btn-abrir\");\n  btn.addEventListener(\"click\", () => {\n    console.log(\"Modal aberto\");\n  });",
+      "options": {
+        "A": "querySelector retorna null , e tentar chamar .addEventListener(...) em null gera\nTypeError .",
+        "B": "addEventListener não aceita arrow function.",
+        "C": "console.log não pode ser usado dentro de eventos de clique.",
+        "D": "Faltou colocar async na função.",
+        "E": "O seletor deveria usar .btn-abrir sem # mesmo sendo ID."
+      },
+      "correct": "A",
+      "explanation": "Se #btn-abrir não existir, querySelector retorna null e chamar .addEventListener dispara TypeError .",
+      "module": "5 — Modal (Questões 61 a 74)"
+    },
+    {
+      "id": "frontend-072",
+      "number": 72,
+      "title": "Exemplos práticos de utilização",
+      "statement": "Qual ação é recomendável ao fechar um modal que contém um formulário de contato?",
+      "options": {
+        "A": "Ocultar/fechar o modal (e, se desejado, limpar campos ou mensagens de erro pendentes) para que\nfique pronto para a próxima abertura.",
+        "B": "Remover o arquivo style.css da página.",
+        "C": "Desativar o evento de clique permanentemente.",
+        "D": "Salvar o estado \"fechado\" dentro de uma tag <meta> .",
+        "E": "Recarregar o sistema operacional."
+      },
+      "correct": "A",
+      "explanation": "Fechar o modal e limpar estados/campos residuais mantém a experiência limpa na próxima abertura.",
+      "module": "5 — Modal (Questões 61 a 74)"
+    },
+    {
+      "id": "frontend-073",
+      "number": 73,
+      "title": "Manipulação de elementos HTML por meio do DOM",
+      "statement": "O que faz elemento.classList.toggle(\"ativo\") ?",
+      "options": {
+        "A": "Adiciona \"ativo\" se a classe não estiver presente, ou remove \"ativo\" se já estiver presente.",
+        "B": "Remove todas as outras classes do elemento e deixa apenas \"ativo\" .",
+        "C": "Verifica apenas se \"ativo\" existe sem alterar nada.",
+        "D": "Substitui o texto interno do elemento por \"ativo\" .",
+        "E": "Duplica o elemento no HTML."
+      },
+      "correct": "A",
+      "explanation": "classList.toggle() alterna a presença da classe: adiciona se ausente, remove se presente.",
+      "module": "5 — Modal (Questões 61 a 74)"
+    },
+    {
+      "id": "frontend-074",
+      "number": 74,
+      "title": "Interação com JavaScript",
+      "statement": "Por que um modal bem implementado normalmente bloqueia ou dificulta a interação com o fundo da\npágina enquanto está aberto (por meio de um backdrop /overlay)?",
+      "options": {
+        "A": "Para focar a atenção do usuário na janela modal e evitar cliques acidentais nos elementos de trás.",
+        "B": "Porque o navegador não suporta mais de uma <div> visível por vez.",
+        "C": "Para reduzir o tamanho do arquivo JavaScript.",
+        "D": "Porque o HTML proíbe botões fora de modais.",
+        "E": "Para apagar o localStorage automaticamente.\nMÓDULO 6 — JSON (Questões 75 a 87)"
+      },
+      "correct": "A",
+      "explanation": "O overlay/backdrop ajuda a direcionar o foco do usuário para o modal e impedir interações indesejadas atrás dele.",
+      "module": "5 — Modal (Questões 61 a 74)"
+    },
+    {
+      "id": "frontend-075",
+      "number": 75,
+      "title": "O que é JSON",
+      "statement": "O que significa a sigla JSON?",
+      "options": {
+        "A": "JavaScript Serialized Object Notation",
+        "B": "JavaScript Object Notation",
+        "C": "Java Standard Output Network",
+        "D": "Joint System Object Name",
+        "E": "JavaScript Online Node"
+      },
+      "correct": "B",
+      "explanation": "JSON significa JavaScript Object Notation. Lista de 100 Exercícios — Recuperação Final de Desenvolvimento Front End (JS) Page 30 of 31",
+      "module": "6 — JSON (Questões 75 a 87)"
+    },
+    {
+      "id": "frontend-076",
+      "number": 76,
+      "title": "Estrutura de objetos JSON",
+      "statement": "Qual das opções apresenta uma estrutura JSON válida?",
+      "options": {
+        "A": "{ nome: \"Ana\", idade: 17 }",
+        "B": "{\"nome\": \"Ana\", \"idade\": 17}",
+        "C": "[nome = \"Ana\", idade = 17]",
+        "D": "{'nome': 'Ana', 'idade': 17,}",
+        "E": "<json nome=\"Ana\" idade=\"17\" />"
+      },
+      "correct": "B",
+      "explanation": "{\"nome\": \"Ana\", \"idade\": 17} usa aspas duplas em chaves/strings e sintaxe JSON válida.",
+      "module": "6 — JSON (Questões 75 a 87)"
+    },
+    {
+      "id": "frontend-077",
+      "number": 77,
+      "title": "Diferença entre JSON e objetos JavaScript",
+      "statement": "Qual é uma diferença importante entre um objeto literal em JavaScript e um texto no formato JSON?",
+      "options": {
+        "A": "Em JSON padrão, as chaves devem estar entre aspas duplas ( \"chave\" ), e JSON não suporta\nfunções ou undefined como valores válidos.",
+        "B": "Objetos JavaScript não podem ter números e JSON não pode ter strings.",
+        "C": "JSON é uma linguagem de estilização CSS e objetos JavaScript são tags HTML.",
+        "D": "Em JSON, comentários com // são obrigatórios.",
+        "E": "Objetos JavaScript só existem no sessionStorage ."
+      },
+      "correct": "A",
+      "explanation": "JSON exige aspas duplas nas chaves e não permite funções ou undefined .",
+      "module": "6 — JSON (Questões 75 a 87)"
+    },
+    {
+      "id": "frontend-078",
+      "number": 78,
+      "title": "JSON.stringify()",
+      "statement": "Qual é a função de JSON.stringify(objeto) ?",
+      "options": {
+        "A": "Converter um objeto/valor JavaScript em uma string formatada em JSON.",
+        "B": "Converter uma string JSON em um objeto JavaScript.",
+        "C": "Apagar propriedades de um objeto.",
+        "D": "Validar um número de CPF.",
+        "E": "Abrir um modal na tela."
+      },
+      "correct": "A",
+      "explanation": "JSON.stringify() serializa um valor/objeto JS em uma string JSON.",
+      "module": "6 — JSON (Questões 75 a 87)"
+    },
+    {
+      "id": "frontend-079",
+      "number": 79,
+      "title": "JSON.parse()",
+      "statement": "Qual é a função de JSON.parse(textoJson) ?",
+      "options": {
+        "A": "Transformar uma string JSON válida em um objeto/valor JavaScript manipulável.",
+        "B": "Transformar um objeto JavaScript em código HTML.",
+        "C": "Salvar dados diretamente no banco de dados SQL.",
+        "D": "Remover espaços em branco de uma string qualquer.",
+        "E": "Criar um evento de clique."
+      },
+      "correct": "A",
+      "explanation": "JSON.parse() desserializa uma string JSON em um objeto/valor JavaScript.",
+      "module": "6 — JSON (Questões 75 a 87)"
+    },
+    {
+      "id": "frontend-080",
+      "number": 80,
+      "title": "Armazenamento de objetos no LocalStorage",
+      "statement": "Por que costumamos usar JSON.stringify() antes de salvar um objeto no localStorage ?",
+      "options": {
+        "A": "Porque localStorage armazena valores como strings, e JSON.stringify() converte o objeto em\nstring preservando sua estrutura para posterior leitura com JSON.parse() .",
+        "B": "Porque localStorage só aceita números inteiros.",
+        "C": "Porque JSON.stringify() criptografa o objeto com senha.",
+        "D": "Porque localStorage.setItem() não funciona com strings.",
+        "E": "Porque JSON.stringify() apaga o objeto original."
+      },
+      "correct": "A",
+      "explanation": "Como localStorage guarda strings, JSON.stringify() serializa o objeto para salvar e JSON.parse() o restaura depois.",
+      "module": "6 — JSON (Questões 75 a 87)"
+    },
+    {
+      "id": "frontend-081",
+      "number": 81,
+      "title": "Interpretação de códigos",
+      "statement": "Qual será o resultado exibido no console?\n  const aluno = { nome: \"Marina\", turma: \"2B\" };\n  const jsonStr = JSON.stringify(aluno);\n  console.log(typeof jsonStr);",
+      "options": {
+        "A": "\"object\"",
+        "B": "\"string\"",
+        "C": "\"json\"",
+        "D": "\"undefined\"",
+        "E": "\"boolean\""
+      },
+      "correct": "B",
+      "explanation": "JSON.stringify(aluno) retorna uma string .",
+      "module": "6 — JSON (Questões 75 a 87)"
+    },
+    {
+      "id": "frontend-082",
+      "number": 82,
+      "title": "Interpretação de códigos",
+      "statement": "Qual será a saída no console?\n  const jsonRecebido = '{\"produto\":\"Mouse\",\"preco\":80,\"disponivel\":true}';\n  const item = JSON.parse(jsonRecebido);\n  console.log(item.produto, item.preco);",
+      "options": {
+        "A": "\"produto\" e 80",
+        "B": "\"Mouse\" e 80",
+        "C": "undefined e undefined",
+        "D": "jsonRecebido.produto e 80",
+        "E": "Lança erro porque JSON não aceita booleanos."
+      },
+      "correct": "B",
+      "explanation": "Após JSON.parse(jsonRecebido) , item.produto é \"Mouse\" e item.preco é 80 .",
+      "module": "6 — JSON (Questões 75 a 87)"
+    },
+    {
+      "id": "frontend-083",
+      "number": 83,
+      "title": "Conversão de dados",
+      "statement": "O que acontece ao tentar executar JSON.parse(\"{nome: 'João'}\") (com aspas simples e chave sem\naspas)?",
+      "options": {
+        "A": "Retorna { nome: \"João\" } normalmente.",
+        "B": "Lança um SyntaxError , pois a string não está em formato JSON válido.",
+        "C": "Retorna null sem erro.",
+        "D": "Converte para o número 0 .",
+        "E": "Salva automaticamente no sessionStorage ."
+      },
+      "correct": "B",
+      "explanation": "Chaves sem aspas duplas e aspas simples violam a gramática JSON e causam SyntaxError .",
+      "module": "6 — JSON (Questões 75 a 87)"
+    },
+    {
+      "id": "frontend-084",
+      "number": 84,
+      "title": "Armazenamento de objetos no LocalStorage",
+      "statement": "Observe o código abaixo:\n  const config = { tema: \"escuro\", notificacoes: true };\n  localStorage.setItem(\"config\", JSON.stringify(config));\n  const recuperada = JSON.parse(localStorage.getItem(\"config\"));\n  console.log(recuperada.tema);\nQual é o valor impresso no console?",
+      "options": {
+        "A": "\"escuro\"",
+        "B": "true",
+        "C": "null",
+        "D": "\"[object Object]\"",
+        "E": "undefined"
+      },
+      "correct": "A",
+      "explanation": "recuperada volta a ser um objeto com tema: \"escuro\" , imprimindo \"escuro\" .",
+      "module": "6 — JSON (Questões 75 a 87)"
+    },
+    {
+      "id": "frontend-085",
+      "number": 85,
+      "title": "Interpretação de códigos",
+      "statement": "O que ocorre se alguém fizer localStorage.setItem(\"usuario\", { nome: \"Pedro\" }) sem\nJSON.stringify() ?",
+      "options": {
+        "A": "O objeto é salvo intacto e pode ser acessado com localStorage.getItem(\"usuario\").nome .",
+        "B": "O valor é convertido para string ( \"[object Object]\" ), perdendo a estrutura de objeto utilizável.",
+        "C": "O navegador trava imediatamente.",
+        "D": "O item não é salvo no localStorage .",
+        "E": "O valor vira null ."
+      },
+      "correct": "B",
+      "explanation": "Passar um objeto direto a setItem chama .toString() , resultando em \"[object Object]\" .",
+      "module": "6 — JSON (Questões 75 a 87)"
+    },
+    {
+      "id": "frontend-086",
+      "number": 86,
+      "title": "Chaves e valores",
+      "statement": "Qual das alternativas apresenta um par chave-valor válido dentro de um objeto JSON?",
+      "options": {
+        "A": "\"quantidade\": 12",
+        "B": "quantidade: \"12\"",
+        "C": "'ativo': false",
+        "D": "\"func\": () => {}",
+        "E": "\"valor\": undefined"
+      },
+      "correct": "A",
+      "explanation": "\"quantidade\": 12 é um par chave-valor válido em JSON (chave entre aspas duplas e valor numérico).",
+      "module": "6 — JSON (Questões 75 a 87)"
+    },
+    {
+      "id": "frontend-087",
+      "number": 87,
+      "title": "Conversão de dados",
+      "statement": "Qual é o resultado da execução abaixo?\n  const lista = [\"HTML\", \"CSS\", \"JS\"];\n  const texto = JSON.stringify(lista);\n  const deVolta = JSON.parse(texto);\n  console.log(deVolta[1]);",
+      "options": {
+        "A": "\"HTML\"",
+        "B": "\"CSS\"",
+        "C": "\"JS\"",
+        "D": "undefined",
+        "E": "\"[object Array]\"\n \nMÓDULO 7 — Máscaras com JavaScript (Questões 88 a 100)"
+      },
+      "correct": "B",
+      "explanation": "deVolta é o array [\"HTML\", \"CSS\", \"JS\"] , cujo índice 1 é \"CSS\" .",
+      "module": "6 — JSON (Questões 75 a 87)"
+    },
+    {
+      "id": "frontend-088",
+      "number": 88,
+      "title": "O que são máscaras de formulário",
+      "statement": "O que é uma máscara de entrada (máscara de formulário) em JavaScript?",
+      "options": {
+        "A": "Uma formatação aplicada dinamicamente ao valor de um campo de entrada ( <input> ) para guiar ou\npadronizar o formato visual (como CPF, CEP ou telefone).",
+        "B": "Um elemento HTML que esconde o campo da tela permanentemente.",
+        "C": "Uma regra de banco de dados que apaga caracteres inválidos no servidor.",
+        "D": "Um tipo de variável booleana.",
+        "E": "Um comando que envia formulários sem validação."
+      },
+      "correct": "A",
+      "explanation": "Máscaras formatam visualmente a entrada do usuário durante o preenchimento de campos.",
+      "module": "7 — Máscaras com JavaScript (Questões 88 a 100)"
+    },
+    {
+      "id": "frontend-089",
+      "number": 89,
+      "title": "Para que servem",
+      "statement": "Qual é um dos principais benefícios de usar máscaras em campos de formulário no Front End?",
+      "options": {
+        "A": "Melhorar a legibilidade e a padronização da entrada durante a digitação do usuário.",
+        "B": "Substituir completamente a validação de dados no back-end.",
+        "C": "Reduzir o tamanho da imagem de fundo da página.",
+        "D": "Evitar o uso de <input> no HTML.",
+        "E": "Tornar senhas visíveis para todos os usuários."
+      },
+      "correct": "A",
+      "explanation": "Facilitam a leitura e ajudam o usuário a inserir dados no padrão esperado.",
+      "module": "7 — Máscaras com JavaScript (Questões 88 a 100)"
+    },
+    {
+      "id": "frontend-090",
+      "number": 90,
+      "title": "Formatação de CPF, telefone, CEP e outros campos",
+      "statement": "Qual formato padrão de máscara corresponde a um CEP brasileiro?",
+      "options": {
+        "A": "000.000.000-00",
+        "B": "00000-000",
+        "C": "(00) 00000-0000",
+        "D": "00.000.000/0001-00",
+        "E": "00/00/0000"
+      },
+      "correct": "B",
+      "explanation": "CEP no Brasil segue o padrão de 5 dígitos + hífen + 3 dígitos ( 00000-000 ).",
+      "module": "7 — Máscaras com JavaScript (Questões 88 a 100)"
+    },
+    {
+      "id": "frontend-091",
+      "number": 91,
+      "title": "Formatação de CPF, telefone, CEP e outros campos",
+      "statement": "Qual formato padrão de máscara corresponde a um CPF?",
+      "options": {
+        "A": "000.000.000-00",
+        "B": "00000-000",
+        "C": "(00) 0000-0000",
+        "D": "00.000.000/0000-00",
+        "E": "0000-0000"
+      },
+      "correct": "A",
+      "explanation": "CPF segue o padrão 000.000.000-00 (11 dígitos).",
+      "module": "7 — Máscaras com JavaScript (Questões 88 a 100)"
+    },
+    {
+      "id": "frontend-092",
+      "number": 92,
+      "title": "Eventos utilizados na aplicação de máscaras",
+      "statement": "Qual evento de formulário é muito utilizado para formatar o valor de um <input> à medida que o\nconteúdo muda ou o usuário digita/cola texto?",
+      "options": {
+        "A": "\"input\"",
+        "B": "\"resize\"",
+        "C": "\"unload\"",
+        "D": "\"scroll\"",
+        "E": "\"contextmenu\""
+      },
+      "correct": "A",
+      "explanation": "O evento \"input\" dispara sempre que o valor do campo é alterado (digitação, colagem, recorte).",
+      "module": "7 — Máscaras com JavaScript (Questões 88 a 100)"
+    },
+    {
+      "id": "frontend-093",
+      "number": 93,
+      "title": "Manipulação de valores de inputs",
+      "statement": "Dado const inputCep = document.querySelector(\"#cep\"); , como se acessa e altera o texto\ndigitado dentro desse campo de entrada em JavaScript?",
+      "options": {
+        "A": "Por meio da propriedade inputCep.value",
+        "B": "Por meio da propriedade inputCep.href",
+        "C": "Por meio da propriedade inputCep.src",
+        "D": "Por meio da propriedade inputCep.alt",
+        "E": "Por meio da propriedade inputCep.type"
+      },
+      "correct": "A",
+      "explanation": "O conteúdo atual de um <input> é lido e alterado por meio da propriedade .value .",
+      "module": "7 — Máscaras com JavaScript (Questões 88 a 100)"
+    },
+    {
+      "id": "frontend-094",
+      "number": 94,
+      "title": "Interpretação de códigos de máscaras",
+      "statement": "Observe o trecho abaixo:\n  let valor = \"12a34b56\";\n  let apenasNumeros = valor.replace(/\\D/g, \"\");\n  console.log(apenasNumeros);\nO que é exibido no console?",
+      "options": {
+        "A": "\"12a34b56\"",
+        "B": "\"123456\"",
+        "C": "\"ab\"",
+        "D": "123456 (número)",
+        "E": "\"\""
+      },
+      "correct": "B",
+      "explanation": "/\\D/g corresponde a qualquer caractere que não seja dígito ( 0-9 ), removendo \"a\" e \"b\" e deixando \"123456\" .",
+      "module": "7 — Máscaras com JavaScript (Questões 88 a 100)"
+    },
+    {
+      "id": "frontend-095",
+      "number": 95,
+      "title": "Interpretação de códigos de máscaras",
+      "statement": "Analise a função de máscara de CEP abaixo:\n  function mascararCep(cep) {\n    let digitos = cep.replace(/\\D/g, \"\").slice(0, 8);\n    if (digitos.length > 5) {\n      return digitos.slice(0, 5) + \"-\" + digitos.slice(5);\n    }\n    return digitos;\n  }\n  console.log(mascararCep(\"30140071\"));\nQual será o resultado impresso?",
+      "options": {
+        "A": "\"30140071\"",
+        "B": "\"30140-071\"",
+        "C": "\"301-40071\"",
+        "D": "\"30.140-071\"",
+        "E": "30140071"
+      },
+      "correct": "B",
+      "explanation": "\"30140071\" tem 8 dígitos; os 5 primeiros ( \"30140\" ) + \"-\" + os 3 restantes ( \"071\" ) formam \"30140-071\" .",
+      "module": "7 — Máscaras com JavaScript (Questões 88 a 100)"
+    },
+    {
+      "id": "frontend-096",
+      "number": 96,
+      "title": "Interpretação de códigos de máscaras",
+      "statement": "Com a mesma função mascararCep da questão anterior, o que acontece se o usuário digitar \"3014\" (4\ndígitos)?",
+      "options": {
+        "A": "Retorna \"3014-\"",
+        "B": "Retorna \"3014\" (sem hífen, pois digitos.length não é maior que 5 )",
+        "C": "Retorna \"\"",
+        "D": "Retorna null",
+        "E": "Lança erro de sintaxe."
+      },
+      "correct": "B",
+      "explanation": "Como digitos.length é 4 (não maior que 5 ), retorna \"3014\" .",
+      "module": "7 — Máscaras com JavaScript (Questões 88 a 100)"
+    },
+    {
+      "id": "frontend-097",
+      "number": 97,
+      "title": "Exemplos práticos",
+      "statement": "Por que é comum limpar caracteres não numéricos ( replace(/\\D/g, \"\") ) antes de aplicar uma\nmáscara ou antes de enviar o dado para validação/armazenamento?",
+      "options": {
+        "A": "Porque o usuário pode digitar letras, espaços ou colar textos já formatados, e limpar evita duplicação\nde pontos/traços ou caracteres inválidos.",
+        "B": "Porque .replace() apaga a variável da memória.",
+        "C": "Porque números em JavaScript não podem ter mais de 3 dígitos.",
+        "D": "Porque input.value só aceita números inteiros.",
+        "E": "Para transformar o campo <input> em um botão."
+      },
+      "correct": "A",
+      "explanation": "Higienizar com replace(/\\D/g, \"\") remove caracteres indesejados ou formatações prévias antes de aplicar ou salvar o dado.",
+      "module": "7 — Máscaras com JavaScript (Questões 88 a 100)"
+    },
+    {
+      "id": "frontend-098",
+      "number": 98,
+      "title": "Interpretação de códigos de máscaras",
+      "statement": "Qual é o problema no código abaixo ao tentar aplicar uma máscara enquanto o usuário digita?\n  const campo = document.querySelector(\"#cpf\");\n  campo.addEventListener(\"input\", () => {\n    campo.value = campo.value.replace(/\\D/g, \"\");\n  });",
+      "options": {
+        "A": "Ele remove todos os dígitos e deixa apenas pontos e traços.",
+        "B": "Ele remove todos os caracteres não numéricos a cada evento input , impedindo que pontos e traços\npermaneçam formatados no campo (além de poder reposicionar o cursor).",
+        "C": "Ele apaga o localStorage a cada tecla.",
+        "D": "Ele só funciona com const em inputs de texto.",
+        "E": "Ele transforma o valor em undefined ."
+      },
+      "correct": "B",
+      "explanation": "Como o listener apenas remove não-dígitos e não reaplica a máscara, qualquer pontuação é apagada a cada evento \"input\" .",
+      "module": "7 — Máscaras com JavaScript (Questões 88 a 100)"
+    },
+    {
+      "id": "frontend-099",
+      "number": 99,
+      "title": "Formatação de CPF, telefone, CEP e outros campos",
+      "statement": "Em uma máscara de telefone celular brasileiro com DDD, como (31) 98765-4321 , quantos dígitos\nnuméricos existem no total?",
+      "options": {
+        "A": "8 dígitos",
+        "B": "9 dígitos",
+        "C": "10 dígitos",
+        "D": "11 dígitos",
+        "E": "12 dígitos"
+      },
+      "correct": "D",
+      "explanation": "Um celular com DDD de 2 dígitos + 9 dígitos do número soma 11 dígitos no total.",
+      "module": "7 — Máscaras com JavaScript (Questões 88 a 100)"
+    },
+    {
+      "id": "frontend-100",
+      "number": 100,
+      "title": "Exemplos práticos",
+      "statement": "Observe a função abaixo para formatar os dígitos de um CPF:\n  function formatarCpf(texto) {\n    const n = texto.replace(/\\D/g, \"\").slice(0, 11);\n    if (n.length <= 3) return n;\n    if (n.length <= 6) return `${n.slice(0, 3)}.${n.slice(3)}`;\n    if (n.length <= 9) return `${n.slice(0, 3)}.${n.slice(3, 6)}.${n.slice(6)}`;\n    return `${n.slice(0, 3)}.${n.slice(3, 6)}.${n.slice(6, 9)}-${n.slice(9)}`;\n  }\n  console.log(formatarCpf(\"12345678901\"));\nQual é o resultado exibido no console?",
+      "options": {
+        "A": "\"12345678901\"",
+        "B": "\"123.456.789-01\"",
+        "C": "\"123.456.78901\"",
+        "D": "\"123-456-789.01\"",
+        "E": "\"12.345.678/901\""
+      },
+      "correct": "B",
+      "explanation": "Com 11 dígitos ( \"12345678901\" ), a função formata como \"123.456.789-01\" . Lista de 100 Exercícios — Recuperação Final de Desenvolvimento Front End (JS) Page 31 of 31",
+      "module": "7 — Máscaras com JavaScript (Questões 88 a 100)"
+    }
+  ]
+}

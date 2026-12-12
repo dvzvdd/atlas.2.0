@@ -1,0 +1,1607 @@
+{
+  "id": "physics",
+  "title": "Física",
+  "total": 100,
+  "questions": [
+    {
+      "id": "physics-001",
+      "number": 1,
+      "title": "Dualidade da luz",
+      "statement": "Na Física Moderna, a luz apresenta comportamento dual, manifestando propriedades ondulatórias ou\ncorpusculares conforme o fenômeno observado. Assinale a alternativa que indica, respectivamente, um\nfenômeno explicado pelo modelo corpuscular (fótons) e um explicado pelo modelo ondulatório:",
+      "options": {
+        "A": "Interferência luminosa e efeito fotoelétrico.",
+        "B": "Efeito fotoelétrico e difração da luz.",
+        "C": "Difração da luz e espalhamento Compton.",
+        "D": "Polarização da luz e emissão de fótons em átomos.",
+        "E": "Refração em prismas e efeito fotoelétrico."
+      },
+      "correct": "B",
+      "explanation": "O efeito fotoelétrico evidencia o comportamento corpuscular (fótons); a difração evidencia o comportamento ondulatório.",
+      "module": "I — ÓPTICA: Dualidade, Fontes, Meios e Princípios (Questões 01 a 25)"
+    },
+    {
+      "id": "physics-002",
+      "number": 2,
+      "title": "Efeito fotoelétrico e fótons",
+      "statement": "Sobre a interpretação quântica de Albert Einstein para o efeito fotoelétrico (1905), analise as afirmações:\nI. Cada fóton transporta uma quantidade discreta de energia proporcional à frequência da radiação.\nII. Aumentar a intensidade de um feixe monocromático significa aumentar o número de fótons incidentes\npor segundo, e não a energia individual de cada fóton.\nIII. Se a frequência da luz for menor que a frequência de corte do metal, basta aumentar muito o brilho da\nlâmpada para arrancar elétrons.",
+      "options": {
+        "A": "Apenas I.",
+        "B": "Apenas II.",
+        "C": "Apenas I e II.",
+        "D": "Apenas II e III.",
+        "E": "I, II e III."
+      },
+      "correct": "C",
+      "explanation": "I e II estão corretas (E = h·f e intensidade proporcional ao nº de fótons). III é falsa pois abaixo da frequência de corte não há emissão.",
+      "module": "I — ÓPTICA: Dualidade, Fontes, Meios e Princípios (Questões 01 a 25)"
+    },
+    {
+      "id": "physics-003",
+      "number": 3,
+      "title": "Meios de propagação da luz",
+      "statement": "Um vidro fosco usado em janelas de banheiros permite que a claridade entre no ambiente, mas impede\ndistinguir com nitidez os contornos de uma pessoa do lado de fora. Esse vidro comporta-se como um\nmeio:",
+      "options": {
+        "A": "Transparente.",
+        "B": "Translúcido.",
+        "C": "Opaco.",
+        "D": "Refletor especular perfeito.",
+        "E": "Emissor primário."
+      },
+      "correct": "B",
+      "explanation": "Meios translúcidos permitem passagem irregular da luz, impedindo visualização nítida.",
+      "module": "I — ÓPTICA: Dualidade, Fontes, Meios e Princípios (Questões 01 a 25)"
+    },
+    {
+      "id": "physics-004",
+      "number": 4,
+      "title": "Meios de propagação da luz",
+      "statement": "Uma chapa de aço polido de 5 mm de espessura não permite que a luz a atravesse, refletindo ou\nabsorvendo toda a radiação visível incidente. Na Óptica Geométrica, essa chapa é classificada como um\nmeio:",
+      "options": {
+        "A": "Transparente.",
+        "B": "Translúcido.",
+        "C": "Opaco.",
+        "D": "Dispersivo.",
+        "E": "Homogêneo e isotrópico à luz visível."
+      },
+      "correct": "C",
+      "explanation": "Meios opacos não permitem a propagação da luz visível através deles.",
+      "module": "I — ÓPTICA: Dualidade, Fontes, Meios e Princípios (Questões 01 a 25)"
+    },
+    {
+      "id": "physics-005",
+      "number": 5,
+      "title": "Dispersão da luz branca",
+      "statement": "Ao atravessar um prisma de cristal, um feixe estreito de luz solar branca separa-se nas cores do espectro\nvisível, sendo a luz violeta mais desviada que a luz vermelha. Isso ocorre porque, no interior do cristal:",
+      "options": {
+        "A": "O índice de refração do material varia com a frequência da luz, sendo maior para a luz violeta.",
+        "B": "A luz vermelha possui velocidade menor que a luz violeta dentro do prisma.",
+        "C": "Todas as cores possuem o mesmo índice de refração, mas sofrem absorção seletiva.",
+        "D": "O prisma gera novas frequências luminosas por aquecimento interno.",
+        "E": "A luz violeta não sofre refração ao cruzar as faces do prisma."
+      },
+      "correct": "A",
+      "explanation": "O índice de refração do vidro depende da frequência (dispersão), sendo maior para o violeta (maior desvio).",
+      "module": "I — ÓPTICA: Dualidade, Fontes, Meios e Princípios (Questões 01 a 25)"
+    },
+    {
+      "id": "physics-006",
+      "number": 6,
+      "title": "Fontes de luz primária e secundária",
+      "statement": "Em uma sala iluminada apenas por um refletor de luz branca, uma bandeira totalmente azul é vista pela\nplateia nessa cor. Fisicamente, a bandeira comporta-se como:",
+      "options": {
+        "A": "Fonte de luz primária, pois produz luz azul própria.",
+        "B": "Fonte de luz secundária, pois absorve as demais cores da luz branca e reflete difusamente a luz azul.",
+        "C": "Fonte de luz primária, pois converte calor em radiação azul.",
+        "D": "Fonte de luz secundária, pois absorve 100% da luz branca incidente.",
+        "E": "Meio transparente à luz azul e opaco às demais cores."
+      },
+      "correct": "B",
+      "explanation": "Corpos iluminados são fontes secundárias; a bandeira azul reflete difusamente a luz azul e absorve as demais. Lista de 100 Exercícios — Recuperação Final de Física (2ª Série • Colégio Cotemig) Page 25 of 29",
+      "module": "I — ÓPTICA: Dualidade, Fontes, Meios e Princípios (Questões 01 a 25)"
+    },
+    {
+      "id": "physics-007",
+      "number": 7,
+      "title": "Fontes de luz e visão",
+      "statement": "Dentro de uma câmara escura hermeticamente fechada, sem nenhuma fonte emissora de luz no interior,\ncolocam-se uma folha de papel branco, um espelho plano e um anel de ouro. Após 10 minutos no escuro\nabsoluto, um observador no interior da sala enxergará:",
+      "options": {
+        "A": "Apenas a folha de papel branco.",
+        "B": "Apenas o espelho plano e o anel de ouro.",
+        "C": "Todos os objetos, após a dilatação máxima das pupilas.",
+        "D": "Nenhum dos objetos, pois corpos iluminados precisam refletir luz até os olhos para serem vistos.",
+        "E": "Apenas as bordas metálicas do anel."
+      },
+      "correct": "D",
+      "explanation": "Sem fonte de luz, não há raios luminosos refletidos pelos objetos até os olhos do observador.",
+      "module": "I — ÓPTICA: Dualidade, Fontes, Meios e Princípios (Questões 01 a 25)"
+    },
+    {
+      "id": "physics-008",
+      "number": 8,
+      "title": "Câmara escura de orifício (Base Q.07)",
+      "statement": "Uma vela acesa é posicionada diante do pequeno orifício de uma câmara escura de papelão, formando\numa imagem projetada sobre o anteparo translúcido no fundo da caixa. Em relação à chama real da vela,\na imagem projetada é:",
+      "options": {
+        "A": "Real, invertida e menor (para objeto distante do orifício).",
+        "B": "Virtual, direita e menor.",
+        "C": "Virtual, invertida e maior.",
+        "D": "Real, direita e do mesmo tamanho.",
+        "E": "Virtual, direita e maior."
+      },
+      "correct": "A",
+      "explanation": "Na câmara escura de orifício, os raios cruzam o furo em linha reta, projetando imagem real, invertida e menor.",
+      "module": "I — ÓPTICA: Dualidade, Fontes, Meios e Princípios (Questões 01 a 25)"
+    },
+    {
+      "id": "physics-009",
+      "number": 9,
+      "title": "Câmara escura de orifício (Base Q.08)",
+      "statement": "A luz da Lua Cheia penetra por um pequeno orifício no teto de um galpão escuro quando a Lua está a\npino. Sabendo que o raio da Lua é aproximadamente 1.700 km e sua distância até a Terra é 3,4 × 105\nkm, qual será o raio da imagem circular projetada no piso, situado a 6,0 m abaixo do orifício?",
+      "options": {
+        "A": "0,3 cm.",
+        "B": "1,5 cm.",
+        "C": "3,0 cm.",
+        "D": "6,0 cm.",
+        "E": "12,0 cm."
+      },
+      "correct": "C",
+      "explanation": "Rimg / 6,0 = 1.700 / (3,4 × 105) ⇒ Rimg = 6,0 × 0,005 = 0,03 m = 3,0 cm.",
+      "module": "I — ÓPTICA: Dualidade, Fontes, Meios e Princípios (Questões 01 a 25)"
+    },
+    {
+      "id": "physics-010",
+      "number": 10,
+      "title": "Câmara escura de orifício (Base Q.08)",
+      "statement": "Em outro galpão escuro, o piso encontra-se a 8,0 m abaixo de um pequeno furo no telhado. Mantendo o\nraio da Lua igual a 1.700 km e sua distância à Terra igual a 3,4 × 105 km, o diâmetro da imagem lunar\nformada no chão será de aproximadamente:",
+      "options": {
+        "A": "2,0 cm.",
+        "B": "4,0 cm.",
+        "C": "6,0 cm.",
+        "D": "8,0 cm.",
+        "E": "16,0 cm."
+      },
+      "correct": "D",
+      "explanation": "Raio = 8,0 × (1.700 / 3,4 × 105) = 0,04 m = 4,0 cm; logo, diâmetro = 2 × 4,0 = 8,0 cm.",
+      "module": "I — ÓPTICA: Dualidade, Fontes, Meios e Princípios (Questões 01 a 25)"
+    },
+    {
+      "id": "physics-011",
+      "number": 11,
+      "title": "Câmara escura de orifício",
+      "statement": "Um poste vertical de 6,0 m de altura está a 15,0 m de distância do orifício de uma câmara escura cuja\nprofundidade (distância do orifício ao anteparo) mede 25 cm. Qual é a altura da imagem do poste\nprojetada no anteparo?",
+      "options": {
+        "A": "5,0 cm.",
+        "B": "10,0 cm.",
+        "C": "15,0 cm.",
+        "D": "20,0 cm.",
+        "E": "25,0 cm."
+      },
+      "correct": "B",
+      "explanation": "i / 6,0 = 0,25 / 15,0 ⇒ i = 1,5 / 15 = 0,10 m = 10,0 cm.",
+      "module": "I — ÓPTICA: Dualidade, Fontes, Meios e Princípios (Questões 01 a 25)"
+    },
+    {
+      "id": "physics-012",
+      "number": 12,
+      "title": "Câmara escura de orifício",
+      "statement": "Uma árvore projeta uma imagem invertida de 4,0 cm de altura no fundo de uma câmara escura de 20 cm\nde profundidade. Se a árvore está a 30 m do orifício, sua altura real vale:",
+      "options": {
+        "A": "3,0 m.",
+        "B": "4,5 m.",
+        "C": "6,0 m.",
+        "D": "7,5 m.",
+        "E": "12,0 m."
+      },
+      "correct": "C",
+      "explanation": "0,04 / o = 0,20 / 30 ⇒ o = (0,04 × 30) / 0,20 = 6,0 m.",
+      "module": "I — ÓPTICA: Dualidade, Fontes, Meios e Princípios (Questões 01 a 25)"
+    },
+    {
+      "id": "physics-013",
+      "number": 13,
+      "title": "Propagação da luz e visão (Base Q.09)",
+      "statement": "À noite, Mariana e Pedro estão próximos a um poste aceso, única fonte de luz da rua. Para que Pedro\nenxergue a mochila de Mariana, a trajetória correta da luz é:",
+      "options": {
+        "A": "Sair dos olhos de Pedro, atingir a mochila e voltar ao poste.",
+        "B": "Partir do poste, incidir na mochila de Mariana e ser refletida difusamente até os olhos de Pedro.",
+        "C": "Partir do poste diretamente aos olhos de Pedro e depois atingir a mochila.",
+        "D": "Sair da mochila diretamente para o poste e depois para Pedro.",
+        "E": "Partir dos olhos de Pedro diretamente para o poste."
+      },
+      "correct": "B",
+      "explanation": "A luz parte da fonte primária (poste), incide no objeto (mochila) e reflete até os olhos de Pedro.",
+      "module": "I — ÓPTICA: Dualidade, Fontes, Meios e Princípios (Questões 01 a 25)"
+    },
+    {
+      "id": "physics-014",
+      "number": 14,
+      "title": "Princípios da Óptica Geométrica (Base Q.10)",
+      "statement": "Durante um eclipse solar anular ou total, a Lua bloqueia a luz do Sol, projetando sombra e penumbra com\nbordas bem definidas na superfície terrestre. Esse fenômeno é consequência direta do princípio da:",
+      "options": {
+        "A": "Independência dos raios luminosos.",
+        "B": "Reversibilidade dos raios luminosos.",
+        "C": "Propagação retilínea da luz em meios homogêneos e transparentes.",
+        "D": "Dispersão cromática atmosférica.",
+        "E": "Polarização transversal da luz."
+      },
+      "correct": "C",
+      "explanation": "A formação de sombra e penumbra de contornos nítidos decorre da propagação retilínea da luz.",
+      "module": "I — ÓPTICA: Dualidade, Fontes, Meios e Princípios (Questões 01 a 25)"
+    },
+    {
+      "id": "physics-015",
+      "number": 15,
+      "title": "Princípios da Óptica Geométrica",
+      "statement": "Em um espetáculo de dança, dois feixes de laser (um verde e outro vermelho) cruzam-se no ar sobre o\npalco e seguem suas trajetórias originais sem que um altere a direção ou a cor do outro. Esse\ncomportamento ilustra o princípio da:",
+      "options": {
+        "A": "Propagação retilínea da luz.",
+        "B": "Independência dos raios luminosos.",
+        "C": "Reversibilidade da propagação luminosa.",
+        "D": "Reflexão total interna.",
+        "E": "Difração luminosa."
+      },
+      "correct": "B",
+      "explanation": "Feixes luminosos cruzam-se sem interferir na trajetória uns dos outros (independência dos raios).",
+      "module": "I — ÓPTICA: Dualidade, Fontes, Meios e Princípios (Questões 01 a 25)"
+    },
+    {
+      "id": "physics-016",
+      "number": 16,
+      "title": "Princípios da Óptica Geométrica",
+      "statement": "Um motorista ajusta o retrovisor interno do carro e consegue ver os olhos de um passageiro sentado no\nbanco traseiro. Pelo princípio da reversibilidade dos raios luminosos, conclui-se que:",
+      "options": {
+        "A": "O passageiro também consegue ver os olhos do motorista através do mesmo espelho.",
+        "B": "Apenas o motorista enxerga o passageiro, pois a luz viaja em sentido único.",
+        "C": "A imagem do passageiro torna-se real e invertida.",
+        "D": "Os raios luminosos sofrem desvio curvo ao retornar.",
+        "E": "O passageiro só verá o motorista se o carro estiver em movimento."
+      },
+      "correct": "A",
+      "explanation": "Pelo princípio da reversibilidade, o caminho do raio luminoso é o mesmo nos dois sentidos.",
+      "module": "I — ÓPTICA: Dualidade, Fontes, Meios e Princípios (Questões 01 a 25)"
+    },
+    {
+      "id": "physics-017",
+      "number": 17,
+      "title": "Sombra e semelhança de triângulos (Base Q.13)",
+      "statement": "Um edifício projeta sobre a calçada horizontal uma sombra de 18,0 m. Sobre o topo do edifício há uma\nantena vertical fina cuja sombra prolonga-se por mais 2,0 m além da sombra do prédio. No mesmo\ninstante, um estudante de 1,75 m de altura projeta uma sombra de 1,40 m. Qual é a altura aproximada\nda antena?",
+      "options": {
+        "A": "1,6 m.",
+        "B": "2,5 m.",
+        "C": "3,2 m.",
+        "D": "4,0 m.",
+        "E": "22,5 m."
+      },
+      "correct": "B",
+      "explanation": "Razão altura/sombra = 1,75 / 1,40 = 1,25. Altura da antena: h = 1,25 × 2,0 = 2,5 m.",
+      "module": "I — ÓPTICA: Dualidade, Fontes, Meios e Princípios (Questões 01 a 25)"
+    },
+    {
+      "id": "physics-018",
+      "number": 18,
+      "title": "Sombra e semelhança de triângulos (Base Q.13)",
+      "statement": "A sombra de um prédio mede 12,0 m, e a sombra de uma haste metálica instalada em seu topo\nacrescenta 1,8 m ao comprimento total da sombra no chão. Sabendo que uma pessoa de 1,60 m projeta\nsombra de 1,20 m no mesmo horário, a altura da haste metálica é de:",
+      "options": {
+        "A": "1,35 m.",
+        "B": "1,80 m.",
+        "C": "2,40 m.",
+        "D": "3,00 m.",
+        "E": "16,00 m."
+      },
+      "correct": "C",
+      "explanation": "Razão = 1,60 / 1,20 = 4/3. Altura da haste: h = (4/3) × 1,8 = 2,40 m.",
+      "module": "I — ÓPTICA: Dualidade, Fontes, Meios e Princípios (Questões 01 a 25)"
+    },
+    {
+      "id": "physics-019",
+      "number": 19,
+      "title": "Sombra e semelhança de triângulos",
+      "statement": "Uma torre de transmissão projeta no solo plano uma sombra de 24,0 m no mesmo momento em que uma\nestaca vertical de 1,5 m projeta uma sombra de 0,9 m. A altura da torre é:",
+      "options": {
+        "A": "14,4 m.",
+        "B": "24,0 m.",
+        "C": "32,0 m.",
+        "D": "36,0 m.",
+        "E": "40,0 m."
+      },
+      "correct": "E",
+      "explanation": "H / 24,0 = 1,5 / 0,9 ⇒ H = (24 × 1,5) / 0,9 = 40,0 m.",
+      "module": "I — ÓPTICA: Dualidade, Fontes, Meios e Princípios (Questões 01 a 25)"
+    },
+    {
+      "id": "physics-020",
+      "number": 20,
+      "title": "Sombra e semelhança de triângulos (Base Q.13)",
+      "statement": "Um prédio de 21,0 m de altura possui um para-raios no topo. Em certo horário, o conjunto (prédio + para-\nraios) projeta uma sombra total de 16,0 m, enquanto um poste de 3,0 m projeta uma sombra de 2,0 m.\nQual é a altura apenas do para-raios?",
+      "options": {
+        "A": "1,5 m.",
+        "B": "2,0 m.",
+        "C": "3,0 m.",
+        "D": "4,5 m.",
+        "E": "24,0 m."
+      },
+      "correct": "C",
+      "explanation": "Razão = 3,0 / 2,0 = 1,5. Altura total = 1,5 × 16,0 = 24,0 m. Para-raios = 24,0 − 21,0 = 3,0 m.",
+      "module": "I — ÓPTICA: Dualidade, Fontes, Meios e Princípios (Questões 01 a 25)"
+    },
+    {
+      "id": "physics-021",
+      "number": 21,
+      "title": "Ano-luz e velocidade da luz",
+      "statement": "Sabendo que a velocidade da luz no vácuo é 3,0 × 108 m/s e que a distância média da Terra ao Sol é\naproximadamente 1,5 × 1011 m, quanto tempo a luz solar leva para chegar até a Terra?",
+      "options": {
+        "A": "50 s.",
+        "B": "300 s (5 min).",
+        "C": "500 s (8 min e 20 s).",
+        "D": "1.500 s (25 min).",
+        "E": "3.000 s (50 min)."
+      },
+      "correct": "C",
+      "explanation": "Δt = Δs / c = (1,5 × 1011) / (3,0 × 108) = 0,5 × 103 = 500 s (8 min e 20 s).",
+      "module": "I — ÓPTICA: Dualidade, Fontes, Meios e Princípios (Questões 01 a 25)"
+    },
+    {
+      "id": "physics-022",
+      "number": 22,
+      "title": "Fases da Lua e eclipses",
+      "statement": "Para que ocorra um eclipse lunar, em qual fase a Lua deve se encontrar e qual corpo projeta sombra\nsobre o outro?",
+      "options": {
+        "A": "Lua Nova; a Lua projeta sombra sobre a Terra.",
+        "B": "Lua Cheia; a Terra posiciona-se entre o Sol e a Lua, projetando sombra sobre a Lua.",
+        "C": "Quarto Crescente; o Sol posiciona-se entre a Terra e a Lua.",
+        "D": "Lua Minguante; a Lua bloqueia totalmente a luz do Sol.",
+        "E": "Lua Cheia; a Lua projeta sombra sobre o Sol."
+      },
+      "correct": "B",
+      "explanation": "O eclipse lunar ocorre na fase Cheia, quando a Terra projeta sua sombra sobre a Lua.",
+      "module": "I — ÓPTICA: Dualidade, Fontes, Meios e Princípios (Questões 01 a 25)"
+    },
+    {
+      "id": "physics-023",
+      "number": 23,
+      "title": "Cores dos corpos por reflexão",
+      "statement": "Um objeto pigmentado com corante amarelo puro (que reflete apenas luz amarela quando iluminado por\nluz branca) é levado para uma sala iluminada exclusivamente por uma lâmpada monocromática azul.\nComo um observador verá esse objeto?",
+      "options": {
+        "A": "Azul brilhante.",
+        "B": "Amarelo intenso.",
+        "C": "Verde.",
+        "D": "Preto (escuro), pois ele absorve a luz azul incidente.",
+        "E": "Branco."
+      },
+      "correct": "D",
+      "explanation": "O pigmento amarelo absorve a luz azul e não tem luz amarela para refletir, parecendo preto.",
+      "module": "I — ÓPTICA: Dualidade, Fontes, Meios e Princípios (Questões 01 a 25)"
+    },
+    {
+      "id": "physics-024",
+      "number": 24,
+      "title": "Tipos de feixes luminosos",
+      "statement": "Os raios solares que atingem uma pequena janela na Terra, devido à enorme distância entre o Sol e\nnosso planeta, são considerados na Óptica Geométrica como um feixe de luz:",
+      "options": {
+        "A": "Cônico convergente.",
+        "B": "Cônico divergente.",
+        "C": "Cilíndrico (paralelo).",
+        "D": "Difuso irregular.",
+        "E": "Monocromático coerente."
+      },
+      "correct": "C",
+      "explanation": "Devido à enorme distância Sol-Terra, os raios chegam praticamente paralelos (feixe cilíndrico).",
+      "module": "I — ÓPTICA: Dualidade, Fontes, Meios e Princípios (Questões 01 a 25)"
+    },
+    {
+      "id": "physics-025",
+      "number": 25,
+      "title": "Sombra e penumbra",
+      "statement": "Quando uma esfera opaca é iluminada por uma fonte luminosa extensa (como uma lâmpada tubular\ngrande) diante de uma parede branca, observam-se duas regiões distintas projetadas na parede: uma\nregião central totalmente escura e outra parcialmente iluminada ao redor. Essas regiões são,\nrespectivamente:",
+      "options": {
+        "A": "Penumbra e sombra.",
+        "B": "Sombra (umbra) e penumbra.",
+        "C": "Reflexão e refração.",
+        "D": "Imagem real e imagem virtual.",
+        "E": "Foco principal e centro óptico.\nPARTE II — ÓPTICA: Reflexão da Luz, Espelhos Planos e Campo Visual\n(Questões 26 a 50)"
+      },
+      "correct": "B",
+      "explanation": "Fontes extensas geram umbra (sombra totalmente escura) e penumbra (parcialmente iluminada).",
+      "module": "I — ÓPTICA: Dualidade, Fontes, Meios e Princípios (Questões 01 a 25)"
+    },
+    {
+      "id": "physics-026",
+      "number": 26,
+      "title": "Leis da Reflexão da Luz",
+      "statement": "Um raio de luz monocromática incide sobre um espelho plano formando um ângulo de 35° com a reta\nnormal à superfície refletora. Qual é o ângulo formado entre o raio incidente e o raio refletido?",
+      "options": {
+        "A": "35°.",
+        "B": "55°.",
+        "C": "70°.",
+        "D": "90°.",
+        "E": "110°."
+      },
+      "correct": "C",
+      "explanation": "i = r = 35°; ângulo entre incidente e refletido = 35° + 35° = 70°.",
+      "module": "II — ÓPTICA: Reflexão da Luz, Espelhos Planos e Campo Visual"
+    },
+    {
+      "id": "physics-027",
+      "number": 27,
+      "title": "Leis da Reflexão da Luz",
+      "statement": "Um feixe de laser incide sobre uma superfície espelhada plana formando um ângulo de 25° com o\npróprio plano do espelho. Qual é o valor do ângulo de reflexão (medido em relação à normal)?",
+      "options": {
+        "A": "25°.",
+        "B": "50°.",
+        "C": "65°.",
+        "D": "75°.",
+        "E": "130°."
+      },
+      "correct": "C",
+      "explanation": "Ângulo com a normal: i = 90° − 25° = 65°; pela 2ª Lei da Reflexão, r = i = 65°.",
+      "module": "II — ÓPTICA: Reflexão da Luz, Espelhos Planos e Campo Visual"
+    },
+    {
+      "id": "physics-028",
+      "number": 28,
+      "title": "Reflexão regular e difusa",
+      "statement": "Por que conseguimos ler um livro impresso em papel fosco a partir de diferentes ângulos da sala,\nenquanto um espelho plano reflete um feixe paralelo em uma única direção definida?",
+      "options": {
+        "A": "Porque o papel emite luz própria e o espelho absorve toda a luz.",
+        "B": "Porque no papel ocorre reflexão difusa (devido às irregularidades microscópicas da superfície) e no\nespelho ocorre reflexão regular (especular).",
+        "C": "Porque as leis da reflexão não valem para superfícies foscas.",
+        "D": "Porque o papel refrata a luz para dentro das fibras e a devolve paralela.",
+        "E": "Porque o espelho desvia a luz por difração."
+      },
+      "correct": "B",
+      "explanation": "Superfícies rugosas produzem reflexão difusa em várias direções; superfícies polidas produzem reflexão regular.",
+      "module": "II — ÓPTICA: Reflexão da Luz, Espelhos Planos e Campo Visual"
+    },
+    {
+      "id": "physics-029",
+      "number": 29,
+      "title": "Espelhos planos: distância objeto-imagem (Base Q.12)",
+      "statement": "Um objeto real é colocado frontalmente a um espelho plano, de modo que a distância entre o objeto e\nsua imagem conjugada é de 6,40 m. Se o objeto for afastado 80 cm perpendicularmente ao espelho, a\nnova distância entre o objeto e sua imagem passará a ser:",
+      "options": {
+        "A": "4,80 m.",
+        "B": "5,60 m.",
+        "C": "7,20 m.",
+        "D": "8,00 m.",
+        "E": "8,80 m."
+      },
+      "correct": "D",
+      "explanation": "Distância inicial objeto-espelho = 6,40 / 2 = 3,20 m. Nova distância = 3,20 + 0,80 = 4,00 m. Objeto- imagem = 2 × 4,00 = 8,00 m.",
+      "module": "II — ÓPTICA: Reflexão da Luz, Espelhos Planos e Campo Visual"
+    },
+    {
+      "id": "physics-030",
+      "number": 30,
+      "title": "Espelhos planos: aproximação do objeto (Base Q.12)",
+      "statement": "Uma pessoa está em pé diante de um espelho plano vertical, sendo de 5,00 m a distância entre ela e sua\nimagem. Se a pessoa caminhar 90 cm em direção ao espelho (aproximando-se dele), a nova distância\nentre a pessoa e sua imagem será de:",
+      "options": {
+        "A": "1,60 m.",
+        "B": "3,20 m.",
+        "C": "4,10 m.",
+        "D": "5,90 m.",
+        "E": "6,80 m."
+      },
+      "correct": "B",
+      "explanation": "Distância inicial ao espelho = 2,50 m. Aproximando 0,90 m, vai para 1,60 m. Objeto-imagem = 2 × 1,60 = 3,20 m.",
+      "module": "II — ÓPTICA: Reflexão da Luz, Espelhos Planos e Campo Visual"
+    },
+    {
+      "id": "physics-031",
+      "number": 31,
+      "title": "Características da imagem no espelho plano",
+      "statement": "Um estudante de 1,72 m de altura observa sua imagem formada por um espelho plano vertical. Em\nrelação ao estudante, sua imagem conjugada é:",
+      "options": {
+        "A": "Real, invertida e com 1,72 m de altura.",
+        "B": "Virtual, direita, enantiomorfa e com 1,72 m de altura.",
+        "C": "Virtual, invertida e menor que 1,72 m.",
+        "D": "Real, direita e maior que 1,72 m.",
+        "E": "Virtual, direita e sem inversão lateral."
+      },
+      "correct": "B",
+      "explanation": "Espelhos planos conjugam imagem virtual, direita, do mesmo tamanho e enantiomorfa.",
+      "module": "II — ÓPTICA: Reflexão da Luz, Espelhos Planos e Campo Visual"
+    },
+    {
+      "id": "physics-032",
+      "number": 32,
+      "title": "Enantiomorfismo em espelhos planos",
+      "statement": "Na frente de uma ambulância, a palavra AMBULÂNCIA costuma ser pintada de forma invertida\nhorizontalmente para que os motoristas à frente a leiam corretamente pelo espelho retrovisor. Essa\npropriedade de simetria revertida nos espelhos planos denomina-se:",
+      "options": {
+        "A": "Aberração cromática.",
+        "B": "Enantiomorfismo.",
+        "C": "Reflexão total.",
+        "D": "Astigmatismo óptico.",
+        "E": "Dispersão angular."
+      },
+      "correct": "B",
+      "explanation": "A reversão lateral esquerda-direita no espelho plano chama-se enantiomorfismo.",
+      "module": "II — ÓPTICA: Reflexão da Luz, Espelhos Planos e Campo Visual"
+    },
+    {
+      "id": "physics-033",
+      "number": 33,
+      "title": "Relógio visto por espelho plano",
+      "statement": "Um relógio analógico de ponteiros sem números está pendurado na parede oposta a um espelho plano.\nOlhando diretamente para o espelho, um observador vê a imagem dos ponteiros marcando 09h 20min.\nQual é a hora real marcada pelo relógio?",
+      "options": {
+        "A": "02h 40min.",
+        "B": "03h 40min.",
+        "C": "02h 20min.",
+        "D": "09h 40min.",
+        "E": "10h 40min."
+      },
+      "correct": "A",
+      "explanation": "Simetria em relação às 12h: 11h60 − 09h20 = 02h 40min.",
+      "module": "II — ÓPTICA: Reflexão da Luz, Espelhos Planos e Campo Visual"
+    },
+    {
+      "id": "physics-034",
+      "number": 34,
+      "title": "Translação de espelho plano",
+      "statement": "Um objeto fixo encontra-se a 2,0 m de um espelho plano. Se o espelho for afastado 0,5 m do objeto,\nmantendo-se paralelo à sua posição inicial, de quanto se deslocará a imagem em relação ao objeto fixo?",
+      "options": {
+        "A": "0,25 m.",
+        "B": "0,50 m.",
+        "C": "1,00 m.",
+        "D": "1,50 m.",
+        "E": "2,50 m."
+      },
+      "correct": "C",
+      "explanation": "Quando o espelho translada Δd = 0,5 m, a imagem desloca-se ΔD = 2·Δd = 1,00 m.",
+      "module": "II — ÓPTICA: Reflexão da Luz, Espelhos Planos e Campo Visual"
+    },
+    {
+      "id": "physics-035",
+      "number": 35,
+      "title": "Velocidade da imagem em espelho plano",
+      "statement": "Um ciclista aproxima-se perpendicularmente de uma vitrine plana espelhada com velocidade constante\nde 4,0 m/s em relação ao solo. Qual é o módulo da velocidade da imagem do ciclista em relação ao\npróprio ciclista?",
+      "options": {
+        "A": "2,0 m/s.",
+        "B": "4,0 m/s.",
+        "C": "6,0 m/s.",
+        "D": "8,0 m/s.",
+        "E": "16,0 m/s."
+      },
+      "correct": "D",
+      "explanation": "O ciclista aproxima-se a 4 m/s e a imagem a 4 m/s em sentido oposto; velocidade relativa = 4 + 4 = 8,0 m/s. Lista de 100 Exercícios — Recuperação Final de Física (2ª Série • Colégio Cotemig) Page 26 of 29",
+      "module": "II — ÓPTICA: Reflexão da Luz, Espelhos Planos e Campo Visual"
+    },
+    {
+      "id": "physics-036",
+      "number": 36,
+      "title": "Rotação de espelho plano",
+      "statement": "Um raio de luz fixo incide sobre um espelho plano. Se o espelho girar um ângulo de 18° em torno de um\neixo perpendicular ao plano de incidência, de quanto girará o raio refletido?",
+      "options": {
+        "A": "9°.",
+        "B": "18°.",
+        "C": "27°.",
+        "D": "36°.",
+        "E": "54°."
+      },
+      "correct": "D",
+      "explanation": "Ao girar o espelho de um ângulo α, o raio refletido gira 2α = 2 × 18° = 36°.",
+      "module": "II — ÓPTICA: Reflexão da Luz, Espelhos Planos e Campo Visual"
+    },
+    {
+      "id": "physics-037",
+      "number": 37,
+      "title": "Altura mínima de espelho plano",
+      "statement": "Uma jovem de 1,64 m de altura deseja comprar um espelho plano vertical para fixar na parede e\nenxergar-se de corpo inteiro (dos pés ao topo da cabeça). Qual é a altura vertical mínima que esse\nespelho deve ter?",
+      "options": {
+        "A": "0,41 m.",
+        "B": "0,82 m.",
+        "C": "1,23 m.",
+        "D": "1,64 m.",
+        "E": "3,28 m."
+      },
+      "correct": "B",
+      "explanation": "A altura mínima do espelho plano é metade da altura da pessoa: 1,64 / 2 = 0,82 m.",
+      "module": "II — ÓPTICA: Reflexão da Luz, Espelhos Planos e Campo Visual"
+    },
+    {
+      "id": "physics-038",
+      "number": 38,
+      "title": "Altura mínima e posicionamento de espelho plano",
+      "statement": "Um homem tem 1,80 m de altura, e seus olhos estão a 1,68 m do chão. Para que ele veja seu corpo\ninteiro em um espelho plano vertical, a borda inferior do espelho deve ficar a que altura do chão?",
+      "options": {
+        "A": "0,42 m.",
+        "B": "0,84 m.",
+        "C": "0,90 m.",
+        "D": "1,68 m.",
+        "E": "0,00 m (encostada no chão)."
+      },
+      "correct": "B",
+      "explanation": "A borda inferior deve estar à metade da altura dos olhos ao chão: 1,68 / 2 = 0,84 m.",
+      "module": "II — ÓPTICA: Reflexão da Luz, Espelhos Planos e Campo Visual"
+    },
+    {
+      "id": "physics-039",
+      "number": 39,
+      "title": "Associação de espelhos planos",
+      "statement": "Dois espelhos planos são associados formando entre si um ângulo diedro de 60°. Um pequeno objeto\nluminoso é colocado na bissetriz entre eles. Quantas imagens serão formadas por essa associação?",
+      "options": {
+        "A": "3 imagens.",
+        "B": "4 imagens.",
+        "C": "5 imagens.",
+        "D": "6 imagens.",
+        "E": "7 imagens."
+      },
+      "correct": "C",
+      "explanation": "n = (360° / 60°) − 1 = 6 − 1 = 5 imagens.",
+      "module": "II — ÓPTICA: Reflexão da Luz, Espelhos Planos e Campo Visual"
+    },
+    {
+      "id": "physics-040",
+      "number": 40,
+      "title": "Associação de espelhos planos",
+      "statement": "Em um provador de loja, dois espelhos planos formam um ângulo de 45° entre si. Um cliente posiciona\num relógio entre os dois espelhos. O número de imagens conjugadas do relógio será:",
+      "options": {
+        "A": "6 imagens.",
+        "B": "7 imagens.",
+        "C": "8 imagens.",
+        "D": "9 imagens.",
+        "E": "10 imagens."
+      },
+      "correct": "B",
+      "explanation": "n = (360° / 45°) − 1 = 8 − 1 = 7 imagens.",
+      "module": "II — ÓPTICA: Reflexão da Luz, Espelhos Planos e Campo Visual"
+    },
+    {
+      "id": "physics-041",
+      "number": 41,
+      "title": "Associação de espelhos planos",
+      "statement": "Dois espelhos planos perpendiculares entre si (ângulo de 90°) conjugam quantas imagens de uma vela\nacesa posicionada entre eles?",
+      "options": {
+        "A": "1 imagem.",
+        "B": "2 imagens.",
+        "C": "3 imagens.",
+        "D": "4 imagens.",
+        "E": "Infinitas imagens."
+      },
+      "correct": "C",
+      "explanation": "n = (360° / 90°) − 1 = 4 − 1 = 3 imagens.",
+      "module": "II — ÓPTICA: Reflexão da Luz, Espelhos Planos e Campo Visual"
+    },
+    {
+      "id": "physics-042",
+      "number": 42,
+      "title": "Associação de espelhos planos",
+      "statement": "Um objeto colocado entre dois espelhos planos angulares gera exatamente 11 imagens. Qual é o ângulo\nentre as superfícies refletoras desses dois espelhos?",
+      "options": {
+        "A": "15°.",
+        "B": "30°.",
+        "C": "36°.",
+        "D": "45°.",
+        "E": "60°."
+      },
+      "correct": "B",
+      "explanation": "11 = (360° / α) − 1 ⇒ 360° / α = 12 ⇒ α = 30°.",
+      "module": "II — ÓPTICA: Reflexão da Luz, Espelhos Planos e Campo Visual"
+    },
+    {
+      "id": "physics-043",
+      "number": 43,
+      "title": "Espelhos planos paralelos",
+      "statement": "Em um salão de cabeleireiro, dois espelhos planos são fixados em paredes opostas, exatamente\nparalelos entre si (ângulo de 0°). Teoricamente, quantas imagens de uma pessoa sentada entre eles são\nconjugadas?",
+      "options": {
+        "A": "Nenhuma.",
+        "B": "Apenas 1.",
+        "C": "Apenas 2.",
+        "D": "10 imagens.",
+        "E": "Infinitas imagens."
+      },
+      "correct": "E",
+      "explanation": "Para α → 0° (espelhos paralelos), n = (360° / 0°) − 1 → infinitas imagens.",
+      "module": "II — ÓPTICA: Reflexão da Luz, Espelhos Planos e Campo Visual"
+    },
+    {
+      "id": "physics-044",
+      "number": 44,
+      "title": "Campo visual de espelho plano (Base Q.11)",
+      "statement": "Para determinar geometricamente o campo visual de um observador O diante de um espelho plano E,\nqual procedimento correto deve ser realizado?",
+      "options": {
+        "A": "Marcar o ponto imagem O' (simétrico de O em relação ao plano do espelho) e traçar duas semirretas\npartindo de O' que passem pelas extremidades do espelho.",
+        "B": "Traçar duas retas paralelas partindo do centro do espelho até o infinito.",
+        "C": "Colocar o ponto O' à frente do espelho, a uma distância igual ao dobro da distância do observador.",
+        "D": "Ligar diretamente o olho O às bordas do espelho sem considerar a reflexão.",
+        "E": "Traçar apenas a reta normal no ponto médio do espelho."
+      },
+      "correct": "A",
+      "explanation": "O campo visual é delimitado pelas semirretas que partem da imagem O' do observador tangenciando as extremidades do espelho.",
+      "module": "II — ÓPTICA: Reflexão da Luz, Espelhos Planos e Campo Visual"
+    },
+    {
+      "id": "physics-045",
+      "number": 45,
+      "title": "Campo visual de espelho plano (Base Q.11)",
+      "statement": "Em um sistema cartesiano horizontal (em metros), um espelho plano está disposto sobre o eixo x, indo\nda coordenada x = 0 até x = 2,0 m, voltado para o semieixo y positivo. Um observador está na posição\nO(0 ; 2,0). Um objeto pontual colocado em P(4,0 ; 2,0) poderá ser visto pelo observador através do\nespelho?",
+      "options": {
+        "A": "Sim, pois o raio vindo de P atinge o espelho exatamente em x = 2,0 m e reflete até O.",
+        "B": "Não, pois a imagem do observador está em (0 ; 2,0).",
+        "C": "Não, pois o raio refletido passa fora dos limites do espelho.",
+        "D": "Sim, mas apenas se o espelho tiver 4,0 m de largura.",
+        "E": "Não, pois objetos em y = 2,0 m não emitem raios para o eixo x."
+      },
+      "correct": "A",
+      "explanation": "A imagem de O(0 ; 2) está em O'(0 ; −2). A reta que passa por O'(0 ; −2) e pela borda (2 ; 0) tem equação y = x − 2, que passa exatamente por P(4 ; 2).",
+      "module": "II — ÓPTICA: Reflexão da Luz, Espelhos Planos e Campo Visual"
+    },
+    {
+      "id": "physics-046",
+      "number": 46,
+      "title": "Campo visual de espelho plano (Base Q.11)",
+      "statement": "Ainda no plano cartesiano (em metros), um espelho plano está sobre o eixo x entre x = 0 e x = 1,0 m,\ncom face refletora voltada para y > 0. Um observador posiciona-se em O(0 ; 1,0). Qual das coordenadas\nabaixo representa um ponto localizado dentro do campo visual desse observador?",
+      "options": {
+        "A": "(0 ; 3,0)",
+        "B": "(4,0 ; 1,0)",
+        "C": "(5,0 ; 1,0)",
+        "D": "(-2,0 ; 2,0)",
+        "E": "(3,0 ; 0,5)"
+      },
+      "correct": "A",
+      "explanation": "Com O'(0 ; −1) e espelho de x = 0 a x = 1, o cone visual abrange 0 ≤ x ≤ y + 1 (para y > 0). O ponto (0 ; 3,0) está dentro dessa região (0 ≤ 4).",
+      "module": "II — ÓPTICA: Reflexão da Luz, Espelhos Planos e Campo Visual"
+    },
+    {
+      "id": "physics-047",
+      "number": 47,
+      "title": "Campo visual de espelho plano",
+      "statement": "Um espelho plano vertical de 1,0 m de largura está fixado em uma parede. Um observador está a 2,0 m\nde distância perpendicular da parede, alinhado ao centro do espelho. Qual é a largura da faixa visível\npelo observador em uma parede paralela situada 4,0 m atrás dele (ou seja, a 6,0 m do espelho)?",
+      "options": {
+        "A": "2,0 m.",
+        "B": "3,0 m.",
+        "C": "4,0 m.",
+        "D": "5,0 m.",
+        "E": "6,0 m."
+      },
+      "correct": "C",
+      "explanation": "Distância O'-espelho = 2,0 m; distância O'-parede = 2,0 + 6,0 = 8,0 m. Por semelhança: L / 1,0 = 8,0 / 2,0 ⇒ L = 4,0 m.",
+      "module": "II — ÓPTICA: Reflexão da Luz, Espelhos Planos e Campo Visual"
+    },
+    {
+      "id": "physics-048",
+      "number": 48,
+      "title": "Campo visual de espelho plano",
+      "statement": "Mantendo o mesmo espelho plano de 1,0 m de largura do exercício anterior, se o observador se\naproximar do espelho, passando de 2,0 m para 1,0 m de distância da parede do espelho, o que acontece\ncom o tamanho do seu campo visual?",
+      "options": {
+        "A": "Diminui pela metade.",
+        "B": "Aumenta, pois o ângulo de abertura formado a partir da imagem O' até as bordas do espelho torna-se\nmaior.",
+        "C": "Permanece rigorosamente inalterado.",
+        "D": "Reduz-se a zero.",
+        "E": "Torna-se invertido verticalmente."
+      },
+      "correct": "B",
+      "explanation": "Ao aproximar-se do espelho, o ângulo de visão através do espelho aumenta, ampliando o campo visual.",
+      "module": "II — ÓPTICA: Reflexão da Luz, Espelhos Planos e Campo Visual"
+    },
+    {
+      "id": "physics-049",
+      "number": 49,
+      "title": "Reflexões sucessivas em espelhos planos",
+      "statement": "Dois espelhos planos formam um ângulo reto (90°) entre si. Um raio de luz incide no primeiro espelho\ncom ângulo de incidência igual a 32° (em relação à normal) e, após refletir, atinge o segundo espelho.\nQual será o ângulo de reflexão no segundo espelho (em relação à normal do segundo espelho)?",
+      "options": {
+        "A": "32°.",
+        "B": "45°.",
+        "C": "58°.",
+        "D": "64°.",
+        "E": "90°."
+      },
+      "correct": "C",
+      "explanation": "No 1º espelho: r1 = 32° (ângulo com o espelho = 58°). No triângulo retângulo, incide no 2º espelho fazendo 32° com o espelho, logo i2 = r2 = 90° − 32° = 58°.",
+      "module": "II — ÓPTICA: Reflexão da Luz, Espelhos Planos e Campo Visual"
+    },
+    {
+      "id": "physics-050",
+      "number": 50,
+      "title": "Espelho plano e periscópio",
+      "statement": "Em um periscópio simples construído com dois espelhos planos paralelos inclinados a 45° em relação ao\ntubo vertical, a imagem final observada pelo usuário é:",
+      "options": {
+        "A": "Virtual e direita (não invertida).",
+        "B": "Real e invertida.",
+        "C": "Virtual e invertida de cabeça para baixo.",
+        "D": "Real e direita.",
+        "E": "Apenas monocromática.\nPARTE III — ELETROSTÁTICA: Carga Elétrica, Conservação e Eletrização\n(Questões 51 a 75)"
+      },
+      "correct": "A",
+      "explanation": "Duas reflexões sucessivas em espelhos planos paralelos geram imagem virtual e direita.",
+      "module": "II — ÓPTICA: Reflexão da Luz, Espelhos Planos e Campo Visual"
+    },
+    {
+      "id": "physics-051",
+      "number": 51,
+      "title": "Quantização da carga elétrica",
+      "statement": "Um bastão de vidro inicialmente neutro perde 5,0 × 1013 elétrons após ser atritado com um pedaço de\nseda. Dado o módulo da carga elementar e = 1,6 × 10−19 C, qual é a carga elétrica final do bastão?",
+      "options": {
+        "A": "−8,0 μC.",
+        "B": "+8,0 μC.",
+        "C": "−3,2 μC.",
+        "D": "+3,2 μC.",
+        "E": "+0,8 μC."
+      },
+      "correct": "B",
+      "explanation": "Perdeu elétrons ⇒ carga positiva: Q = +n·e = 5,0 × 1013 × 1,6 × 10−19 = +8,0 × 10−6 C = +8,0 μC.",
+      "module": "III — ELETROSTÁTICA: Carga Elétrica, Conservação e Eletrização"
+    },
+    {
+      "id": "physics-052",
+      "number": 52,
+      "title": "Quantização da carga elétrica",
+      "statement": "Uma pequena esfera condutora apresenta carga elétrica líquida igual a −4,8 μC. Quantos elétrons em\nexcesso existem nessa esfera?",
+      "options": {
+        "A": "3,0 × 1012 elétrons.",
+        "B": "3,0 × 1013 elétrons.",
+        "C": "4,8 × 1013 elétrons.",
+        "D": "7,68 × 1013 elétrons.",
+        "E": "3,0 × 1019 elétrons."
+      },
+      "correct": "B",
+      "explanation": "n = |Q| / e = (4,8 × 10−6) / (1,6 × 10−19) = 3,0 × 1013 elétrons.",
+      "module": "III — ELETROSTÁTICA: Carga Elétrica, Conservação e Eletrização"
+    },
+    {
+      "id": "physics-053",
+      "number": 53,
+      "title": "Quantização da carga elétrica",
+      "statement": "Qual dos valores de carga elétrica abaixo é fisicamente impossível de ser encontrado em um corpo\nisolado na natureza (considerando partículas livres e e = 1,6 × 10−19 C)?",
+      "options": {
+        "A": "1,6 × 10−19 C.",
+        "B": "3,2 × 10−19 C.",
+        "C": "4,0 × 10−19 C.",
+        "D": "8,0 × 10−19 C.",
+        "E": "1,6 × 10−18 C."
+      },
+      "correct": "C",
+      "explanation": "Q deve ser múltiplo inteiro de e = 1,6 × 10−19 C; 4,0 / 1,6 = 2,5 (não inteiro, logo impossível).",
+      "module": "III — ELETROSTÁTICA: Carga Elétrica, Conservação e Eletrização"
+    },
+    {
+      "id": "physics-054",
+      "number": 54,
+      "title": "Princípio da atração e repulsão",
+      "statement": "Três pequenas esferas leves suspensas por fios isolantes, X, Y e Z, são aproximadas aos pares. Verifica-\nse que X repele Y e Y atrai Z. Sabendo que X está eletrizada positivamente, pode-se afirmar que a\nesfera Z:",
+      "options": {
+        "A": "Está obrigatoriamente eletrizada positivamente.",
+        "B": "Está obrigatoriamente eletrizada negativamente.",
+        "C": "Está obrigatoriamente neutra.",
+        "D": "Pode estar eletrizada negativamente ou eletricamente neutra.",
+        "E": "Pode estar eletrizada positivamente ou neutra."
+      },
+      "correct": "D",
+      "explanation": "X(+) repele Y ⇒ Y(+). Y(+) atrai Z ⇒ Z pode ser negativa ou neutra (atração por indução).",
+      "module": "III — ELETROSTÁTICA: Carga Elétrica, Conservação e Eletrização"
+    },
+    {
+      "id": "physics-055",
+      "number": 55,
+      "title": "Eletrização por atrito (Base Q.14)",
+      "statement": "Ao esfregar um pente de plástico seco nos cabelos secos em um dia de baixa umidade, o pente passa a\natrair pequenos pedaços de papel picado. Sobre esse fenômeno, é correto afirmar que:",
+      "options": {
+        "A": "O atrito cria novos prótons no pente e destrói elétrons no cabelo.",
+        "B": "Ocorre eletrização por atrito: há transferência de elétrons entre o cabelo e o pente, ficando ambos\ncom cargas de mesmo módulo e sinais opostos.",
+        "C": "O pente e o cabelo adquirem cargas elétricas de mesmo sinal e mesmo valor.",
+        "D": "Os pedaços de papel precisam estar previamente carregados para serem atraídos pelo pente.",
+        "E": "O processo ocorre por transferência de nêutrons livres."
+      },
+      "correct": "B",
+      "explanation": "Na eletrização por atrito ocorre transferência de elétrons, gerando cargas de mesmo módulo e sinais opostos.",
+      "module": "III — ELETROSTÁTICA: Carga Elétrica, Conservação e Eletrização"
+    },
+    {
+      "id": "physics-056",
+      "number": 56,
+      "title": "Eletrização por atrito e conservação da carga (Base Q.14)",
+      "statement": "Dois corpos isolantes inicialmente neutros, A e B, são atritados entre si em um sistema eletricamente\nisolado. Após o atrito, verifica-se que o corpo A adquiriu carga de +6,4 μC. Qual é a carga final do corpo\nB e quantos elétrons foram transferidos entre eles?",
+      "options": {
+        "A": "−6,4 μC e 4,0 × 1013 elétrons transferidos de A para B.",
+        "B": "−6,4 μC e 4,0 × 1013 elétrons transferidos de B para A.",
+        "C": "+6,4 μC e 4,0 × 1013 prótons transferidos de B para A.",
+        "D": "0 μC, pois a carga total deve permanecer nula em cada corpo.",
+        "E": "−3,2 μC e 2,0 × 1013 elétrons transferidos de A para B."
+      },
+      "correct": "B",
+      "explanation": "Conservação da carga: QB = −6,4 μC. Como A ficou positivo, perdeu n = (6,4 × 10−6) / (1,6 × 10−19) = 4,0 × 1013 elétrons para B.",
+      "module": "III — ELETROSTÁTICA: Carga Elétrica, Conservação e Eletrização"
+    },
+    {
+      "id": "physics-057",
+      "number": 57,
+      "title": "Eletrização por indução (Base Q.15)",
+      "statement": "Um bastão eletrizado negativamente com carga −Q é aproximado, sem encostar, de uma esfera\nmetálica inicialmente neutra apoiada em suporte isolante. Em seguida, liga-se a esfera à Terra por um fio\ncondutor. Assinale a alternativa que completa corretamente as lacunas:\n\"Se primeiramente o fio terra for desconectado e, depois, o bastão negativo for afastado para bem longe,\na esfera ficará __________. Por outro lado, se o bastão for afastado para bem longe enquanto a esfera\nainda estiver ligada à Terra e, somente após isso, o fio terra for desconectado, a esfera ficará\n__________.\"",
+      "options": {
+        "A": "negativamente carregada — eletricamente neutra.",
+        "B": "positivamente carregada — eletricamente neutra.",
+        "C": "eletricamente neutra — positivamente carregada.",
+        "D": "eletricamente neutra — negativamente carregada.",
+        "E": "positivamente carregada — negativamente carregada."
+      },
+      "correct": "B",
+      "explanation": "Indutor negativo repele elétrons para a Terra; cortando o fio terra antes, a esfera retém carga positiva. Afastando o bastão antes, os elétrons retornam e ela fica neutra.",
+      "module": "III — ELETROSTÁTICA: Carga Elétrica, Conservação e Eletrização"
+    },
+    {
+      "id": "physics-058",
+      "number": 58,
+      "title": "Eletrização por indução (Base Q.15)",
+      "statement": "Na eletrização por indução de um condutor metálico neutro utilizando um indutor carregado positivamente\n(+Q) e ligação à Terra, o fluxo de cargas durante o aterramento consiste em:",
+      "options": {
+        "A": "Prótons subindo da Terra para neutralizar a esfera.",
+        "B": "Elétrons subindo da Terra para a esfera, atraídos pelo indutor positivo.",
+        "C": "Elétrons descendo da esfera para a Terra, repelidos pelo indutor positivo.",
+        "D": "Prótons descendo da esfera para a Terra.",
+        "E": "Nêutrons migrando da Terra para o indutor."
+      },
+      "correct": "B",
+      "explanation": "O indutor positivo atrai elétrons da Terra para a esfera através do fio condutor.",
+      "module": "III — ELETROSTÁTICA: Carga Elétrica, Conservação e Eletrização"
+    },
+    {
+      "id": "physics-059",
+      "number": 59,
+      "title": "Eletrização por contato simultâneo (Base Q.16)",
+      "statement": "Três esferas metálicas idênticas e isoladas, A, B e C, possuem cargas elétricas iniciais iguais a (+15,0\nμC), (+9,0 μC) e (−6,0 μC), respectivamente. As três esferas são colocadas em contato elétrico\nsimultâneo e, após atingirem o equilíbrio eletrostático, são separadas. Qual será a carga elétrica final, em\nμC, na esfera C?",
+      "options": {
+        "A": "3,0.",
+        "B": "4,5.",
+        "C": "6,0.",
+        "D": "9,0.",
+        "E": "18,0."
+      },
+      "correct": "C",
+      "explanation": "Qfinal = (+15,0 + 9,0 − 6,0) / 3 = 18,0 / 3 = +6,0 μC.",
+      "module": "III — ELETROSTÁTICA: Carga Elétrica, Conservação e Eletrização"
+    },
+    {
+      "id": "physics-060",
+      "number": 60,
+      "title": "Eletrização por contato simultâneo (Base Q.16)",
+      "statement": "Quatro esferas condutoras idênticas, isoladas, possuem cargas iniciais +20 μC, −8 μC, +4 μC e 0 μC\n(neutra). Ao serem colocadas em contato simultâneo e depois separadas, a carga final de cada esfera\nserá:",
+      "options": {
+        "A": "+2,0 μC.",
+        "B": "+4,0 μC.",
+        "C": "+6,0 μC.",
+        "D": "+8,0 μC.",
+        "E": "+16,0 μC."
+      },
+      "correct": "B",
+      "explanation": "Qfinal = (+20 − 8 + 4 + 0) / 4 = 16 / 4 = +4,0 μC.",
+      "module": "III — ELETROSTÁTICA: Carga Elétrica, Conservação e Eletrização"
+    },
+    {
+      "id": "physics-061",
+      "number": 61,
+      "title": "Eletrização por contatos sucessivos (Base Q.19)",
+      "statement": "Três esferas condutoras A, B e C têm o mesmo diâmetro. A esfera A está inicialmente neutra e as outras\nduas estão carregadas com cargas QB = 2,4 μC e QC = 3,6 μC. Com a esfera A, toca-se primeiramente a\nesfera B e depois a esfera C. As cargas elétricas de A, B e C, após esses contatos, são respectivamente:",
+      "options": {
+        "A": "1,2 μC, 1,2 μC e 3,6 μC.",
+        "B": "1,2 μC, 2,4 μC e 2,4 μC.",
+        "C": "2,0 μC, 2,0 μC e 2,0 μC.",
+        "D": "2,4 μC, 1,2 μC e 2,4 μC.",
+        "E": "2,4 μC, 1,8 μC e 1,8 μC."
+      },
+      "correct": "D",
+      "explanation": "1º contato (A e B): (0 + 2,4)/2 = 1,2 μC para cada. 2º contato (A e C): (1,2 + 3,6)/2 = 2,4 μC para cada. Final: A = 2,4; B = 1,2; C = 2,4 μC. Lista de 100 Exercícios — Recuperação Final de Física (2ª Série • Colégio Cotemig) Page 27 of 29",
+      "module": "III — ELETROSTÁTICA: Carga Elétrica, Conservação e Eletrização"
+    },
+    {
+      "id": "physics-062",
+      "number": 62,
+      "title": "Eletrização por contatos sucessivos (Base Q.19)",
+      "statement": "Três esferas metálicas idênticas, X, Y e Z, têm cargas iniciais QX = +8,0 μC, QY = −2,0 μC e QZ = +5,0\nμC. Coloca-se X em contato com Y e separam-se as duas. Em seguida, coloca-se X em contato com Z e\nseparam-se. Quais são as cargas finais de X, Y e Z, respectivamente?",
+      "options": {
+        "A": "+3,0 μC, +3,0 μC e +5,0 μC.",
+        "B": "+4,0 μC, +3,0 μC e +4,0 μC.",
+        "C": "+3,67 μC, +3,67 μC e +3,67 μC.",
+        "D": "+4,0 μC, +4,0 μC e +3,0 μC.",
+        "E": "+5,0 μC, +3,0 μC e +3,0 μC."
+      },
+      "correct": "B",
+      "explanation": "1º contato (X e Y): (+8,0 − 2,0)/2 = +3,0 μC cada. 2º contato (X e Z): (+3,0 + 5,0)/2 = +4,0 μC cada. Final: X = +4,0; Y = +3,0; Z = +4,0 μC.",
+      "module": "III — ELETROSTÁTICA: Carga Elétrica, Conservação e Eletrização"
+    },
+    {
+      "id": "physics-063",
+      "number": 63,
+      "title": "Eletrização por contato com vários corpos neutros",
+      "statement": "Uma esfera metálica A, carregada com +32 μC, é colocada em contato sucessivo com 3 esferas\nmetálicas idênticas inicialmente neutras (uma de cada vez, separando após cada contato). Qual será\na carga final da esfera A após o terceiro contato?",
+      "options": {
+        "A": "+16 μC.",
+        "B": "+8 μC.",
+        "C": "+4 μC.",
+        "D": "+2 μC.",
+        "E": "+10,7 μC."
+      },
+      "correct": "C",
+      "explanation": "A cada contato com esfera neutra idêntica, a carga divide-se por 2: 32 → 16 → 8 → +4 μC.",
+      "module": "III — ELETROSTÁTICA: Carga Elétrica, Conservação e Eletrização"
+    },
+    {
+      "id": "physics-064",
+      "number": 64,
+      "title": "Série triboelétrica (Base Q.18)",
+      "statement": "Considere a tabela da série triboelétrica apresentada abaixo (onde o material mais acima cede elétrons e\nfica positivo ao ser atritado com outro mais abaixo):\n Posição                 Material                                     Posição        Material\n 1                       Pele humana seca                             7              Seda\n 2                       Pele de coelho                               8              Papel\n 3                       Vidro                                        9              Madeira\n 4                       Cabelo humano                                10             Isopor\n 5                       Náilon                                       11             Filme de PVC\n 6                       Pele de gato                                 12             Teflon\nAnalise as proposições e assinale a soma dos números associados às corretas:\n01. Ao atritar vidro com seda, o vidro adquire carga positiva e a seda adquire carga negativa.\n02. Ao atritar cabelo humano com filme de PVC, o filme de PVC cede elétrons ao cabelo humano.\n04. Se um bastão de vidro for atritado com seda e outro bastão de vidro for atritado com teflon, ambos os\nbastões de vidro ficarão positivos e se repelirão.\n08. Ao atritar pele de coelho com isopor, se a pele de coelho ficar com +5 μC, o isopor ficará com −5 μC.",
+      "options": {
+        "A": "05.",
+        "B": "09.",
+        "C": "11.",
+        "D": "13.",
+        "E": "15."
+      },
+      "correct": "D",
+      "explanation": "01 (V), 02 (F, cabelo cede ao PVC), 04 (V, vidro está acima de ambos), 08 (V). Soma: 1 + 4 + 8 = 13.",
+      "module": "III — ELETROSTÁTICA: Carga Elétrica, Conservação e Eletrização"
+    },
+    {
+      "id": "physics-065",
+      "number": 65,
+      "title": "Série triboelétrica (Base Q.18)",
+      "statement": "Utilizando a mesma série triboelétrica da questão anterior, qual par de materiais tende a produzir a\neletrização mais intensa quando atritados em condições semelhantes?",
+      "options": {
+        "A": "Vidro e cabelo humano.",
+        "B": "Pele humana seca e teflon.",
+        "C": "Seda e papel.",
+        "D": "Náilon e pele de gato.",
+        "E": "Isopor e filme de PVC."
+      },
+      "correct": "B",
+      "explanation": "Pele humana seca (topo) e teflon (base) são os extremos da lista, com maior diferença de afinidade eletrônica.",
+      "module": "III — ELETROSTÁTICA: Carga Elétrica, Conservação e Eletrização"
+    },
+    {
+      "id": "physics-066",
+      "number": 66,
+      "title": "Condutores e isolantes",
+      "statement": "Por que não conseguimos eletrizar por atrito uma barra metálica segurando-a diretamente com a mão\ndescalça em contato com o solo, mas conseguimos eletrizá-la se a segurarmos por um cabo de borracha\nou plástico?",
+      "options": {
+        "A": "Porque metais não possuem elétrons livres.",
+        "B": "Porque o corpo humano e o metal são condutores, permitindo que as cargas escoem para a Terra; o\ncabo isolante impede esse escoamento.",
+        "C": "Porque o cabo de borracha gera prótons extras por indução magnética.",
+        "D": "Porque a borracha torna o metal supercondutor.",
+        "E": "Porque o atrito só funciona em materiais transparentes."
+      },
+      "correct": "B",
+      "explanation": "O cabo isolante impede que as cargas escoem pelo corpo humano condutor até a Terra.",
+      "module": "III — ELETROSTÁTICA: Carga Elétrica, Conservação e Eletrização"
+    },
+    {
+      "id": "physics-067",
+      "number": 67,
+      "title": "Eletroscópio de folhas",
+      "statement": "Um eletroscópio de folhas está inicialmente neutro (folhas fechadas). Ao aproximarmos da esfera\nsuperior do eletroscópio, sem encostar, um bastão fortemente eletrizado positivamente, observa-se que\nas folhas metálicas inferiores se abrem. Isso ocorre porque:",
+      "options": {
+        "A": "Elétrons livres sobem para a esfera superior atraídos pelo bastão, deixando ambas as folhas\ncarregadas positivamente e repelindo-se.",
+        "B": "Prótons descem para as folhas inferiores atraídos pelo bastão.",
+        "C": "O bastão transfere elétrons através do ar seco para as folhas.",
+        "D": "As folhas adquirem cargas de sinais opostos e se repelem.",
+        "E": "O vidro do eletroscópio se magnetiza."
+      },
+      "correct": "A",
+      "explanation": "Elétrons são atraídos para o topo, deixando as folhas com falta de elétrons (positivas) e repelindo-se.",
+      "module": "III — ELETROSTÁTICA: Carga Elétrica, Conservação e Eletrização"
+    },
+    {
+      "id": "physics-068",
+      "number": 68,
+      "title": "Eletroscópio de folhas carregado",
+      "statement": "Um eletroscópio encontra-se previamente eletrizado negativamente (suas folhas estão abertas). Ao\naproximarmos lentamente um bastão sem tocá-lo, percebe-se que as folhas do eletroscópio fecham-se\ngradualmente. Conclui-se que o bastão aproximado está:",
+      "options": {
+        "A": "Eletrizado negativamente.",
+        "B": "Eletrizado positivamente (ou neutro, mas certamente não negativo).",
+        "C": "Com carga nula e isolante perfeito.",
+        "D": "Aterrado diretamente no solo.",
+        "E": "Desmagnetizado."
+      },
+      "correct": "B",
+      "explanation": "Se um bastão negativo se aproximasse, repeliria mais elétrons para as folhas, abrindo-as ainda mais. Como fecharam, o bastão é positivo (ou neutro).",
+      "module": "III — ELETROSTÁTICA: Carga Elétrica, Conservação e Eletrização"
+    },
+    {
+      "id": "physics-069",
+      "number": 69,
+      "title": "Conservação da carga elétrica",
+      "statement": "Em um sistema eletricamente isolado composto por três corpos A, B e C, as cargas iniciais são QA = +10\nμC, QB = −14 μC e QC = +6 μC. Após diversas interações internas entre eles, verifica-se que Q'A = −2\nμC e Q'B = +5 μC. Qual deve ser a carga final Q'C?",
+      "options": {
+        "A": "−1 μC.",
+        "B": "+1 μC.",
+        "C": "+2 μC.",
+        "D": "+5 μC.",
+        "E": "−5 μC."
+      },
+      "correct": "D",
+      "explanation": "Soma inicial = 10 − 14 + 6 = +2 μC. Final: −2 + 5 + Q'C = +2 ⇒ Q'C = −1 μC. (Atenção: conferindo a soma: −2 + 5 − 1 = +2 μC ⇒ alternativa correta: A).",
+      "module": "III — ELETROSTÁTICA: Carga Elétrica, Conservação e Eletrização"
+    },
+    {
+      "id": "physics-070",
+      "number": 70,
+      "title": "Eletrização por contato",
+      "statement": "Duas esferas metálicas idênticas, A e B, têm cargas iniciais +12 μC e −4 μC. Elas são colocadas em\ncontato e depois separadas. Durante esse contato, houve transferência de:",
+      "options": {
+        "A": "5,0 × 1013 elétrons da esfera B para a esfera A.",
+        "B": "5,0 × 1013 elétrons da esfera A para a esfera B.",
+        "C": "5,0 × 1013 prótons da esfera A para a esfera B.",
+        "D": "2,5 × 1013 elétrons da esfera B para a esfera A.",
+        "E": "1,0 × 1014 elétrons da esfera A para a esfera B."
+      },
+      "correct": "A",
+      "explanation": "Carga final de cada uma = (+12 − 4)/2 = +4 μC. B passou de −4 para +4 μC (perdeu 8 μC em elétrons = 5,0 × 1013 elétrons para A).",
+      "module": "III — ELETROSTÁTICA: Carga Elétrica, Conservação e Eletrização"
+    },
+    {
+      "id": "physics-071",
+      "number": 71,
+      "title": "Eletrização por contato (esferas diferentes)",
+      "statement": "Duas esferas condutoras A e B, sendo o raio de A igual ao dobro do raio de B (RA = 2 RB), possuem\ncargas iniciais QA = +18 μC e QB = 0. Sabendo que, no contato entre esferas condutoras, a carga total\nse distribui proporcionalmente aos seus raios, qual será a carga final de A e de B, respectivamente?",
+      "options": {
+        "A": "+9 μC e +9 μC.",
+        "B": "+12 μC e +6 μC.",
+        "C": "+6 μC e +12 μC.",
+        "D": "+15 μC e +3 μC.",
+        "E": "+18 μC e 0 μC."
+      },
+      "correct": "B",
+      "explanation": "Como RA = 2 RB, QA = 2 QB. Com QA + QB = 18 μC ⇒ 3 QB = 18 ⇒ QB = +6 μC e QA = +12 μC.",
+      "module": "III — ELETROSTÁTICA: Carga Elétrica, Conservação e Eletrização"
+    },
+    {
+      "id": "physics-072",
+      "number": 72,
+      "title": "Processos de eletrização",
+      "statement": "Assinale a alternativa que relaciona corretamente o processo de eletrização aos sinais finais das cargas\ndos dois corpos envolvidos (partindo de pelo menos um corpo neutro e mantendo-os isolados após o\nprocesso):",
+      "options": {
+        "A": "Atrito: sinais iguais; Contato: sinais opostos; Indução: sinais iguais.",
+        "B": "Atrito: sinais opostos; Contato: sinais iguais; Indução: sinais opostos (entre indutor e induzido).",
+        "C": "Atrito: sinais iguais; Contato: sinais iguais; Indução: sinais iguais.",
+        "D": "Atrito: sinais opostos; Contato: sinais opostos; Indução: sinais iguais.",
+        "E": "Em todos os três processos os corpos terminam com cargas de mesmo sinal."
+      },
+      "correct": "B",
+      "explanation": "Atrito gera cargas opostas; contato gera cargas de mesmo sinal; indução gera carga oposta ao indutor.",
+      "module": "III — ELETROSTÁTICA: Carga Elétrica, Conservação e Eletrização"
+    },
+    {
+      "id": "physics-073",
+      "number": 73,
+      "title": "Submúltiplos da carga elétrica",
+      "statement": "Em exercícios de Eletrostática, os prefixos mC (milicoulomb), μC (microcoulomb) e nC (nanocoulomb)\nequivalem, respectivamente, a:",
+      "options": {
+        "A": "10−2 C, 10−4 C e 10−6 C.",
+        "B": "10−3 C, 10−6 C e 10−9 C.",
+        "C": "10−6 C, 10−9 C e 10−12 C.",
+        "D": "103 C, 106 C e 109 C.",
+        "E": "10−3 C, 10−5 C e 10−7 C."
+      },
+      "correct": "B",
+      "explanation": "mili (m) = 10−3; micro (μ) = 10−6; nano (n) = 10−9.",
+      "module": "III — ELETROSTÁTICA: Carga Elétrica, Conservação e Eletrização"
+    },
+    {
+      "id": "physics-074",
+      "number": 74,
+      "title": "Indução eletrostática em isolantes (polarização)",
+      "statement": "Mesmo sendo isolantes elétricos, pequenos pedaços de papel neutro são atraídos por um bastão\neletrizado. A explicação física para essa atração é:",
+      "options": {
+        "A": "A polarização das moléculas do papel, fazendo com que cargas induzidas de sinal oposto ao do\nbastão fiquem mais próximas dele, resultando em atração líquida.",
+        "B": "A transferência imediata de prótons do papel para o bastão à distância.",
+        "C": "O aquecimento do ar entre o bastão e o papel, gerando vácuo.",
+        "D": "A transformação do papel em metal condutor.",
+        "E": "A força gravitacional causada pela massa das cargas elétricas."
+      },
+      "correct": "A",
+      "explanation": "A polarização aproxima as cargas induzidas opostas do bastão, fazendo a atração superar a repulsão.",
+      "module": "III — ELETROSTÁTICA: Carga Elétrica, Conservação e Eletrização"
+    },
+    {
+      "id": "physics-075",
+      "number": 75,
+      "title": "Aterramento de condutor carregado",
+      "statement": "Uma esfera metálica isolada possui carga positiva igual a +3,2 μC. Ao ligarmos essa esfera à Terra por\nmeio de um fio condutor (sem nenhum corpo carregado nas proximidades), ocorre:",
+      "options": {
+        "A": "Subida de 2,0 × 1013 elétrons da Terra para a esfera, neutralizando-a.",
+        "B": "Descida de 2,0 × 1013 elétrons da esfera para a Terra.",
+        "C": "Descida de 2,0 × 1013 prótons da esfera para a Terra.",
+        "D": "Aumento da carga da esfera para +6,4 μC.",
+        "E": "Nenhuma movimentação de cargas.\nPARTE IV — ELETROSTÁTICA: Lei de Coulomb e Força Elétrica (Questões 76 a\n100)"
+      },
+      "correct": "A",
+      "explanation": "Elétrons sobem da Terra para neutralizar os +3,2 μC: n = (3,2 × 10−6) / (1,6 × 10−19) = 2,0 × 1013 elétrons.",
+      "module": "III — ELETROSTÁTICA: Carga Elétrica, Conservação e Eletrização"
+    },
+    {
+      "id": "physics-076",
+      "number": 76,
+      "title": "Lei de Coulomb: cálculo direto",
+      "statement": "Duas cargas elétricas pontuais, Q1 = +4,0 μC e Q2 = −5,0 μC, estão fixas no vácuo a uma distância de\n0,30 m uma da outra. Qual é a intensidade e a natureza da força elétrica entre elas?",
+      "options": {
+        "A": "2,0 N, de atração.",
+        "B": "2,0 N, de repulsão.",
+        "C": "0,6 N, de atração.",
+        "D": "6,0 N, de repulsão.",
+        "E": "20,0 N, de atração."
+      },
+      "correct": "A",
+      "explanation": "F = (9 × 109 × 4 × 10−6 × 5 × 10−6) / (0,3)2 = 0,18 / 0,09 = 2,0 N (sinais opostos ⇒ atração).",
+      "module": "IV — ELETROSTÁTICA: Lei de Coulomb e Força Elétrica (Questões 76 a"
+    },
+    {
+      "id": "physics-077",
+      "number": 77,
+      "title": "Lei de Coulomb: cálculo direto",
+      "statement": "Duas pequenas esferas eletrizadas com cargas +2,0 μC e +8,0 μC encontram-se no vácuo separadas\npor 0,20 m. O módulo da força de repulsão eletrostática entre elas vale:",
+      "options": {
+        "A": "0,36 N.",
+        "B": "0,72 N.",
+        "C": "1,80 N.",
+        "D": "3,60 N.",
+        "E": "7,20 N."
+      },
+      "correct": "D",
+      "explanation": "F = (9 × 109 × 2 × 10−6 × 8 × 10−6) / (0,2)2 = 0,144 / 0,04 = 3,60 N.",
+      "module": "IV — ELETROSTÁTICA: Lei de Coulomb e Força Elétrica (Questões 76 a"
+    },
+    {
+      "id": "physics-078",
+      "number": 78,
+      "title": "Lei de Coulomb: cálculo da distância (Base Q.20)",
+      "statement": "Duas pequenas esferas idênticas, eletrizadas com cargas elétricas iguais a 4,0 × 10−6 C, estão fixas no\nvácuo e interagem com uma força de repulsão eletrostática de módulo igual a 0,40 N. A distância que\nsepara os centros dessas duas cargas, em metros, é de:",
+      "options": {
+        "A": "0,20.",
+        "B": "0,36.",
+        "C": "0,60.",
+        "D": "0,90.",
+        "E": "1,20."
+      },
+      "correct": "C",
+      "explanation": "d2 = (9 × 109 × 16 × 10−12) / 0,40 = 0,144 / 0,40 = 0,36 ⇒ d = 0,60 m.",
+      "module": "IV — ELETROSTÁTICA: Lei de Coulomb e Força Elétrica (Questões 76 a"
+    },
+    {
+      "id": "physics-079",
+      "number": 79,
+      "title": "Lei de Coulomb: cálculo da distância (Base Q.20)",
+      "statement": "Duas partículas com cargas Q1 = +5,0 μC e Q2 = −5,0 μC atraem-se no vácuo com uma força elétrica de\nintensidade 2,5 N. A distância entre essas duas partículas é:",
+      "options": {
+        "A": "0,09 m.",
+        "B": "0,30 m.",
+        "C": "0,50 m.",
+        "D": "0,90 m.",
+        "E": "3,00 m."
+      },
+      "correct": "B",
+      "explanation": "d2 = (9 × 109 × 25 × 10−12) / 2,5 = 0,225 / 2,5 = 0,09 ⇒ d = 0,30 m.",
+      "module": "IV — ELETROSTÁTICA: Lei de Coulomb e Força Elétrica (Questões 76 a"
+    },
+    {
+      "id": "physics-080",
+      "number": 80,
+      "title": "Lei de Coulomb: cálculo da distância (Base Q.20)",
+      "statement": "Duas cargas puntiformes iguais a 2,0 × 10−6 C repelem-se no vácuo com força de 0,10 N. Qual é a\ndistância, em centímetros, entre elas?",
+      "options": {
+        "A": "6 cm.",
+        "B": "36 cm.",
+        "C": "60 cm.",
+        "D": "90 cm.",
+        "E": "120 cm."
+      },
+      "correct": "C",
+      "explanation": "d2 = (9 × 109 × 4 × 10−12) / 0,10 = 0,36 ⇒ d = 0,60 m = 60 cm.",
+      "module": "IV — ELETROSTÁTICA: Lei de Coulomb e Força Elétrica (Questões 76 a"
+    },
+    {
+      "id": "physics-081",
+      "number": 81,
+      "title": "Lei de Coulomb: cálculo da carga",
+      "statement": "Duas esferas idênticas com cargas iguais (Q1 = Q2 = Q) estão separadas por 0,30 m no vácuo e\nrepelem-se com força de 0,10 N. O módulo da carga Q de cada esfera é:",
+      "options": {
+        "A": "1,0 μC.",
+        "B": "2,0 μC.",
+        "C": "3,0 μC.",
+        "D": "9,0 μC.",
+        "E": "10,0 μC."
+      },
+      "correct": "A",
+      "explanation": "0,10 = (9 × 109 × Q2) / 0,09 ⇒ Q2 = 10−12 ⇒ Q = 1,0 × 10−6 C = 1,0 μC.",
+      "module": "IV — ELETROSTÁTICA: Lei de Coulomb e Força Elétrica (Questões 76 a"
+    },
+    {
+      "id": "physics-082",
+      "number": 82,
+      "title": "Proporcionalidade na Lei de Coulomb (Base Q.21)",
+      "statement": "Duas partículas eletrizadas com cargas Q e q encontram-se separadas por uma distância fixa d no\nvácuo, interagindo com força elétrica de intensidade F. Caso a carga Q seja substituída por +4Q e a\ncarga q seja substituída por +3q, mantendo-se a mesma distância d entre elas, o módulo da nova força\nelétrica:",
+      "options": {
+        "A": "fica 7 vezes maior.",
+        "B": "fica 12 vezes maior.",
+        "C": "fica 12 vezes menor.",
+        "D": "fica 1,33 vezes maior.",
+        "E": "não se altera."
+      },
+      "correct": "B",
+      "explanation": "F' = k · (4Q)(3q) / d2 = 12 · (kQq / d2) = 12 F.",
+      "module": "IV — ELETROSTÁTICA: Lei de Coulomb e Força Elétrica (Questões 76 a"
+    },
+    {
+      "id": "physics-083",
+      "number": 83,
+      "title": "Proporcionalidade na Lei de Coulomb: distância",
+      "statement": "Duas cargas puntiformes fixas interagem com uma força eletrostática de módulo F = 36 N quando\nseparadas por uma distância d. Se mantivermos os valores das cargas e triplicarmos a distância entre\nelas (passando para 3d), a nova força elétrica terá intensidade igual a:",
+      "options": {
+        "A": "108 N.",
+        "B": "12 N.",
+        "C": "9 N.",
+        "D": "4 N.",
+        "E": "3 N."
+      },
+      "correct": "D",
+      "explanation": "Triplicando d, F divide por 32 = 9: F' = 36 / 9 = 4 N.",
+      "module": "IV — ELETROSTÁTICA: Lei de Coulomb e Força Elétrica (Questões 76 a"
+    },
+    {
+      "id": "physics-084",
+      "number": 84,
+      "title": "Proporcionalidade na Lei de Coulomb: redução da distância",
+      "statement": "Duas partículas carregadas atraem-se com força de 5,0 N à distância d. Se reduzirmos a distância entre\nelas à metade (d/2), mantendo as cargas constantes, a nova força de atração valerá:",
+      "options": {
+        "A": "1,25 N.",
+        "B": "2,50 N.",
+        "C": "10,0 N.",
+        "D": "15,0 N.",
+        "E": "20,0 N."
+      },
+      "correct": "E",
+      "explanation": "Reduzindo d à metade, F multiplica por 22 = 4: F' = 5,0 × 4 = 20,0 N.",
+      "module": "IV — ELETROSTÁTICA: Lei de Coulomb e Força Elétrica (Questões 76 a"
+    },
+    {
+      "id": "physics-085",
+      "number": 85,
+      "title": "Proporcionalidade combinada (cargas e distância)",
+      "statement": "Duas cargas Q1 e Q2, separadas por uma distância d, interagem com força F. Se dobrarmos ambas as\ncargas (2Q1 e 2Q2) e também dobrarmos a distância entre elas (2d), a nova força elétrica será:",
+      "options": {
+        "A": "Igual a F.",
+        "B": "Igual a 2F.",
+        "C": "Igual a 4F.",
+        "D": "Igual a F/2.",
+        "E": "Igual a F/4."
+      },
+      "correct": "A",
+      "explanation": "F' = k · (2Q1)(2Q2) / (2d)2 = (4 / 4) F = F.",
+      "module": "IV — ELETROSTÁTICA: Lei de Coulomb e Força Elétrica (Questões 76 a"
+    },
+    {
+      "id": "physics-086",
+      "number": 86,
+      "title": "Contato + Lei de Coulomb (Base Q.17)",
+      "statement": "Três pequenas esferas metálicas idênticas, A, B e C, estão inicialmente isoladas e eletrizadas com\ncargas QA = +8,0 μC, QB = −2,0 μC e QC = +5,0 μC. Coloca-se inicialmente A em contato com B e, após\natingido o equilíbrio eletrostático, separando-as, coloca-se A em contato com C. Em seguida, as esferas A\ne C são fixadas no vácuo a uma distância de 0,20 m uma da outra. A intensidade da força elétrica entre A\ne C nessa posição final é:",
+      "options": {
+        "A": "1,8 N.",
+        "B": "3,6 N.",
+        "C": "5,4 N.",
+        "D": "7,2 N.",
+        "E": "9,0 N."
+      },
+      "correct": "B",
+      "explanation": "Contato A-B: (+8 − 2)/2 = +3,0 μC. Contato A-C: (+3 + 5)/2 = +4,0 μC cada. Força: F = (9 × 109 × 16 × 10−12) / 0,04 = 3,6 N.",
+      "module": "IV — ELETROSTÁTICA: Lei de Coulomb e Força Elétrica (Questões 76 a"
+    },
+    {
+      "id": "physics-087",
+      "number": 87,
+      "title": "Contato + Lei de Coulomb (Base Q.17)",
+      "statement": "Três esferas condutoras idênticas, A, B e C, possuem cargas iniciais QA = +10,0 μC, QB = −4,0 μC e QC\n= −1,0 μC. Toca-se A em B, separa-se, e depois toca-se A em C, separando-as. Ao fixar A e C no vácuo a\n0,10 m de distância, a força de repulsão entre elas vale:",
+      "options": {
+        "A": "0,9 N.",
+        "B": "1,8 N.",
+        "C": "3,6 N.",
+        "D": "4,5 N.",
+        "E": "9,0 N."
+      },
+      "correct": "A",
+      "explanation": "Contato A-B: (+10 − 4)/2 = +3,0 μC. Contato A-C: (+3 − 1)/2 = +1,0 μC cada. Força: F = (9 × 109 × 1 × 10−12) / 0,01 = 0,9 N. Lista de 100 Exercícios — Recuperação Final de Física (2ª Série • Colégio Cotemig) Page 28 of 29",
+      "module": "IV — ELETROSTÁTICA: Lei de Coulomb e Força Elétrica (Questões 76 a"
+    },
+    {
+      "id": "physics-088",
+      "number": 88,
+      "title": "Contato simultâneo + Lei de Coulomb",
+      "statement": "Duas esferas metálicas idênticas, com cargas +10,0 μC e −2,0 μC, são colocadas em contato e depois\nafastadas a uma distância de 0,40 m no vácuo. Qual é o módulo da força elétrica entre elas após o\ncontato?",
+      "options": {
+        "A": "0,45 N.",
+        "B": "0,90 N.",
+        "C": "1,125 N.",
+        "D": "1,80 N.",
+        "E": "2,25 N."
+      },
+      "correct": "B",
+      "explanation": "Após contato: (+10 − 2)/2 = +4,0 μC cada. F = (9 × 109 × 16 × 10−12) / 0,16 = 0,90 N.",
+      "module": "IV — ELETROSTÁTICA: Lei de Coulomb e Força Elétrica (Questões 76 a"
+    },
+    {
+      "id": "physics-089",
+      "number": 89,
+      "title": "3ª Lei de Newton e Lei de Coulomb",
+      "statement": "Uma partícula A de carga +2,0 μC e uma partícula B de carga +10,0 μC estão separadas por 0,50 m no\nvácuo. Comparando o módulo da força elétrica FAB (que A exerce sobre B) com o módulo da força FBA\n(que B exerce sobre A), temos:",
+      "options": {
+        "A": "FBA = 5 · FAB.",
+        "B": "FAB = 5 · FBA.",
+        "C": "FAB = FBA, pois formam um par ação e reação (mesma intensidade, mesma direção e sentidos\nopostos).",
+        "D": "FAB = 25 · FBA.",
+        "E": "FAB e FBA têm o mesmo sentido."
+      },
+      "correct": "C",
+      "explanation": "Pela 3ª Lei de Newton, as forças eletrostáticas mútuas têm sempre o mesmo módulo.",
+      "module": "IV — ELETROSTÁTICA: Lei de Coulomb e Força Elétrica (Questões 76 a"
+    },
+    {
+      "id": "physics-090",
+      "number": 90,
+      "title": "Resultante de forças elétricas colineares",
+      "statement": "Sobre uma mesma reta no vácuo estão fixas duas cargas: Q1 = +4,0 μC na posição x = 0 e Q2 = +9,0 μC\nna posição x = 0,50 m. Uma terceira carga positiva q = +1,0 μC é colocada no ponto médio entre elas (x\n= 0,25 m). Qual é o módulo e o sentido da força elétrica resultante sobre q?",
+      "options": {
+        "A": "0,72 N, apontando para Q1 (para a esquerda).",
+        "B": "0,72 N, apontando para Q2 (para a direita).",
+        "C": "1,872 N, apontando para Q1.",
+        "D": "0,576 N, apontando para Q2.",
+        "E": "Nula (0 N)."
+      },
+      "correct": "A",
+      "explanation": "F1 (para direita) = (9 × 109 × 4 × 10−12)/0,0625 = 0,576 N. F2 (para esquerda) = (9 × 109 × 9 × 10−12)/0,0625 = 1,296 N. Resultante = 1,296 − 0,576 = 0,72 N para Q1.",
+      "module": "IV — ELETROSTÁTICA: Lei de Coulomb e Força Elétrica (Questões 76 a"
+    },
+    {
+      "id": "physics-091",
+      "number": 91,
+      "title": "Equilíbrio eletrostático de uma terceira carga",
+      "statement": "Duas cargas puntiformes fixas, Q1 = +1,0 μC e Q2 = +4,0 μC, estão separadas por uma distância de 0,60\nm no vácuo. A que distância de Q1 (entre as duas cargas) deve ser colocada uma carga de prova q para\nque a força elétrica resultante sobre ela seja nula?",
+      "options": {
+        "A": "0,15 m.",
+        "B": "0,20 m.",
+        "C": "0,30 m.",
+        "D": "0,40 m.",
+        "E": "0,45 m."
+      },
+      "correct": "B",
+      "explanation": "1 / x2 = 4 / (0,60 − x)2 ⇒ 1 / x = 2 / (0,60 − x) ⇒ 2x = 0,60 − x ⇒ x = 0,20 m.",
+      "module": "IV — ELETROSTÁTICA: Lei de Coulomb e Força Elétrica (Questões 76 a"
+    },
+    {
+      "id": "physics-092",
+      "number": 92,
+      "title": "Equilíbrio eletrostático de uma terceira carga",
+      "statement": "Duas cargas fixas, Q1 = +9,0 μC e Q2 = +16,0 μC, estão separadas por 0,70 m. Entre elas, a posição de\nequilíbrio eletrostático (força resultante nula) para uma terceira carga situa-se a que distância de Q1?",
+      "options": {
+        "A": "0,20 m.",
+        "B": "0,30 m.",
+        "C": "0,35 m.",
+        "D": "0,40 m.",
+        "E": "0,50 m."
+      },
+      "correct": "B",
+      "explanation": "9 / x2 = 16 / (0,70 − x)2 ⇒ 3 / x = 4 / (0,70 − x) ⇒ 4x = 2,10 − 3x ⇒ x = 0,30 m.",
+      "module": "IV — ELETROSTÁTICA: Lei de Coulomb e Força Elétrica (Questões 76 a"
+    },
+    {
+      "id": "physics-093",
+      "number": 93,
+      "title": "Resultante de forças elétricas perpendiculares",
+      "statement": "Três cargas puntiformes estão nos vértices de um triângulo retângulo no vácuo: q = +2,0 μC no vértice do\nângulo reto; Q1 = +4,0 μC a 0,30 m acima de q; e Q2 = +3,0 μC a 0,30 m à direita de q. Qual é o módulo\nda força elétrica resultante sobre a carga q?",
+      "options": {
+        "A": "0,60 N.",
+        "B": "0,80 N.",
+        "C": "1,00 N.",
+        "D": "1,40 N.",
+        "E": "2,00 N."
+      },
+      "correct": "C",
+      "explanation": "F1 (para baixo) = (9 × 109 × 8 × 10−12)/0,09 = 0,80 N. F2 (para esquerda) = (9 × 109 × 6 × 10−12)/0,09 = 0,60 N. Resultante: √(0,802 + 0,602) = 1,00 N.",
+      "module": "IV — ELETROSTÁTICA: Lei de Coulomb e Força Elétrica (Questões 76 a"
+    },
+    {
+      "id": "physics-094",
+      "number": 94,
+      "title": "Lei de Coulomb em meio dielétrico",
+      "statement": "Duas cargas elétricas interagem no vácuo com uma força de 40 N. Se forem mantidas à mesma\ndistância, mas imersas em um líquido isolante de constante dielétrica relativa K = 5 (onde a constante\neletrostática do meio vale k = k0/K), a intensidade da força elétrica entre elas passará a ser:",
+      "options": {
+        "A": "200 N.",
+        "B": "40 N.",
+        "C": "20 N.",
+        "D": "8 N.",
+        "E": "5 N."
+      },
+      "correct": "D",
+      "explanation": "Fmeio = Fvácuo / K = 40 / 5 = 8 N.",
+      "module": "IV — ELETROSTÁTICA: Lei de Coulomb e Força Elétrica (Questões 76 a"
+    },
+    {
+      "id": "physics-095",
+      "number": 95,
+      "title": "Equilíbrio mecânico e elétrico (levitação)",
+      "statement": "Uma pequena esfera de massa m = 9,0 × 10−3 kg e carga q = +2,0 μC permanece flutuando em\nequilíbrio no ar, verticalmente acima de outra esfera fixa de carga Q = +5,0 μC, a uma distância d.\nAdotando g = 10 m/s2, qual é o valor da distância d?",
+      "options": {
+        "A": "0,10 m.",
+        "B": "0,30 m.",
+        "C": "0,50 m.",
+        "D": "1,00 m.",
+        "E": "3,00 m."
+      },
+      "correct": "D",
+      "explanation": "Fe = P = m·g = 9,0 × 10−3 × 10 = 0,09 N. d2 = (9 × 109 × 2 × 10−6 × 5 × 10−6) / 0,09 = 0,09 / 0,09 = 1 ⇒ d = 1,00 m.",
+      "module": "IV — ELETROSTÁTICA: Lei de Coulomb e Força Elétrica (Questões 76 a"
+    },
+    {
+      "id": "physics-096",
+      "number": 96,
+      "title": "Gráfico F × d na Lei de Coulomb",
+      "statement": "O gráfico que representa corretamente a intensidade da força elétrica F entre duas cargas puntiformes\nfixas em função da distância d entre elas é:",
+      "options": {
+        "A": "Uma reta crescente passando pela origem.",
+        "B": "Uma reta decrescente com inclinação constante.",
+        "C": "Uma parábola com concavidade voltada para cima.",
+        "D": "Uma curva decrescente assintótica (proporcional a 1/d2).",
+        "E": "Uma reta horizontal constante."
+      },
+      "correct": "D",
+      "explanation": "Como F é inversamente proporcional ao quadrado da distância (F ∝ 1/d2), seu gráfico é uma curva decrescente assintótica.",
+      "module": "IV — ELETROSTÁTICA: Lei de Coulomb e Força Elétrica (Questões 76 a"
+    },
+    {
+      "id": "physics-097",
+      "number": 97,
+      "title": "Pêndulo eletrostático",
+      "statement": "Duas pequenas esferas idênticas de massa m e mesma carga positiva q estão suspensas por fios\nisolantes de mesmo comprimento a partir de um mesmo ponto do teto, abrindo um ângulo entre si em\nequilíbrio. Em cada esfera, o ângulo θ que o fio forma com a vertical satisfaz:",
+      "options": {
+        "A": "tan(θ) = Felétrica / Peso.",
+        "B": "sen(θ) = Peso / Felétrica.",
+        "C": "cos(θ) = Felétrica / Peso.",
+        "D": "tan(θ) = Peso / Felétrica.",
+        "E": "Felétrica = Peso · cos(θ)."
+      },
+      "correct": "A",
+      "explanation": "Decompondo a tração T: T·sen(θ) = Felétrica e T·cos(θ) = Peso; dividindo, tan(θ) = Felétrica / Peso.",
+      "module": "IV — ELETROSTÁTICA: Lei de Coulomb e Força Elétrica (Questões 76 a"
+    },
+    {
+      "id": "physics-098",
+      "number": 98,
+      "title": "Força elétrica no átomo de Hidrogênio",
+      "statement": "No modelo clássico do átomo de Hidrogênio, um elétron e um próton (cargas de módulo 1,6 × 10−19 C)\nestão separados por uma distância aproximada de 5,0 × 10−11 m. A ordem de grandeza da força elétrica\nde atração entre eles é:",
+      "options": {
+        "A": "10−12 N.",
+        "B": "10−10 N.",
+        "C": "10−8 N.",
+        "D": "10−5 N.",
+        "E": "10−2 N."
+      },
+      "correct": "C",
+      "explanation": "F = (9 × 109 × 2,56 × 10−38) / (25 × 10−22) ≈ 9,2 × 10−8 N (ordem de grandeza 10−8 N).",
+      "module": "IV — ELETROSTÁTICA: Lei de Coulomb e Força Elétrica (Questões 76 a"
+    },
+    {
+      "id": "physics-099",
+      "number": 99,
+      "title": "Divisão de carga para força elétrica máxima",
+      "statement": "Uma carga total Q = +10 μC deve ser dividida em duas partes, q1 e q2 (com q1 + q2 = 10 μC), colocadas\na uma distância fixa d no vácuo. Para que a força de repulsão elétrica entre elas seja a maior possível,\nos valores de q1 e q2 devem ser:",
+      "options": {
+        "A": "9 μC e 1 μC.",
+        "B": "8 μC e 2 μC.",
+        "C": "7 μC e 3 μC.",
+        "D": "6 μC e 4 μC.",
+        "E": "5 μC e 5 μC."
+      },
+      "correct": "E",
+      "explanation": "O produto q1 · (Q − q1) é máximo quando os valores são iguais: 5 μC e 5 μC (produto = 25).",
+      "module": "IV — ELETROSTÁTICA: Lei de Coulomb e Força Elétrica (Questões 76 a"
+    },
+    {
+      "id": "physics-100",
+      "number": 100,
+      "title": "Revisão integrada: contato e força elétrica",
+      "statement": "Duas esferas metálicas idênticas, inicialmente neutras, são eletrizadas por atrito com um terceiro corpo\nde modo que uma recebe 2,5 × 1013 elétrons e a outra perde 2,5 × 1013 elétrons. Se forem colocadas\nno vácuo a 0,40 m de distância uma da outra, qual será a força de atração entre elas?",
+      "options": {
+        "A": "0,45 N.",
+        "B": "0,90 N.",
+        "C": "1,44 N.",
+        "D": "1,80 N.",
+        "E": "3,60 N."
+      },
+      "correct": "B",
+      "explanation": "|Q| = 2,5 × 1013 × 1,6 × 10−19 = 4,0 × 10−6 C (uma −4 μC e outra +4 μC). F = (9 × 109 × 16 × 10−12) / 0,16 = 0,90 N. Lista de 100 Exercícios — Recuperação Final de Física (2ª Série • Colégio Cotemig) Page 29 of 29",
+      "module": "IV — ELETROSTÁTICA: Lei de Coulomb e Força Elétrica (Questões 76 a"
+    }
+  ]
+}

@@ -1,0 +1,1607 @@
+{
+  "id": "logic",
+  "title": "Lógica e Programação",
+  "total": 100,
+  "questions": [
+    {
+      "id": "logic-001",
+      "number": 1,
+      "title": "Definição e Objetivo de Métodos",
+      "statement": "Na programação em C#, qual é a principal finalidade da criação de métodos dentro de uma classe?",
+      "options": {
+        "A": "Substituir completamente o uso de variáveis e tipos de dados no programa.",
+        "B": "Agrupar blocos de código que executam tarefas específicas, promovendo a modularização e o\nreaproveitamento.",
+        "C": "Impedir que estruturas condicionais como if e else sejam utilizadas no sistema.",
+        "D": "Armazenar tabelas diretamente no servidor MySQL sem necessidade de comandos SQL.",
+        "E": "Obrigar o compilador a executar todas as linhas do programa em ordem alfabética."
+      },
+      "correct": "B",
+      "explanation": "Métodos dividem o código em blocos menores e reutilizáveis (modularização).",
+      "module": "1 — Modularização e Criação de Métodos (Questões 01 a 35)"
+    },
+    {
+      "id": "logic-002",
+      "number": 2,
+      "title": "Estrutura de um Método",
+      "statement": "Todo método em C# é dividido estruturalmente em duas partes fundamentais. Quais são elas?",
+      "options": {
+        "A": "Banco de dados e formulário.",
+        "B": "Atributo privado e instância new.",
+        "C": "Assinatura e corpo do método.",
+        "D": "String de conexão e DataTable.",
+        "E": "Cláusula catch e bloco finally."
+      },
+      "correct": "C",
+      "explanation": "A estrutura de um método é formada pela assinatura (cabeçalho) e pelo corpo ({ ... }).",
+      "module": "1 — Modularização e Criação de Métodos (Questões 01 a 35)"
+    },
+    {
+      "id": "logic-003",
+      "number": 3,
+      "title": "Visibilidade de Métodos",
+      "statement": "Qual modificador de visibilidade deve ser utilizado na assinatura de um método quando se deseja\nque ele seja acessado apenas dentro da própria classe onde foi declarado?",
+      "options": {
+        "A": "public",
+        "B": "void",
+        "C": "internal",
+        "D": "private",
+        "E": "return"
+      },
+      "correct": "D",
+      "explanation": "private restringe o acesso ao interior da própria classe.",
+      "module": "1 — Modularização e Criação de Métodos (Questões 01 a 35)"
+    },
+    {
+      "id": "logic-004",
+      "number": 4,
+      "title": "Tipo de Retorno void",
+      "statement": "Quando um método em C# é declarado com o tipo de retorno void, isso significa que:",
+      "options": {
+        "A": "O método retorna obrigatoriamente um número inteiro igual a zero.",
+        "B": "O método executa sua tarefa sem devolver nenhum valor para quem o chamou.",
+        "C": "O método retorna um valor booleano (true ou false) ao final do bloco.",
+        "D": "O método não pode possuir parâmetros entre parênteses.",
+        "E": "O método é inválido e gerará erro de compilação."
+      },
+      "correct": "B",
+      "explanation": "void indica ausência de retorno de valor.",
+      "module": "1 — Modularização e Criação de Métodos (Questões 01 a 35)"
+    },
+    {
+      "id": "logic-005",
+      "number": 5,
+      "title": "Identificação de Assinatura Correta",
+      "statement": "Assinale a alternativa que apresenta uma assinatura de método escrita corretamente em C# para um\nmétodo público, sem retorno, que recebe um número inteiro chamado quantidade:",
+      "options": {
+        "A": "void public AtualizarEstoque(int quantidade)",
+        "B": "public void AtualizarEstoque(quantidade int)",
+        "C": "public int void AtualizarEstoque(int quantidade)",
+        "D": "public void AtualizarEstoque(int quantidade)",
+        "E": "private AtualizarEstoque(int quantidade) : void"
+      },
+      "correct": "D",
+      "explanation": "Ordem correta da assinatura: visibilidade (public), tipo de retorno (void), nome (AtualizarEstoque) e parâmetro (int quantidade).",
+      "module": "1 — Modularização e Criação de Métodos (Questões 01 a 35)"
+    },
+    {
+      "id": "logic-006",
+      "number": 6,
+      "title": "Parâmetros de Entrada",
+      "statement": "Sobre os parâmetros de entrada definidos na assinatura de um método em C#, é correto afirmar\nque:",
+      "options": {
+        "A": "São obrigatórios em absolutamente todos os métodos criados em C#.",
+        "B": "Funcionam como portas de entrada para receber valores externos para dentro do método, sendo\nopcionais na definição.",
+        "C": "Só podem ser declarados se forem do tipo string.",
+        "D": "Permanecem acessíveis como variáveis globais em todas as classes do projeto.",
+        "E": "Substituem o uso da palavra-chave return em métodos com retorno double."
+      },
+      "correct": "B",
+      "explanation": "Parâmetros são entradas opcionais na definição; quando existem, recebem valores na chamada.",
+      "module": "1 — Modularização e Criação de Métodos (Questões 01 a 35)"
+    },
+    {
+      "id": "logic-007",
+      "number": 7,
+      "title": "Variáveis Locais",
+      "statement": "Uma variável declarada no interior do corpo de um método (entre { e }) é classificada como:",
+      "options": {
+        "A": "Atributo encapsulado da classe.",
+        "B": "String de conexão com o banco.",
+        "C": "Variável local, restrita ao escopo de execução daquele método.",
+        "D": "Parâmetro de saída público.",
+        "E": "Instância de objeto na memória."
+      },
+      "correct": "C",
+      "explanation": "Variáveis criadas dentro de um método são locais e existem apenas no escopo desse método.",
+      "module": "1 — Modularização e Criação de Métodos (Questões 01 a 35)"
+    },
+    {
+      "id": "logic-008",
+      "number": 8,
+      "title": "Uso da Instrução return",
+      "statement": "Em um método cuja assinatura inicia com public double CalcularTotal(...), qual é o papel da\ninstrução return?",
+      "options": {
+        "A": "Encerrar o método devolvendo um valor do tipo double para o ponto onde ele foi chamado.",
+        "B": "Imprimir automaticamente o resultado na tela sem devolver nenhum dado.",
+        "C": "Apagar os parâmetros recebidos na entrada do método.",
+        "D": "Converter o método double em um método void.",
+        "E": "Abrir a conexão com o banco de dados MySQL."
+      },
+      "correct": "A",
+      "explanation": "return encerra o método e devolve o valor compatível com o tipo declarado (double).",
+      "module": "1 — Modularização e Criação de Métodos (Questões 01 a 35)"
+    },
+    {
+      "id": "logic-009",
+      "number": 9,
+      "title": "Tipos de Retorno em C#",
+      "statement": "Observe o fragmento de código abaixo:\n  public ????? VerificarEstoqueMinimo(int qtd)\n  {\n      if (qtd < 5)\n          return true;\n      else\n          return false;\n  }\nQual tipo de retorno deve substituir ????? para que o código compile corretamente?",
+      "options": {
+        "A": "int",
+        "B": "string",
+        "C": "double",
+        "D": "void",
+        "E": "bool"
+      },
+      "correct": "E",
+      "explanation": "Como o método retorna true ou false, o tipo de retorno deve ser bool.",
+      "module": "1 — Modularização e Criação de Métodos (Questões 01 a 35)"
+    },
+    {
+      "id": "logic-010",
+      "number": 10,
+      "title": "Chamada de Método",
+      "statement": "Suponha que existe um objeto instanciado chamado calc pertencente à classe Calculadora, a qual\npossui o método public int Somar(int a, int b). Qual alternativa mostra a chamada correta\ndesse método?",
+      "options": {
+        "A": "Somar.calc(10, 20);",
+        "B": "int total = calc.Somar(10, 20);",
+        "C": "calc.Somar = (10, 20);",
+        "D": "void total = calc.Somar(10, 20);",
+        "E": "calc(Somar, 10, 20);"
+      },
+      "correct": "B",
+      "explanation": "A chamada usa objeto.Metodo(argumentos) e atribui o resultado a uma variável compatível.",
+      "module": "1 — Modularização e Criação de Métodos (Questões 01 a 35)"
+    },
+    {
+      "id": "logic-011",
+      "number": 11,
+      "title": "Interpretação de Método Matemático",
+      "statement": "Analise o método abaixo:\n  public double CalcularDesconto(double preco)\n  {\n      double resultado = preco - (preco * 10 / 100);\n      return resultado;\n  }\nSe esse método for chamado com CalcularDesconto(200.0), qual será o valor retornado?",
+      "options": {
+        "A": "20.0",
+        "B": "180.0",
+        "C": "190.0",
+        "D": "210.0",
+        "E": "10.0"
+      },
+      "correct": "B",
+      "explanation": "200,0 − (200,0 × 10 / 100) = 200,0 − 20,0 = 180,0.",
+      "module": "1 — Modularização e Criação de Métodos (Questões 01 a 35)"
+    },
+    {
+      "id": "logic-012",
+      "number": 12,
+      "title": "Interpretação de Cálculo de Média",
+      "statement": "Observe o código a seguir:\n  public double Media(int valor1, int valor2, int valor3)\n  {\n      return (valor1 + valor2 + valor3) / 3.0;\n  }\nConsiderando a chamada Media(6, 7, 8), qual será o retorno exato do método?",
+      "options": {
+        "A": "21.0",
+        "B": "6.0",
+        "C": "7.0",
+        "D": "8.0",
+        "E": "6.5"
+      },
+      "correct": "C",
+      "explanation": "(6 + 7 + 8) / 3,0 = 21 / 3,0 = 7,0.",
+      "module": "1 — Modularização e Criação de Métodos (Questões 01 a 35)"
+    },
+    {
+      "id": "logic-013",
+      "number": 13,
+      "title": "Operadores Lógicos dentro de Métodos",
+      "statement": "Analise o método abaixo:\n \n  public bool ValidarAcesso(int idade, bool possuiCarteira)\n  {\n      bool resultado = (idade >= 18) && possuiCarteira;\n      return resultado;\n  }\nQual será o retorno da chamada ValidarAcesso(22, false)?",
+      "options": {
+        "A": "true",
+        "B": "false",
+        "C": "22",
+        "D": "\"false\"",
+        "E": "Erro de compilação, pois && não pode ser usado com variáveis bool."
+      },
+      "correct": "B",
+      "explanation": "22 >= 18 é true, mas possuiCarteira é false; com &&, true && false resulta em false.",
+      "module": "1 — Modularização e Criação de Métodos (Questões 01 a 35)"
+    },
+    {
+      "id": "logic-014",
+      "number": 14,
+      "title": "Condicionais e Operador &&",
+      "statement": "Observe o método de verificação escolar:\n  public bool VerificarAprovacao(double notaFinal, int percentualPresenca)\n  {\n      if (notaFinal >= 6.0 && percentualPresenca >= 75)\n      {\n          return true;\n      }\n      else\n      {\n          return false;\n      }\n  }\nPara a chamada VerificarAprovacao(7.5, 70), o método retornará:",
+      "options": {
+        "A": "true, porque a nota final foi superior a 6.0.",
+        "B": "true, porque ambos os critérios foram atendidos.",
+        "C": "false, porque o percentual de presença ficou abaixo de 75.",
+        "D": "false, porque a nota final ficou abaixo de 6.0.",
+        "E": "0, pois o retorno é numérico."
+      },
+      "correct": "C",
+      "explanation": "Embora 7,5 >= 6,0 seja verdadeiro, 70 >= 75 é falso; no operador &&, ambos precisam ser verdadeiros.",
+      "module": "1 — Modularização e Criação de Métodos (Questões 01 a 35)"
+    },
+    {
+      "id": "logic-015",
+      "number": 15,
+      "title": "Operador Lógico || (OU)",
+      "statement": "Considere o método abaixo:\n \n  public bool PodeResgatarDesconto(double valorCompra, bool clienteVip)\n  {\n      if (valorCompra >= 150.0 || clienteVip == true)\n      {\n          return true;\n      }\n      else\n      {\n          return false;\n      }\n  }\nQual será o resultado da chamada PodeResgatarDesconto(80.0, true)?",
+      "options": {
+        "A": "false, pois o valor da compra é menor que 150.0.",
+        "B": "true, pois basta uma das condições ser verdadeira no operador ||.",
+        "C": "false, pois o operador || exige que ambas as condições sejam verdadeiras.",
+        "D": "80.0, pois o método retorna o valor da compra.",
+        "E": "Erro de sintaxe, pois clienteVip == true não é permitido no if."
+      },
+      "correct": "B",
+      "explanation": "No operador || (OU), basta uma condição ser verdadeira (clienteVip == true) para retornar true.",
+      "module": "1 — Modularização e Criação de Métodos (Questões 01 a 35)"
+    },
+    {
+      "id": "logic-016",
+      "number": 16,
+      "title": "Escopo de Variáveis Locais",
+      "statement": "Analise o trecho de código abaixo:\n  public class TesteEscopo\n  {\n      public void MetodoA()\n      {\n          int numero = 50;\n      }\n        public void MetodoB()\n        {\n            Console.WriteLine(numero);\n        }\n  }\nPor que esse código apresenta um erro de compilação em MetodoB()?",
+      "options": {
+        "A": "Porque Console.WriteLine não aceita variáveis do tipo int.",
+        "B": "Porque MetodoB() deveria ter tipo de retorno int em vez de void.",
+        "C": "Porque a variável numero é local ao MetodoA() e não existe no escopo do MetodoB().",
+        "D": "Porque ambos os métodos são public e deveriam ser private.",
+        "E": "Porque falta a palavra-chave new antes de int numero = 50;."
+      },
+      "correct": "C",
+      "explanation": "numero é variável local de MetodoA(), portanto é invisível em MetodoB(). Lista de 100 Exercícios — Recuperação Final de Lógica e Programação (C#) Page 37 of 40",
+      "module": "1 — Modularização e Criação de Métodos (Questões 01 a 35)"
+    },
+    {
+      "id": "logic-017",
+      "number": 17,
+      "title": "Identificação de Elementos do Método",
+      "statement": "Dado o método abaixo:\n  private string FormatarEtiqueta(int codigo, string setor)\n  {\n      string texto = setor + \" - \" + codigo;\n      return texto;\n  }\nAssinale a alternativa que identifica corretamente, nesta ordem: visibilidade, tipo de retorno,\nparâmetros de entrada e variável local.",
+      "options": {
+        "A": "private, string, (int codigo, string setor) e texto.",
+        "B": "string, private, texto e (int codigo, string setor).",
+        "C": "private, void, FormatarEtiqueta e codigo.",
+        "D": "public, string, texto e setor.",
+        "E": "private, int, (int codigo, string setor) e FormatarEtiqueta."
+      },
+      "correct": "A",
+      "explanation": "private (visibilidade), string (retorno), (int codigo, string setor) (parâmetros) e texto (variável local).",
+      "module": "1 — Modularização e Criação de Métodos (Questões 01 a 35)"
+    },
+    {
+      "id": "logic-018",
+      "number": 18,
+      "title": "Modularização e Chamada Interna",
+      "statement": "Observe a classe abaixo:\n  public class Pedido\n  {\n      private double CalcularFrete(double distancia)\n      {\n          return distancia * 2.0;\n      }\n        public double CalcularValorFinal(double valorProduto, double distancia)\n        {\n            double frete = CalcularFrete(distancia);\n            return valorProduto + frete;\n        }\n  }\nSobre esse código, é correto afirmar que:",
+      "options": {
+        "A": "O método CalcularValorFinal não pode chamar CalcularFrete, pois CalcularFrete é\nprivate.",
+        "B": "CalcularFrete pode ser chamado dentro de CalcularValorFinal porque ambos pertencem à\nmesma classe Pedido.",
+        "C": "A chamada CalcularValorFinal(100.0, 10.0) retornará 100.0.",
+        "D": "O método CalcularFrete não retorna nenhum valor.",
+        "E": "Uma classe externa pode chamar objPedido.CalcularFrete(10.0) diretamente sem restrições."
+      },
+      "correct": "B",
+      "explanation": "Métodos private podem ser chamados livremente por outros métodos da mesma classe.",
+      "module": "1 — Modularização e Criação de Métodos (Questões 01 a 35)"
+    },
+    {
+      "id": "logic-019",
+      "number": 19,
+      "title": "Erro de Retorno em Método",
+      "statement": "Identifique o erro presente no código abaixo:\n  public int DobrarValor(int x)\n  {\n      int resultado = x * 2;\n  }",
+      "options": {
+        "A": "O parâmetro x deveria ser do tipo void.",
+        "B": "O cálculo x * 2 só pode ser feito com variáveis double.",
+        "C": "O método declara retorno int, mas não possui uma instrução return devolvendo o valor inteiro.",
+        "D": "O nome do método deveria começar com letra minúscula obrigatoriamente.",
+        "E": "Falta declarar private antes de public."
+      },
+      "correct": "C",
+      "explanation": "Todo método com retorno diferente de void exige return devolvendo um valor do tipo declarado (int).",
+      "module": "1 — Modularização e Criação de Métodos (Questões 01 a 35)"
+    },
+    {
+      "id": "logic-020",
+      "number": 20,
+      "title": "Retorno Prematuro em Estruturas Condicionais",
+      "statement": "Analise o método ClassificarIMC inspirado no material da escola:\n  public string ClassificarIMC(double peso, double altura)\n  {\n      double imc = peso / (altura * altura);\n      if (imc < 18.5)\n          return \"Abaixo do peso\";\n      else if (imc >= 18.5 && imc < 24.9)\n          return \"Peso normal\";\n      else if (imc >= 25 && imc < 29.9)\n          return \"Sobrepeso\";\n      else\n          return \"Obesidade\";\n  }\nSe o cálculo de imc resultar em 22.0, qual será o retorno do método?",
+      "options": {
+        "A": "\"Abaixo do peso\"",
+        "B": "\"Peso normal\"",
+        "C": "\"Sobrepeso\"",
+        "D": "\"Obesidade\"",
+        "E": "O método continuará executando todos os else if até retornar \"Obesidade\"."
+      },
+      "correct": "B",
+      "explanation": "22.0 satisfaz imc >= 18.5 && imc < 24.9, retornando \"Peso normal\" imediatamente.",
+      "module": "1 — Modularização e Criação de Métodos (Questões 01 a 35)"
+    },
+    {
+      "id": "logic-021",
+      "number": 21,
+      "title": "Armazenamento de Retorno de Método",
+      "statement": "Considere o método public string ObterStatus(int pontos). Qual das instruções abaixo\narmazena corretamente o retorno desse método (chamado a partir do objeto jogo)?",
+      "options": {
+        "A": "int status = jogo.ObterStatus(50);",
+        "B": "void status = jogo.ObterStatus(50);",
+        "C": "string status = jogo.ObterStatus(50);",
+        "D": "bool status = jogo.ObterStatus(50);",
+        "E": "jogo.ObterStatus(string status = 50);"
+      },
+      "correct": "C",
+      "explanation": "Como ObterStatus retorna string, a variável que recebe o resultado deve ser string.",
+      "module": "1 — Modularização e Criação de Métodos (Questões 01 a 35)"
+    },
+    {
+      "id": "logic-022",
+      "number": 22,
+      "title": "Erro ao Tentar Atribuir Método void",
+      "statement": "Um aluno escreveu o seguinte código:\n  public void MostrarAlerta()\n  {\n      Console.WriteLine(\"Atenção!\");\n  }\n  // Em outro ponto do código:\n  string msg = obj.MostrarAlerta();\nPor que a linha string msg = obj.MostrarAlerta(); está incorreta?",
+      "options": {
+        "A": "Porque MostrarAlerta() não recebe parâmetros e deveria receber uma string.",
+        "B": "Porque MostrarAlerta() tem retorno void (não retorna valor), logo não pode ser atribuído a\numa variável string.",
+        "C": "Porque Console.WriteLine retorna um int e não uma string.",
+        "D": "Porque o método deveria ser private para ser atribuído a msg.",
+        "E": "Porque falta o operador new antes de obj.MostrarAlerta()."
+      },
+      "correct": "B",
+      "explanation": "Métodos void não retornam valor e não podem ser atribuídos a uma variável.",
+      "module": "1 — Modularização e Criação de Métodos (Questões 01 a 35)"
+    },
+    {
+      "id": "logic-023",
+      "number": 23,
+      "title": "Métodos sem Parâmetros",
+      "statement": "Sobre métodos criados com parênteses vazios, como public int GerarNumeroPadrao(), assinale\na alternativa correta:",
+      "options": {
+        "A": "São proibidos em C#, pois todo método exige ao menos um parâmetro.",
+        "B": "São válidos, pois o uso de parâmetros é opcional na definição de um método.",
+        "C": "Só funcionam se o tipo de retorno for obrigatoriamente void.",
+        "D": "Devem ser chamados passando null dentro dos parênteses, como GerarNumeroPadrao(null).",
+        "E": "Só podem ser declarados com visibilidade private."
+      },
+      "correct": "B",
+      "explanation": "Parâmetros são opcionais; métodos sem parâmetros usam ().",
+      "module": "1 — Modularização e Criação de Métodos (Questões 01 a 35)"
+    },
+    {
+      "id": "logic-024",
+      "number": 24,
+      "title": "Rastreamento de Execução com Múltiplas Chamadas",
+      "statement": "Observe o código abaixo:\n \n  public class Operacoes\n  {\n      public int Somar(int a, int b)\n      {\n          return a + b;\n      }\n        public int CalcularExpressao(int x)\n        {\n            int parte1 = Somar(x, 4);\n            int parte2 = Somar(parte1, 6);\n            return parte2;\n        }\n  }\nQual será o retorno da chamada CalcularExpressao(5)?",
+      "options": {
+        "A": "9",
+        "B": "11",
+        "C": "15",
+        "D": "5",
+        "E": "20"
+      },
+      "correct": "C",
+      "explanation": "Somar(5, 4) retorna 9; em seguida, Somar(9, 6) retorna 15.",
+      "module": "1 — Modularização e Criação de Métodos (Questões 01 a 35)"
+    },
+    {
+      "id": "logic-025",
+      "number": 25,
+      "title": "Incompatibilidade de Argumentos na Chamada",
+      "statement": "Dado o método public double CalcularSalario(int horas, double valorHora), qual\nchamada abaixo causará erro de compilação por incompatibilidade de tipos de parâmetros?",
+      "options": {
+        "A": "obj.CalcularSalario(40, 25.5);",
+        "B": "obj.CalcularSalario(10, 50.0);",
+        "C": "obj.CalcularSalario(\"quarenta\", 25.5);",
+        "D": "obj.CalcularSalario(20, 30);",
+        "E": "double s = obj.CalcularSalario(8, 15.0);"
+      },
+      "correct": "C",
+      "explanation": "O primeiro parâmetro exige int, mas foi passada uma string (\"quarenta\").",
+      "module": "1 — Modularização e Criação de Métodos (Questões 01 a 35)"
+    },
+    {
+      "id": "logic-026",
+      "number": 26,
+      "title": "Análise de Condição com Faixa Numérica",
+      "statement": "Observe o método abaixo:\n  public string VerificarFaixa(int valor)\n  {\n      if (valor >= 10 && valor <= 20)\n      {\n          return \"Dentro da faixa\";\n      }\n      return \"Fora da faixa\";\n  }\n \nO que acontecerá se chamarmos VerificarFaixa(20)?",
+      "options": {
+        "A": "Retornará \"Fora da faixa\", pois 20 não é menor que 20.",
+        "B": "Retornará \"Dentro da faixa\", pois o operador <= inclui o valor 20.",
+        "C": "Ocorrerá erro de compilação por falta do bloco else.",
+        "D": "Retornará true.",
+        "E": "Não retornará nada porque não há else."
+      },
+      "correct": "B",
+      "explanation": "20 >= 10 é verdadeiro e 20 <= 20 também é verdadeiro, retornando \"Dentro da faixa\".",
+      "module": "1 — Modularização e Criação de Métodos (Questões 01 a 35)"
+    },
+    {
+      "id": "logic-027",
+      "number": 27,
+      "title": "Uso de Variáveis Locais e Parâmetros",
+      "statement": "Analise o método:\n  public int AjustarPontuacao(int pontosBase, int bonus)\n  {\n      int total = pontosBase + bonus;\n      if (total > 100)\n      {\n          total = 100;\n      }\n      return total;\n  }\nSe executarmos AjustarPontuacao(85, 30), qual será o valor retornado?",
+      "options": {
+        "A": "115",
+        "B": "85",
+        "C": "30",
+        "D": "100",
+        "E": "0"
+      },
+      "correct": "D",
+      "explanation": "85 + 30 = 115; como 115 > 100, o if ajusta total para 100.",
+      "module": "1 — Modularização e Criação de Métodos (Questões 01 a 35)"
+    },
+    {
+      "id": "logic-028",
+      "number": 28,
+      "title": "Assinatura e Corpo: Identificação de Erro de Sintaxe",
+      "statement": "Qual das alternativas apresenta um erro de sintaxe na definição do método?",
+      "options": {
+        "A": "public void LimparTela() { }",
+        "B": "private bool ValidarSenha(string senha) { return true; }",
+        "C": "public double ObterTaxa() { return 0.15; }",
+        "D": "public string ObterNome(int id) { return \"Aluno\"; }",
+        "E": "public void ExibirDados(string nome) return nome;"
+      },
+      "correct": "E",
+      "explanation": "Falta abrir e fechar chaves { } para delimitar o corpo do método.",
+      "module": "1 — Modularização e Criação de Métodos (Questões 01 a 35)"
+    },
+    {
+      "id": "logic-029",
+      "number": 29,
+      "title": "Conversão e Divisão Decimal em Métodos",
+      "statement": "Observe os dois métodos abaixo:\n \n  public double Metodo1(int a, int b)\n  {\n      return (a + b) / 2;\n  }\n  public double Metodo2(int a, int b)\n  {\n      return (a + b) / 2.0;\n  }\nAo passar a = 5 e b = 2 para ambos, qual será a diferença nos retornos?",
+      "options": {
+        "A": "Metodo1 retorna 3.5 e Metodo2 retorna 3.0.",
+        "B": "Metodo1 retorna 3.0 (divisão inteira antes da conversão) e Metodo2 retorna 3.5 (divisão decimal).",
+        "C": "Ambos retornam exatamente 3.5.",
+        "D": "Ambos retornam exatamente 3.0.",
+        "E": "Metodo2 gera erro de compilação por dividir int por double."
+      },
+      "correct": "B",
+      "explanation": "Em Metodo1, (5 + 2) / 2 faz divisão inteira (3) antes de converter para double (3.0); em Metodo2, / 2.0 faz divisão decimal (3.5).",
+      "module": "1 — Modularização e Criação de Métodos (Questões 01 a 35)"
+    },
+    {
+      "id": "logic-030",
+      "number": 30,
+      "title": "Modularização: Benefício Prático",
+      "statement": "Um sistema escolar possui 500 linhas de código todas escritas dentro do método Main, repetindo\nvárias vezes o mesmo cálculo de média. Aplicando o conceito de modularização visto na apostila, a\nmelhor solução é:",
+      "options": {
+        "A": "Criar um método específico para calcular a média e chamá-lo sempre que necessário.",
+        "B": "Apagar todas as variáveis locais e usar apenas Console.WriteLine.",
+        "C": "Duplicar o projeto inteiro para cada turma da escola.",
+        "D": "Substituir todos os tipos double por void.",
+        "E": "Remover todas as classes do projeto."
+      },
+      "correct": "A",
+      "explanation": "Criar um método reutilizável evita repetição de código e facilita a manutenção.",
+      "module": "1 — Modularização e Criação de Métodos (Questões 01 a 35)"
+    },
+    {
+      "id": "logic-031",
+      "number": 31,
+      "title": "Método com Múltiplos Caminhos Condicionais",
+      "statement": "Analise o código:\n  public int CalcularTarifa(int idade, bool estudante)\n  {\n      if (idade < 12)\n          return 0;\n      else if (estudante || idade >= 60)\n          return 10;\n      else\n          return 20;\n  }\nQual será o valor retornado pela chamada CalcularTarifa(19, true)?",
+      "options": {
+        "A": "0",
+        "B": "10",
+        "C": "20",
+        "D": "19",
+        "E": "true"
+      },
+      "correct": "B",
+      "explanation": "19 < 12 é falso; no else if, estudante é true, então true || false resulta em true, retornando 10.",
+      "module": "1 — Modularização e Criação de Métodos (Questões 01 a 35)"
+    },
+    {
+      "id": "logic-032",
+      "number": 32,
+      "title": "Visibilidade entre Classes Diferentes",
+      "statement": "Uma classe Financeiro possui dois métodos: public double CalcularJuros(double valor) e\nprivate double BuscarTaxaInterna(). Se uma classe Relatorio instanciar Financeiro fin =\nnew Financeiro();, o que ela conseguirá fazer?",
+      "options": {
+        "A": "Chamar tanto fin.CalcularJuros(100) quanto fin.BuscarTaxaInterna().",
+        "B": "Chamar apenas fin.BuscarTaxaInterna().",
+        "C": "Chamar apenas fin.CalcularJuros(100), pois BuscarTaxaInterna() é private.",
+        "D": "Não poderá chamar nenhum dos dois métodos sem herança.",
+        "E": "Poderá chamar BuscarTaxaInterna() somente se passar void como parâmetro."
+      },
+      "correct": "C",
+      "explanation": "Apenas membros public são acessíveis fora da classe Financeiro.",
+      "module": "1 — Modularização e Criação de Métodos (Questões 01 a 35)"
+    },
+    {
+      "id": "logic-033",
+      "number": 33,
+      "title": "Erro de Tipo no Comando return",
+      "statement": "Observe o método abaixo:\n  public int VerificarCodigo(string setor)\n  {\n      if (setor == \"TI\")\n      {\n          return \"100\";\n      }\n      return 0;\n  }\nQual é o erro presente nesse método?",
+      "options": {
+        "A": "O operador == não pode comparar variáveis do tipo string.",
+        "B": "O comando return \"100\"; tenta retornar uma string, mas o tipo de retorno declarado do\nmétodo é int.",
+        "C": "Um método não pode ter dois comandos return no mesmo bloco.",
+        "D": "O parâmetro setor deveria ser declarado como void.",
+        "E": "Falta um else obrigatório antes de return 0;."
+      },
+      "correct": "B",
+      "explanation": "\"100\" entre aspas é string, incompatível com o retorno int declarado.",
+      "module": "1 — Modularização e Criação de Métodos (Questões 01 a 35)"
+    },
+    {
+      "id": "logic-034",
+      "number": 34,
+      "title": "Chamada Encadeada de Métodos com Retorno",
+      "statement": "Considere os métodos abaixo dentro da mesma classe:\n \n  public int Dobrar(int n)\n  {\n      return n * 2;\n  }\n  public int SomarDez(int n)\n  {\n      return n + 10;\n  }\nQual será o resultado da expressão SomarDez(Dobrar(4))?",
+      "options": {
+        "A": "14",
+        "B": "28",
+        "C": "18",
+        "D": "8",
+        "E": "40"
+      },
+      "correct": "C",
+      "explanation": "Primeiro Dobrar(4) retorna 8; depois SomarDez(8) retorna 18.",
+      "module": "1 — Modularização e Criação de Métodos (Questões 01 a 35)"
+    },
+    {
+      "id": "logic-035",
+      "number": 35,
+      "title": "Análise Completa de Método",
+      "statement": "Observe o método abaixo (onde !possuiMulta significa \"não possui multa\", ou seja, possuiMulta\n== false):\n  public bool PodeEmprestarLivro(int livrosEmprestados, bool possuiMulta)\n  {\n      if (livrosEmprestados < 3 && !possuiMulta)\n      {\n          return true;\n      }\n      return false;\n  }\nPara qual das chamadas abaixo o método retornará true?",
+      "options": {
+        "A": "PodeEmprestarLivro(3, false)",
+        "B": "PodeEmprestarLivro(2, true)",
+        "C": "PodeEmprestarLivro(1, false)",
+        "D": "PodeEmprestarLivro(4, true)",
+        "E": "PodeEmprestarLivro(3, true)\n  MÓDULO 2 — Classes, Objetos e Encapsulamento (Questões 36 a 65)"
+      },
+      "correct": "C",
+      "explanation": "1 < 3 é verdadeiro e !false (true) também é verdadeiro, satisfazendo o &&. Módulo 2 — Questões 36 a 65",
+      "module": "1 — Modularização e Criação de Métodos (Questões 01 a 35)"
+    },
+    {
+      "id": "logic-036",
+      "number": 36,
+      "title": "Conceito de Classe em POO",
+      "statement": "Na Programação Orientada a Objetos (POO) em C#, uma classe pode ser definida como:",
+      "options": {
+        "A": "Um comando SQL utilizado para excluir registros de uma tabela.",
+        "B": "Um modelo ou molde que define a estrutura (atributos) e os comportamentos (métodos) para\ncriar objetos.",
+        "C": "Uma variável primitiva que armazena apenas números inteiros.",
+        "D": "Um componente visual exclusivo para exibir tabelas na tela.",
+        "E": "Uma biblioteca externa importada para conectar ao MySQL."
+      },
+      "correct": "B",
+      "explanation": "Classe é o molde/modelo que reúne atributos e métodos.",
+      "module": "2 — Classes, Objetos e Encapsulamento (Questões 36 a 65)"
+    },
+    {
+      "id": "logic-037",
+      "number": 37,
+      "title": "Diferença entre Classe e Objeto",
+      "statement": "Qual alternativa explica corretamente a diferença entre classe e objeto em C#?",
+      "options": {
+        "A": "Classe e objeto são exatamente a mesma coisa, mudando apenas a letra maiúscula.",
+        "B": "A classe é o molde/estrutura definida no código; o objeto é uma instância concreta criada na\nmemória a partir dessa classe.",
+        "C": "O objeto é o molde abstrato; a classe é o dado armazenado no banco MySQL.",
+        "D": "A classe só contém métodos void; o objeto só contém atributos private.",
+        "E": "Objetos existem apenas antes da compilação; classes existem apenas em tempo de execução."
+      },
+      "correct": "B",
+      "explanation": "Classe é a definição estrutural; objeto é a instância criada na memória.",
+      "module": "2 — Classes, Objetos e Encapsulamento (Questões 36 a 65)"
+    },
+    {
+      "id": "logic-038",
+      "number": 38,
+      "title": "Palavra-chave new",
+      "statement": "Qual é a função da palavra-chave new em C# na instrução Paciente p1 = new Paciente();?",
+      "options": {
+        "A": "Excluir a classe Paciente da memória.",
+        "B": "Criar (instanciar) um novo objeto da classe Paciente na memória.",
+        "C": "Transformar todos os atributos de Paciente em private.",
+        "D": "Conectar automaticamente o objeto p1 ao banco de dados.",
+        "E": "Declarar um método sem retorno dentro da classe Paciente."
+      },
+      "correct": "B",
+      "explanation": "new aloca memória e instancia um novo objeto da classe.",
+      "module": "2 — Classes, Objetos e Encapsulamento (Questões 36 a 65)"
+    },
+    {
+      "id": "logic-039",
+      "number": 39,
+      "title": "Atributos e Métodos de uma Classe",
+      "statement": "Em uma classe Dentista que possui Nome, CRO, Especialidade e a ação ExibirAgenda(),\npodemos afirmar que:",
+      "options": {
+        "A": "Nome, CRO e Especialidade são métodos; ExibirAgenda() é um atributo.",
+        "B": "Todos os quatro elementos são variáveis locais do método Main.",
+        "C": "Nome, CRO e Especialidade são atributos (dados); ExibirAgenda() é um método\n(comportamento).",
+        "D": "Dentista é um atributo da classe ExibirAgenda.",
+        "E": "CRO é um objeto instanciado com new."
+      },
+      "correct": "C",
+      "explanation": "Características armazenadas são atributos; ações/operações são métodos.",
+      "module": "2 — Classes, Objetos e Encapsulamento (Questões 36 a 65)"
+    },
+    {
+      "id": "logic-040",
+      "number": 40,
+      "title": "Modificador Padrão de Classe em C#",
+      "statement": "Conforme o conteúdo da apostila, quando uma classe em C# é declarada sem modificador de\nacesso explícito (ex.: class Aluno), qual modificador padrão ela recebe?",
+      "options": {
+        "A": "public",
+        "B": "private",
+        "C": "internal",
+        "D": "void",
+        "E": "static"
+      },
+      "correct": "C",
+      "explanation": "Sem modificador explícito, o padrão de visibilidade de uma classe em C# é internal.",
+      "module": "2 — Classes, Objetos e Encapsulamento (Questões 36 a 65)"
+    },
+    {
+      "id": "logic-041",
+      "number": 41,
+      "title": "Identificação de Atributos e Métodos em Código",
+      "statement": "Observe a classe abaixo:\n  public class Produto\n  {\n      public string Nome;\n      public double Preco;\n      public int QuantidadeEstoque;\n        public void AdicionarEstoque(int quantidade)\n        {\n            QuantidadeEstoque += quantidade;\n        }\n  }\nCom base nesse código, é correto afirmar que:",
+      "options": {
+        "A": "Produto é um objeto já instanciado na memória e AdicionarEstoque é um atributo.",
+        "B": "Nome, Preco e QuantidadeEstoque são atributos da classe Produto, e AdicionarEstoque é um\nmétodo que recebe um parâmetro int.",
+        "C": "AdicionarEstoque retorna um valor int com o novo total do estoque.",
+        "D": "Para alterar Preco de um produto, não é necessário instanciar um objeto da classe Produto.",
+        "E": "A classe Produto não pode ser instanciada porque não possui o método Main."
+      },
+      "correct": "B",
+      "explanation": "Nome, Preco e QuantidadeEstoque são campos/atributos; AdicionarEstoque é método void com parâmetro int.",
+      "module": "2 — Classes, Objetos e Encapsulamento (Questões 36 a 65)"
+    },
+    {
+      "id": "logic-042",
+      "number": 42,
+      "title": "Conceito de Encapsulamento",
+      "statement": "Qual é o principal objetivo do encapsulamento na Programação Orientada a Objetos?",
+      "options": {
+        "A": "Deixar todos os atributos públicos para que qualquer classe os altere sem controle.",
+        "B": "Proteger os dados internos da classe (usando atributos private) e controlar o acesso a eles por\nmeio de métodos ou propriedades (get e set).",
+        "C": "Eliminar completamente o uso de métodos em uma classe.",
+        "D": "Permitir que comandos SQL sejam escritos diretamente dentro dos atributos.",
+        "E": "Impedir a criação de mais de um objeto a partir da mesma classe."
+      },
+      "correct": "B",
+      "explanation": "Encapsular protege os atributos com private e controla o acesso via get e set.",
+      "module": "2 — Classes, Objetos e Encapsulamento (Questões 36 a 65)"
+    },
+    {
+      "id": "logic-043",
+      "number": 43,
+      "title": "Finalidade dos Métodos get e set",
+      "statement": "Qual é a principal finalidade dos métodos get e set em uma classe encapsulada em C#?",
+      "options": {
+        "A": "Tornar a classe estática, dispensando o uso da palavra-chave new.",
+        "B": "Impedir totalmente que a classe possua atributos privados.",
+        "C": "Controlar o acesso aos dados privados, permitindo ler (get) e atribuir/validar (set) valores de\nforma segura.",
+        "D": "Fechar a conexão com o banco de dados no bloco finally.",
+        "E": "Executar instruções SELECT e INSERT no MySQL."
+      },
+      "correct": "C",
+      "explanation": "get e set controlam leitura e escrita, permitindo validações e regras.",
+      "module": "2 — Classes, Objetos e Encapsulamento (Questões 36 a 65)"
+    },
+    {
+      "id": "logic-044",
+      "number": 44,
+      "title": "Diferença entre get e set",
+      "statement": "Em uma classe Veiculo com o atributo private string placa;, qual é a diferença entre\ngetPlaca() e setPlaca(string placa)?",
+      "options": {
+        "A": "getPlaca() altera o valor de placa; setPlaca() apenas lê o valor de placa.",
+        "B": "getPlaca() retorna o valor armazenado em placa; setPlaca() recebe um novo valor e o atribui\nao atributo placa.",
+        "C": "Ambos retornam void e não alteram nenhum atributo.",
+        "D": "Ambos exigem um parâmetro string e retornam bool.",
+        "E": "getPlaca() apaga o atributo placa da memória."
+      },
+      "correct": "B",
+      "explanation": "get lê/retorna o valor do atributo; set atribui um novo valor ao atributo.",
+      "module": "2 — Classes, Objetos e Encapsulamento (Questões 36 a 65)"
+    },
+    {
+      "id": "logic-045",
+      "number": 45,
+      "title": "Uso da Palavra-chave this",
+      "statement": "Observe o método abaixo da classe Veiculo:\n  public void setMarca(string marca)\n  {\n      this.marca = marca;\n  }\nPara que serve this.marca nessa linha?",
+      "options": {
+        "A": "Para indicar que marca é um método estático da classe Main.",
+        "B": "Para diferenciar o atributo marca da própria classe do parâmetro marca recebido pelo método.",
+        "C": "Para transformar o atributo marca em public.",
+        "D": "Para retornar o valor da marca para o usuário.",
+        "E": "Para criar uma nova instância da classe Veiculo."
+      },
+      "correct": "B",
+      "explanation": "this.marca referencia o atributo da instância atual, diferenciando-o do parâmetro marca.",
+      "module": "2 — Classes, Objetos e Encapsulamento (Questões 36 a 65)"
+    },
+    {
+      "id": "logic-046",
+      "number": 46,
+      "title": "Acesso a Membros Públicos de um Objeto",
+      "statement": "Após instanciar um objeto Exemplo ex = new Exemplo();, como acessamos um método público\nchamado ExibirDados() pertencente a essa classe?",
+      "options": {
+        "A": "Exemplo.ExibirDados;",
+        "B": "ex.ExibirDados();",
+        "C": "new ExibirDados(ex);",
+        "D": "private ex.ExibirDados();",
+        "E": "ExibirDados = ex;"
+      },
+      "correct": "B",
+      "explanation": "Membros públicos de um objeto são acessados via nomeObjeto.NomeMetodo(). Lista de 100 Exercícios — Recuperação Final de Lógica e Programação (C#) Page 38 of 40",
+      "module": "2 — Classes, Objetos e Encapsulamento (Questões 36 a 65)"
+    },
+    {
+      "id": "logic-047",
+      "number": 47,
+      "title": "Análise de Encapsulamento na Classe Veiculo",
+      "statement": "Analise o trecho abaixo:\n  internal class Veiculo\n  {\n      private string placa;\n      private int anoFabricacao;\n        public void setPlaca(string placa)\n        {\n            this.placa = placa;\n        }\n        public string getPlaca()\n        {\n            return this.placa;\n        }\n  }\nSe uma outra classe do mesmo projeto tentar executar v.placa = \"ABC1234\"; (onde v é um objeto\nVeiculo), o que ocorrerá?",
+      "options": {
+        "A": "A placa será alterada normalmente para \"ABC1234\".",
+        "B": "Haverá erro de compilação, pois placa é private e deve ser alterada via\nv.setPlaca(\"ABC1234\").",
+        "C": "O valor será salvo em anoFabricacao.",
+        "D": "O atributo placa será convertido automaticamente para public.",
+        "E": "O programa será compilado, mas apagará todos os outros atributos do objeto."
+      },
+      "correct": "B",
+      "explanation": "Atributos private não podem ser acessados diretamente fora da classe; deve-se usar setPlaca(...).",
+      "module": "2 — Classes, Objetos e Encapsulamento (Questões 36 a 65)"
+    },
+    {
+      "id": "logic-048",
+      "number": 48,
+      "title": "Interpretação de Estado do Objeto",
+      "statement": "Considere a classe Produto com o atributo public int QuantidadeEstoque; e o método\nAdicionarEstoque(int quantidade) que faz QuantidadeEstoque += quantidade;. Suponha que\num objeto p seja criado com p.QuantidadeEstoque = 15; e, em seguida, sejam executadas as\nlinhas p.AdicionarEstoque(10); e p.AdicionarEstoque(5);. Qual será o valor final de\np.QuantidadeEstoque?",
+      "options": {
+        "A": "15",
+        "B": "10",
+        "C": "5",
+        "D": "30",
+        "E": "25"
+      },
+      "correct": "D",
+      "explanation": "15 + 10 + 5 = 30.",
+      "module": "2 — Classes, Objetos e Encapsulamento (Questões 36 a 65)"
+    },
+    {
+      "id": "logic-049",
+      "number": 49,
+      "title": "Múltiplas Instâncias da Mesma Classe",
+      "statement": "Considere o código abaixo:\n  Veiculo v1 = new Veiculo();\n  Veiculo v2 = new Veiculo();\n  v1.setMarca(\"Fiat\");\n  v2.setMarca(\"Honda\");\nApós a execução dessas linhas, qual será o resultado de v1.getMarca() e v2.getMarca(),\nrespectivamente?",
+      "options": {
+        "A": "\"Honda\" e \"Honda\", pois v2 sobrescreve os dados de v1.",
+        "B": "\"Fiat\" e \"Honda\", pois cada objeto instanciado com new possui seus próprios valores de\natributos na memória.",
+        "C": "\"Fiat\" e \"Fiat\", pois a primeira atribuição bloqueia a segunda.",
+        "D": "null e null, pois setMarca não altera o atributo.",
+        "E": "Erro de compilação, pois não é permitido criar dois objetos da mesma classe."
+      },
+      "correct": "B",
+      "explanation": "Cada instância criada com new mantém seu próprio estado independente na memória.",
+      "module": "2 — Classes, Objetos e Encapsulamento (Questões 36 a 65)"
+    },
+    {
+      "id": "logic-050",
+      "number": 50,
+      "title": "Modelagem de Classes (Tipos de Dados)",
+      "statement": "Na modelagem de uma classe Consulta para um consultório odontológico, quais tipos de dados em\nC# são os mais adequados para representar os atributos NomePaciente, DataHora e\nHorarioDisponivel, respectivamente?",
+      "options": {
+        "A": "int, bool, string",
+        "B": "string, DateTime, bool",
+        "C": "double, string, int",
+        "D": "bool, int, DateTime",
+        "E": "void, string, double"
+      },
+      "correct": "B",
+      "explanation": "Texto (string), data/hora (DateTime) e verdadeiro/falso (bool).",
+      "module": "2 — Classes, Objetos e Encapsulamento (Questões 36 a 65)"
+    },
+    {
+      "id": "logic-051",
+      "number": 51,
+      "title": "Erro na Criação de Método get",
+      "statement": "Observe o método get escrito por um aluno:\n \n  private int idade;\n  public void getIdade()\n  {\n      return this.idade;\n  }\nQual é o erro desse código?",
+      "options": {
+        "A": "O atributo idade deveria ser public.",
+        "B": "O método getIdade() declara retorno void, mas tenta retornar um int (this.idade).",
+        "C": "O método getIdade() deveria receber (int idade) como parâmetro.",
+        "D": "Não se pode usar this dentro de um método get.",
+        "E": "A palavra return deve vir antes da assinatura do método."
+      },
+      "correct": "B",
+      "explanation": "Um método get que retorna valor não pode ter tipo de retorno void; deveria ser public int getIdade().",
+      "module": "2 — Classes, Objetos e Encapsulamento (Questões 36 a 65)"
+    },
+    {
+      "id": "logic-052",
+      "number": 52,
+      "title": "Erro na Criação de Método set",
+      "statement": "Observe o método set abaixo:\n  private double salario;\n  public void setSalario()\n  {\n      this.salario = salario;\n  }\nQual problema impede esse setSalario de funcionar corretamente para atribuir um valor vindo de\nfora?",
+      "options": {
+        "A": "Falta declarar o parâmetro de entrada na assinatura, como public void setSalario(double\nsalario).",
+        "B": "O método deveria retornar double em vez de void.",
+        "C": "O atributo salario deveria ser do tipo string.",
+        "D": "A palavra-chave new deveria ser usada dentro do método.",
+        "E": "O modificador de acesso deveria ser private."
+      },
+      "correct": "A",
+      "explanation": "O set precisa receber o novo valor por parâmetro (double salario) para atribuí-lo a this.salario.",
+      "module": "2 — Classes, Objetos e Encapsulamento (Questões 36 a 65)"
+    },
+    {
+      "id": "logic-053",
+      "number": 53,
+      "title": "Encapsulamento com Validação no set",
+      "statement": "Observe o código abaixo com validação no set:\n \n  private int anoFabricacao;\n  public void setAnoFabricacao(int ano)\n  {\n      if (ano >= 1900)\n      {\n          this.anoFabricacao = ano;\n      }\n  }\n  public int getAnoFabricacao()\n  {\n      return this.anoFabricacao;\n  }\nSe um objeto carro tiver anoFabricacao inicialmente igual a 2020 e executarmos\ncarro.setAnoFabricacao(1850);, qual valor será retornado por carro.getAnoFabricacao()?",
+      "options": {
+        "A": "1850",
+        "B": "1900",
+        "C": "2020",
+        "D": "0",
+        "E": "-1"
+      },
+      "correct": "C",
+      "explanation": "Como 1850 < 1900, o if não é executado e o valor anterior (2020) é preservado.",
+      "module": "2 — Classes, Objetos e Encapsulamento (Questões 36 a 65)"
+    },
+    {
+      "id": "logic-054",
+      "number": 54,
+      "title": "Interpretação de Método ExibirDados()",
+      "statement": "Analise a classe abaixo:\n  public class Exemplo\n  {\n      private string descricao;\n      private int quantidade;\n        public void setDescricao(string d) { descricao = d; }\n        public void setQuantidade(int q) { quantidade = q; }\n        public string ExibirDados()\n        {\n            return $\"Descrição: {descricao} | Quantidade: {quantidade}\";\n        }\n  }\nSe criarmos Exemplo item = new Exemplo();, chamarmos item.setDescricao(\"Teclado\"); e\nitem.setQuantidade(4);, o que item.ExibirDados() retornará?",
+      "options": {
+        "A": "\"Teclado\"",
+        "B": "\"4\"",
+        "C": "\"Descrição: Teclado | Quantidade: 4\"",
+        "D": "\"Descrição: {descricao} | Quantidade: {quantidade}\"",
+        "E": "Não retornará nada, pois ExibirDados() apenas imprime no console."
+      },
+      "correct": "C",
+      "explanation": "A interpolação $\"\" substitui {descricao} por Teclado e {quantidade} por 4.",
+      "module": "2 — Classes, Objetos e Encapsulamento (Questões 36 a 65)"
+    },
+    {
+      "id": "logic-055",
+      "number": 55,
+      "title": "Afirmação Incorreta sobre Classes",
+      "statement": "Qual das alternativas abaixo NÃO é verdadeira sobre classes em C#?",
+      "options": {
+        "A": "Uma classe pode conter atributos/campos, métodos e propriedades.",
+        "B": "A partir de uma classe, podemos instanciar um ou mais objetos utilizando a palavra reservada\nnew.",
+        "C": "Uma classe pode ser declarada sem modificador de acesso explícito (recebendo o padrão\ninternal em C#).",
+        "D": "Os membros de uma classe podem ter modificadores como public ou private para controlar o\nacesso.",
+        "E": "Após instanciar um objeto de uma classe, não é possível acessar ou chamar seus membros\npúblicos."
+      },
+      "correct": "E",
+      "explanation": "Membros public podem sim ser acessados e chamados após instanciar o objeto.",
+      "module": "2 — Classes, Objetos e Encapsulamento (Questões 36 a 65)"
+    },
+    {
+      "id": "logic-056",
+      "number": 56,
+      "title": "Identificação de Visibilidade em Diagrama/Código",
+      "statement": "Na representação estrutural de classes apresentada no material da escola, os atributos aparecem\ncom modificador privado (private) e os métodos aparecem com modificador público (public). Essa\norganização reflete diretamente qual conceito da POO?",
+      "options": {
+        "A": "Encapsulamento.",
+        "B": "Polimorfismo de sobrecarga SQL.",
+        "C": "Conexão direta sem instância.",
+        "D": "Tipagem dinâmica sem classe.",
+        "E": "Execução procedural sem métodos."
+      },
+      "correct": "A",
+      "explanation": "Atributos privados e métodos públicos representam o encapsulamento.",
+      "module": "2 — Classes, Objetos e Encapsulamento (Questões 36 a 65)"
+    },
+    {
+      "id": "logic-057",
+      "number": 57,
+      "title": "Erro de Instanciação",
+      "statement": "Observe as linhas de código abaixo:\n  Paciente p;\n  p.setNome(\"Carlos\");\nPor que esse código gera erro antes mesmo de rodar?",
+      "options": {
+        "A": "Porque setNome não aceita textos entre aspas duplas.",
+        "B": "Porque a variável p foi apenas declarada, mas o objeto não foi instanciado com = new\nPaciente();.",
+        "C": "Porque a classe Paciente não pode ter métodos set.",
+        "D": "Porque p deveria ser do tipo int.",
+        "E": "Porque falta fechar parênteses na primeira linha."
+      },
+      "correct": "B",
+      "explanation": "Sem = new Paciente();, a variável p não aponta para um objeto instanciado.",
+      "module": "2 — Classes, Objetos e Encapsulamento (Questões 36 a 65)"
+    },
+    {
+      "id": "logic-058",
+      "number": 58,
+      "title": "Análise da Classe Animal (Modelo do PDF)",
+      "statement": "No estudo de caso da classe Animal presente no material da escola, são listados os atributos\nidAnimal, nome, idade, nomeDono, raca, peso e dataNascimento. Quais são os tipos de dados\ncorretos em C# para idAnimal, peso e dataNascimento, respectivamente?",
+      "options": {
+        "A": "string, int, string",
+        "B": "int, double, DateTime",
+        "C": "double, int, bool",
+        "D": "int, string, DateTime",
+        "E": "bool, double, int"
+      },
+      "correct": "B",
+      "explanation": "idAnimal é inteiro (int), peso é decimal (double) e dataNascimento é data (DateTime).",
+      "module": "2 — Classes, Objetos e Encapsulamento (Questões 36 a 65)"
+    },
+    {
+      "id": "logic-059",
+      "number": 59,
+      "title": "Chamada de get dentro de uma Expressão",
+      "statement": "Suponha que um objeto prod possui getPreco() retornando 50.0 (tipo double). Qual das linhas\nabaixo calcula corretamente o valor de 3 unidades desse produto?",
+      "options": {
+        "A": "double total = prod.setPreco() * 3;",
+        "B": "double total = prod.getPreco() * 3;",
+        "C": "double total = Produto.getPreco * 3;",
+        "D": "double total = prod.preco * 3; (sabendo que preco é private)",
+        "E": "int total = prod.getPreco(3);"
+      },
+      "correct": "B",
+      "explanation": "prod.getPreco() retorna o double 50.0, que multiplicado por 3 resulta em 150.0.",
+      "module": "2 — Classes, Objetos e Encapsulamento (Questões 36 a 65)"
+    },
+    {
+      "id": "logic-060",
+      "number": 60,
+      "title": "Relação entre Atributos Privados e Métodos Públicos",
+      "statement": "Em uma classe bem encapsulada:",
+      "options": {
+        "A": "Os atributos são public e os métodos get/set são private.",
+        "B": "Tanto os atributos quanto os métodos get/set são private.",
+        "C": "Os atributos são private e os métodos get/set são public.",
+        "D": "Não existem atributos, apenas variáveis locais dentro do Main.",
+        "E": "Os métodos get e set têm sempre o mesmo nome da classe."
+      },
+      "correct": "C",
+      "explanation": "Padrão clássico de encapsulamento: atributos private e métodos de acesso get/set como public.",
+      "module": "2 — Classes, Objetos e Encapsulamento (Questões 36 a 65)"
+    },
+    {
+      "id": "logic-061",
+      "number": 61,
+      "title": "Rastreamento de Alterações em Objeto",
+      "statement": "Analise o trecho de código abaixo:\n \n  Veiculo v = new Veiculo();\n  v.setPlaca(\"AAA1111\");\n  v.setMarca(\"Ford\");\n  v.setPlaca(\"BBB2222\");\nAo chamar v.ExibirDados(), qual placa será exibida na mensagem retornada?",
+      "options": {
+        "A": "\"AAA1111\", pois o primeiro set tem prioridade.",
+        "B": "\"AAA1111 BBB2222\", pois o set concatena valores.",
+        "C": "\"BBB2222\", pois a segunda chamada a setPlaca sobrescreveu o valor anterior do atributo placa.",
+        "D": "null, pois o atributo foi alterado duas vezes.",
+        "E": "Erro de execução por duplicidade de setPlaca."
+      },
+      "correct": "C",
+      "explanation": "A segunda chamada a setPlaca substitui o valor armazenado anteriormente em this.placa.",
+      "module": "2 — Classes, Objetos e Encapsulamento (Questões 36 a 65)"
+    },
+    {
+      "id": "logic-062",
+      "number": 62,
+      "title": "Diferença entre Atributo e Variável Local",
+      "statement": "Como diferenciar visualmente, em um código C#, um atributo de uma variável local?",
+      "options": {
+        "A": "O atributo é declarado diretamente dentro do bloco da class (fora dos métodos), enquanto a\nvariável local é declarada dentro do bloco de um método.",
+        "B": "O atributo sempre começa com letra maiúscula e a variável local sempre começa com número.",
+        "C": "O atributo só pode ser int e a variável local só pode ser string.",
+        "D": "A variável local usa public ou private, enquanto o atributo nunca usa modificadores.",
+        "E": "Não existe diferença sintática ou de escopo entre eles."
+      },
+      "correct": "A",
+      "explanation": "Atributos pertencem ao escopo da classe; variáveis locais pertencem ao escopo do método onde foram declaradas.",
+      "module": "2 — Classes, Objetos e Encapsulamento (Questões 36 a 65)"
+    },
+    {
+      "id": "logic-063",
+      "number": 63,
+      "title": "Identificação de Membros na Classe Dentista",
+      "statement": "Considere a descrição da classe Dentista do material: armazena Nome, Especialidade, CRO e\nAnosExperiencia, e possui ações para exibir a agenda do dia e consultar horários disponíveis. Qual\nalternativa apresenta uma assinatura coerente para o método que consulta se há horários\ndisponíveis?",
+      "options": {
+        "A": "private void Nome()",
+        "B": "public bool ConsultarHorariosDisponiveis()",
+        "C": "public string CRO",
+        "D": "private int AnosExperiencia()",
+        "E": "public void Especialidade(string nome)"
+      },
+      "correct": "B",
+      "explanation": "Método público que verifica disponibilidade retorna bool (true ou false).",
+      "module": "2 — Classes, Objetos e Encapsulamento (Questões 36 a 65)"
+    },
+    {
+      "id": "logic-064",
+      "number": 64,
+      "title": "Erro de Tipo ao Usar set",
+      "statement": "Dado o método public void setAnoFabricacao(int anoFabricacao) da classe Veiculo, qual\nchamada abaixo causará erro de compilação?",
+      "options": {
+        "A": "veiculo.setAnoFabricacao(2024);",
+        "B": "veiculo.setAnoFabricacao(1998);",
+        "C": "veiculo.setAnoFabricacao(\"2024\");",
+        "D": "int ano = 2022; veiculo.setAnoFabricacao(ano);",
+        "E": "veiculo.setAnoFabricacao(2000 + 25);"
+      },
+      "correct": "C",
+      "explanation": "\"2024\" está entre aspas (string), mas o parâmetro exige int.",
+      "module": "2 — Classes, Objetos e Encapsulamento (Questões 36 a 65)"
+    },
+    {
+      "id": "logic-065",
+      "number": 65,
+      "title": "Síntese de POO e Encapsulamento",
+      "statement": "Julgue a situação: um desenvolvedor criou a classe Conta com private double saldo;, public\ndouble getSaldo() e public void setSaldo(double valor). Se em outra classe ele escrever\nConsole.WriteLine(objConta.getSaldo());, o que acontecerá?",
+      "options": {
+        "A": "O código exibirá o valor armazenado em saldo, respeitando o encapsulamento.",
+        "B": "O código não compilará, pois getSaldo() não pode ser usado dentro de Console.WriteLine.",
+        "C": "O código exibirá o texto \"private double saldo\".",
+        "D": "O valor de saldo será zerado automaticamente após a leitura.",
+        "E": "Ocorrerá erro porque saldo deveria ser public para ser lido pelo getSaldo().\n  MÓDULO 3 — Integração C# + MySQL e CRUD (Questões 66 a 100)"
+      },
+      "correct": "A",
+      "explanation": "getSaldo() é público e devolve o valor do atributo privado saldo para exibição. Módulo 3 — Questões 66 a 100",
+      "module": "2 — Classes, Objetos e Encapsulamento (Questões 36 a 65)"
+    },
+    {
+      "id": "logic-066",
+      "number": 66,
+      "title": "Significado da Sigla CRUD",
+      "statement": "Na integração entre sistemas em C# e bancos de dados relacionais, a sigla CRUD representa as\nquatro operações básicas sobre os dados. O que significa cada letra?",
+      "options": {
+        "A": "Connect, Run, Upload, Download.",
+        "B": "Create, Read, Update, Delete.",
+        "C": "Class, Run, User, Data.",
+        "D": "Compile, Read, Undo, Debug.",
+        "E": "Create, Reset, Update, Drop."
+      },
+      "correct": "B",
+      "explanation": "Create, Read, Update, Delete.",
+      "module": "3 — Integração C# + MySQL e CRUD (Questões 66 a 100)"
+    },
+    {
+      "id": "logic-067",
+      "number": 67,
+      "title": "Correspondência entre CRUD e Comandos SQL",
+      "statement": "Qual alternativa associa corretamente as operações do CRUD aos comandos da linguagem SQL?",
+      "options": {
+        "A": "Create = SELECT; Read = INSERT; Update = DELETE; Delete = UPDATE.",
+        "B": "Create = INSERT; Read = SELECT; Update = UPDATE; Delete = DELETE.",
+        "C": "Create = UPDATE; Read = DELETE; Update = INSERT; Delete = SELECT.",
+        "D": "Create = DELETE; Read = UPDATE; Update = SELECT; Delete = INSERT.",
+        "E": "Create = OPEN; Read = FILL; Update = CLOSE; Delete = CATCH."
+      },
+      "correct": "B",
+      "explanation": "Create = INSERT, Read = SELECT, Update = UPDATE, Delete = DELETE.",
+      "module": "3 — Integração C# + MySQL e CRUD (Questões 66 a 100)"
+    },
+    {
+      "id": "logic-068",
+      "number": 68,
+      "title": "Pacote de Integração C# com MySQL",
+      "statement": "De acordo com o roteiro do material da escola, qual é o primeiro passo técnico para integrar uma\naplicação C# a um banco de dados MySQL?",
+      "options": {
+        "A": "Criar o componente DataGridView antes de criar o projeto.",
+        "B": "Realizar a importação do pacote MySql.Data.",
+        "C": "Excluir todas as classes de encapsulamento.",
+        "D": "Substituir o try/catch por laços while.",
+        "E": "Criar a tabela diretamente dentro do método Main sem banco de dados."
+      },
+      "correct": "B",
+      "explanation": "O primeiro passo listado na apostila é importar o pacote MySql.Data.",
+      "module": "3 — Integração C# + MySQL e CRUD (Questões 66 a 100)"
+    },
+    {
+      "id": "logic-069",
+      "number": 69,
+      "title": "Classe Responsável pela Conexão",
+      "statement": "Na biblioteca MySql.Data, qual é o nome da classe responsável por representar e abrir a conexão\nentre a aplicação C# e o banco de dados MySQL?",
+      "options": {
+        "A": "MySqlDataAdapter",
+        "B": "DataTable",
+        "C": "MySqlConnection",
+        "D": "DataGridView",
+        "E": "MySqlCommand"
+      },
+      "correct": "C",
+      "explanation": "MySqlConnection é a classe que gerencia a conexão com o MySQL.",
+      "module": "3 — Integração C# + MySQL e CRUD (Questões 66 a 100)"
+    },
+    {
+      "id": "logic-070",
+      "number": 70,
+      "title": "Parâmetros da String de Conexão",
+      "statement": "Observe a string de conexão apresentada no material:\n  string dadosConexao = \"Persist security\n  info=false;server=localhost;database=DB_EscolaCRUD;uid=root;pwd=;\";\nNessa string de conexão, qual parâmetro indica o nome do banco de dados que será utilizado?",
+      "options": {
+        "A": "server=localhost",
+        "B": "uid=root",
+        "C": "pwd=",
+        "D": "database=DB_EscolaCRUD",
+        "E": "Persist security info=false"
+      },
+      "correct": "D",
+      "explanation": "database=DB_EscolaCRUD especifica o nome do banco de dados.",
+      "module": "3 — Integração C# + MySQL e CRUD (Questões 66 a 100)"
+    },
+    {
+      "id": "logic-071",
+      "number": 71,
+      "title": "Identificação dos Elementos da String de Conexão",
+      "statement": "Ainda sobre a string \"server=localhost;database=DB_EscolaCRUD;uid=root;pwd=;\", os\nparâmetros server, uid e pwd representam, respectivamente:",
+      "options": {
+        "A": "Tabela, coluna e chave primária.",
+        "B": "Servidor onde está o banco, usuário de acesso e senha de acesso.",
+        "C": "Nome do formulário, nome do botão e nome da classe.",
+        "D": "Comando SQL, tipo de retorno e exceção.",
+        "E": "Banco de dados, porta de rede e versão do C#."
+      },
+      "correct": "B",
+      "explanation": "server = servidor, uid = usuário (user id), pwd = senha (password).",
+      "module": "3 — Integração C# + MySQL e CRUD (Questões 66 a 100)"
+    },
+    {
+      "id": "logic-072",
+      "number": 72,
+      "title": "Análise do Método Conectar() do PDF",
+      "statement": "Observe o método Conectar() da classe Conexao presente no material:\n  private void Conectar()\n  {\n      string dadosConexao = \"Persist security\n  info=false;server=localhost;database=DB_EscolaCRUD;uid=root;pwd=;\";\n      try\n      {\n          conn = new MySqlConnection(dadosConexao);\n          conn.Open();\n      }\n      catch (MySqlException ex)\n      {\n          throw new Exception($\"A conexão não foi estabelecida.\\n{ex.Message}\");\n      }\n  }\nSobre a assinatura private void Conectar(), é correto afirmar que:",
+      "options": {
+        "A": "Recebe uma string como parâmetro de entrada e retorna um DataTable.",
+        "B": "Não recebe parâmetros de entrada e não retorna valor (void), além de ser acessível apenas\ndentro da classe Conexao (private).",
+        "C": "É público (public) e retorna um valor booleano true quando conecta.",
+        "D": "Recebe dois parâmetros inteiros e retorna um MySqlCommand.",
+        "E": "Fecha a conexão com o comando conn.Close()."
+      },
+      "correct": "B",
+      "explanation": "private void Conectar() não recebe parâmetros, não retorna valor e só é visível dentro de Conexao.",
+      "module": "3 — Integração C# + MySQL e CRUD (Questões 66 a 100)"
+    },
+    {
+      "id": "logic-073",
+      "number": 73,
+      "title": "Situações de Erro no Método Conectar()",
+      "statement": "Em qual das situações abaixo o bloco catch (MySqlException ex) do método Conectar() será\nacionado?",
+      "options": {
+        "A": "Quando o usuário clicar no botão LIMPAR do formulário.",
+        "B": "Quando o servidor MySQL estiver parado/desligado ou o nome do banco em database estiver\nincorreto.",
+        "C": "Quando a conexão for aberta com sucesso no servidor localhost.",
+        "D": "Quando uma classe Animal possuir atributos private.",
+        "E": "Quando um método get retornar uma string vazia."
+      },
+      "correct": "B",
+      "explanation": "Servidor offline, banco inexistente ou credenciais inválidas geram MySqlException.",
+      "module": "3 — Integração C# + MySQL e CRUD (Questões 66 a 100)"
+    },
+    {
+      "id": "logic-074",
+      "number": 74,
+      "title": "Bloco try / catch / finally",
+      "statement": "Nos métodos de banco de dados da classe Conexao, qual é a função do bloco finally contendo\nconn.Close();?",
+      "options": {
+        "A": "Executar apenas quando ocorre um erro de SQL.",
+        "B": "Executar apenas quando o comando SELECT não encontra registros.",
+        "C": "Garantir que a conexão com o banco de dados seja sempre fechada ao final da operação,\nocorrendo erro ou não.",
+        "D": "Abrir uma nova conexão paralela a cada consulta.",
+        "E": "Ignorar qualquer exceção lançada pelo catch."
+      },
+      "correct": "C",
+      "explanation": "O bloco finally é sempre executado, garantindo o fechamento da conexão (conn.Close()). Lista de 100 Exercícios — Recuperação Final de Lógica e Programação (C#) Page 39 of 40",
+      "module": "3 — Integração C# + MySQL e CRUD (Questões 66 a 100)"
+    },
+    {
+      "id": "logic-075",
+      "number": 75,
+      "title": "Diferença entre ExecutarConsulta() e ExecutarComando()",
+      "statement": "Qual é a principal diferença de finalidade entre os métodos ExecutarConsulta(string query) e\nExecutarComando(string sql) da classe Conexao?",
+      "options": {
+        "A": "ExecutarConsulta() executa INSERT, UPDATE e DELETE; ExecutarComando() executa SELECT.",
+        "B": "ExecutarConsulta() executa consultas SELECT e retorna um DataTable; ExecutarComando()\nexecuta INSERT, UPDATE ou DELETE sem retornar tabela (void).",
+        "C": "Ambos retornam DataTable, mas ExecutarComando() não precisa abrir conexão.",
+        "D": "ExecutarConsulta() fecha o programa; ExecutarComando() abre o formulário.",
+        "E": "Não existe diferença; os dois executam exatamente as mesmas classes internas."
+      },
+      "correct": "B",
+      "explanation": "ExecutarConsulta() roda SELECT e devolve DataTable; ExecutarComando() roda INSERT/UPDATE/DELETE e é void.",
+      "module": "3 — Integração C# + MySQL e CRUD (Questões 66 a 100)"
+    },
+    {
+      "id": "logic-076",
+      "number": 76,
+      "title": "Análise do Método ExecutarConsulta()",
+      "statement": "Observe o código do método ExecutarConsulta:\n  public DataTable ExecutarConsulta(string query)\n  {\n      Conectar();\n      try\n      {\n          MySqlDataAdapter dados = new MySqlDataAdapter(query, conn);\n          DataTable dt = new DataTable();\n          dados.Fill(dt);\n          return dt;\n      }\n      catch (MySqlException ex)\n      {\n          throw new Exception($\"Instrução SELECT com erro.\\n{query}\\n{ex.Message}\");\n      }\n      finally\n      {\n          conn.Close();\n      }\n  }\nQual é o tipo de retorno desse método e o que ele representa?",
+      "options": {
+        "A": "void, pois apenas altera dados no banco.",
+        "B": "string, retornando o texto da query SQL enviada.",
+        "C": "DataTable, retornando uma tabela em memória preenchida com os registros obtidos pelo\nSELECT.",
+        "D": "int, retornando apenas a quantidade de colunas da tabela.",
+        "E": "bool, indicando se a conexão foi fechada."
+      },
+      "correct": "C",
+      "explanation": "O tipo de retorno é DataTable, contendo os dados preenchidos pelo MySqlDataAdapter.",
+      "module": "3 — Integração C# + MySQL e CRUD (Questões 66 a 100)"
+    },
+    {
+      "id": "logic-077",
+      "number": 77,
+      "title": "Parâmetro de ExecutarConsulta(string query)",
+      "statement": "No método ExecutarConsulta(string query), o parâmetro query deve armazenar:",
+      "options": {
+        "A": "O nome do usuário e a senha do MySQL.",
+        "B": "Uma instrução SQL de consulta (SELECT ...) a ser executada no banco de dados.",
+        "C": "Apenas o nome do componente DataGridView.",
+        "D": "O valor numérico da chave primária sem nenhum comando SQL.",
+        "E": "A mensagem de erro que será exibida no catch."
+      },
+      "correct": "B",
+      "explanation": "O parâmetro query recebe a instrução SQL SELECT.",
+      "module": "3 — Integração C# + MySQL e CRUD (Questões 66 a 100)"
+    },
+    {
+      "id": "logic-078",
+      "number": 78,
+      "title": "Papel do MySqlDataAdapter e do método Fill()",
+      "statement": "Dentro de ExecutarConsulta(), o trecho MySqlDataAdapter dados = new\nMySqlDataAdapter(query, conn); DataTable dt = new DataTable(); dados.Fill(dt); tem\ncomo objetivo:",
+      "options": {
+        "A": "Excluir todos os dados do DataTable antes de fechar o formulário.",
+        "B": "Executar a consulta SELECT através da conexão conn e preencher o objeto DataTable (dt) com\nos resultados retornados.",
+        "C": "Criar uma nova tabela física dentro do servidor MySQL.",
+        "D": "Validar os métodos get e set da classe Animal.",
+        "E": "Converter um DataTable em uma string de conexão."
+      },
+      "correct": "B",
+      "explanation": "MySqlDataAdapter executa o SELECT na conexão e Fill(dt) preenche a tabela DataTable.",
+      "module": "3 — Integração C# + MySQL e CRUD (Questões 66 a 100)"
+    },
+    {
+      "id": "logic-079",
+      "number": 79,
+      "title": "Análise do Método ExecutarComando()",
+      "statement": "Observe o código de ExecutarComando:\n \n  public void ExecutarComando(string sql)\n  {\n      Conectar();\n      try\n      {\n          MySqlCommand comando = new MySqlCommand(sql, conn);\n          comando.ExecuteNonQuery();\n      }\n      catch (MySqlException ex)\n      {\n          throw new Exception($\"Instrução não executada.\\n{sql}\\n{ex.Message}\");\n      }\n      finally\n      {\n          conn.Close();\n      }\n  }\nQual método do objeto MySqlCommand é responsável por efetivamente executar a instrução INSERT,\nUPDATE ou DELETE no banco?",
+      "options": {
+        "A": "Conectar()",
+        "B": "Fill()",
+        "C": "ExecuteNonQuery()",
+        "D": "Open()",
+        "E": "Close()"
+      },
+      "correct": "C",
+      "explanation": "comando.ExecuteNonQuery() executa instruções SQL que não retornam registros (INSERT, UPDATE, DELETE).",
+      "module": "3 — Integração C# + MySQL e CRUD (Questões 66 a 100)"
+    },
+    {
+      "id": "logic-080",
+      "number": 80,
+      "title": "Por que ExecutarComando() é void?",
+      "statement": "O método ExecutarComando(string sql) é declarado com tipo de retorno void porque:",
+      "options": {
+        "A": "Ele é utilizado apenas para comandos de leitura (SELECT) que não trazem colunas.",
+        "B": "Comandos como INSERT, UPDATE e DELETE modificam registros no banco de dados e não\nprecisam devolver um conjunto de registros (DataTable) como resultado da consulta.",
+        "C": "Em C#, nenhum método que usa try/catch pode ter retorno diferente de void.",
+        "D": "O MySqlCommand já imprime os dados diretamente na tela.",
+        "E": "Métodos public em classes de conexão nunca podem retornar valores."
+      },
+      "correct": "B",
+      "explanation": "Comandos de escrita/exclusão não devolvem tabela de resultados, por isso o método é void.",
+      "module": "3 — Integração C# + MySQL e CRUD (Questões 66 a 100)"
+    },
+    {
+      "id": "logic-081",
+      "number": 81,
+      "title": "Erros em ExecutarComando()",
+      "statement": "Em qual situação o bloco catch (MySqlException ex) do método ExecutarComando(string sql)\nlançará a exceção \"Instrução não executada...\"?",
+      "options": {
+        "A": "Quando o comando INSERT for executado corretamente e gravar o registro.",
+        "B": "Quando a string sql contiver erro de sintaxe SQL, nome de tabela/coluna inexistente ou violação\nde restrição no banco.",
+        "C": "Quando o bloco finally fechar a conexão com conn.Close().",
+        "D": "Quando o parâmetro sql contiver um comando UPDATE válido com cláusula WHERE.",
+        "E": "Quando o formulário limpar os campos de texto após o cadastro."
+      },
+      "correct": "B",
+      "explanation": "Erros de sintaxe SQL, tabela/coluna errada ou restrições no banco disparam MySqlException.",
+      "module": "3 — Integração C# + MySQL e CRUD (Questões 66 a 100)"
+    },
+    {
+      "id": "logic-082",
+      "number": 82,
+      "title": "Ordem das Etapas de Desenvolvimento do CRUD",
+      "statement": "Segundo o material do Cotemig, após importar o pacote MySql.Data e criar a classe de conexão,\nquais são as próximas etapas para construir o CRUD?",
+      "options": {
+        "A": "Apagar a string de conexão e remover os botões do formulário.",
+        "B": "Criar as classes representando cada tabela do banco de dados (com encapsulamento e métodos\nCRUD) e codificar os botões na interface/formulário.",
+        "C": "Substituir o MySQL por arquivos de texto simples sem SQL.",
+        "D": "Transformar todos os atributos das tabelas em métodos void.",
+        "E": "Configurar o DataGridView para executar DELETE automaticamente ao abrir a tela."
+      },
+      "correct": "B",
+      "explanation": "Após a conexão, criam-se as classes das tabelas e codificam-se os botões do formulário.",
+      "module": "3 — Integração C# + MySQL e CRUD (Questões 66 a 100)"
+    },
+    {
+      "id": "logic-083",
+      "number": 83,
+      "title": "Mapeamento entre Classe C# e Tabela do Banco",
+      "statement": "Na criação de um CRUD para a tabela ANIMAL do banco de dados, criamos a classe Animal em C#.\nQual é a função dessa classe?",
+      "options": {
+        "A": "Substituir completamente a classe Conexao e o MySqlConnection.",
+        "B": "Representar a entidade/tabela do banco no código C#, encapsulando seus campos (como\nidAnimal, nome, raca, peso) e definindo os métodos InserirAnimal(), AlterarAnimal(),\nExcluirAnimal() e ListarAnimal().",
+        "C": "Armazenar apenas a senha do servidor MySQL.",
+        "D": "Servir exclusivamente como componente visual da tela.",
+        "E": "Executar apenas comandos SELECT sem atributos."
+      },
+      "correct": "B",
+      "explanation": "A classe modelo representa a tabela do banco em C#, encapsulando atributos e operações CRUD.",
+      "module": "3 — Integração C# + MySQL e CRUD (Questões 66 a 100)"
+    },
+    {
+      "id": "logic-084",
+      "number": 84,
+      "title": "Operação INSERT (Cadastrar)",
+      "statement": "Qual instrução SQL está corretamente estruturada para ser enviada ao método\nExecutarComando(sql) dentro de InserirAnimal()?",
+      "options": {
+        "A": "SELECT * FROM animal;",
+        "B": "DELETE FROM animal WHERE idAnimal = 1;",
+        "C": "INSERT INTO animal (nome, idade, raca) VALUES ('Rex', 3, 'Labrador');",
+        "D": "UPDATE animal SET nome = 'Rex' WHERE idAnimal = 1;",
+        "E": "DROP TABLE animal;"
+      },
+      "correct": "C",
+      "explanation": "INSERT INTO tabela (colunas) VALUES (valores); é a sintaxe de inserção.",
+      "module": "3 — Integração C# + MySQL e CRUD (Questões 66 a 100)"
+    },
+    {
+      "id": "logic-085",
+      "number": 85,
+      "title": "Operação UPDATE (Alterar)",
+      "statement": "Dentro do método AlterarAnimal(), qual comando SQL deve ser montado para atualizar o peso e\no nome de um animal específico identificado pelo seu idAnimal?",
+      "options": {
+        "A": "INSERT INTO animal SET nome = 'Thor', peso = 25.5;",
+        "B": "UPDATE animal SET nome = 'Thor', peso = 25.5 WHERE idAnimal = 4;",
+        "C": "SELECT nome, peso FROM animal WHERE idAnimal = 4;",
+        "D": "DELETE FROM animal SET nome = 'Thor' WHERE idAnimal = 4;",
+        "E": "ALTER TABLE animal MODIFY nome = 'Thor';"
+      },
+      "correct": "B",
+      "explanation": "UPDATE tabela SET campo = valor WHERE id = ...; atualiza o registro específico.",
+      "module": "3 — Integração C# + MySQL e CRUD (Questões 66 a 100)"
+    },
+    {
+      "id": "logic-086",
+      "number": 86,
+      "title": "Operação DELETE (Excluir)",
+      "statement": "Observe o comando SQL DELETE FROM animal WHERE idAnimal = 7;, usado no método\nExcluirAnimal(). Qual método da classe Conexao deve ser chamado para executar essa\ninstrução?",
+      "options": {
+        "A": "conexao.ExecutarConsulta(sql);",
+        "B": "conexao.Conectar(sql);",
+        "C": "conexao.ExecutarComando(sql);",
+        "D": "conexao.Fill(sql);",
+        "E": "conexao.DataTable(sql);"
+      },
+      "correct": "C",
+      "explanation": "Comandos DELETE são executados via ExecutarComando(sql).",
+      "module": "3 — Integração C# + MySQL e CRUD (Questões 66 a 100)"
+    },
+    {
+      "id": "logic-087",
+      "number": 87,
+      "title": "Operação SELECT (Listar) e DataGridView",
+      "statement": "No método ListarAnimal(), executamos SELECT * FROM animal; usando\nconexao.ExecutarConsulta(sql). Como o resultado retornado é exibido na tela para o usuário em\numa aplicação Windows Forms?",
+      "options": {
+        "A": "Atribuindo o DataTable retornado à propriedade DataSource de um componente DataGridView\n(ex.: dgvAnimais.DataSource = objAnimal.ListarAnimal();).",
+        "B": "Passando o DataTable para dentro de um MySqlCommand.ExecuteNonQuery().",
+        "C": "Gravando o DataTable dentro da string de conexão dadosConexao.",
+        "D": "Chamando conn.Open() diretamente no evento de clique do botão Limpar.",
+        "E": "Convertendo o DataTable em void."
+      },
+      "correct": "A",
+      "explanation": "O DataTable retornado por ListarAnimal() é vinculado à propriedade DataSource do DataGridView.",
+      "module": "3 — Integração C# + MySQL e CRUD (Questões 66 a 100)"
+    },
+    {
+      "id": "logic-088",
+      "number": 88,
+      "title": "Função do Componente DataGridView",
+      "statement": "Em um formulário de CRUD em C#, qual é o papel principal do componente DataGridView?",
+      "options": {
+        "A": "Abrir a porta de rede do servidor MySQL.",
+        "B": "Exibir os registros retornados do banco de dados em formato de grade (linhas e colunas) na\ninterface gráfica.",
+        "C": "Substituir a classe Conexao quando não há internet.",
+        "D": "Criptografar a senha pwd da string de conexão.",
+        "E": "Executar exclusivamente instruções INSERT."
+      },
+      "correct": "B",
+      "explanation": "DataGridView exibe dados tabulares (linhas e colunas) na tela.",
+      "module": "3 — Integração C# + MySQL e CRUD (Questões 66 a 100)"
+    },
+    {
+      "id": "logic-089",
+      "number": 89,
+      "title": "Fluxo do Botão CADASTRAR",
+      "statement": "Ao clicar no botão CADASTRAR de um formulário de animais, qual é a sequência lógica correta de\nexecução no código?",
+      "options": {
+        "A": "Excluir o registro no banco → fechar o programa → preencher os TextBox.",
+        "B": "Pegar os dados digitados nos campos do formulário e atribuir ao objeto Animal (via set) →\nchamar objAnimal.InserirAnimal() → atualizar a listagem no DataGridView.",
+        "C": "Chamar ListarAnimal() → apagar a tabela do banco → instanciar MySqlDataAdapter.",
+        "D": "Abrir o DataGridView → chamar ExcluirAnimal() → limpar a string de conexão.",
+        "E": "Executar SELECT → ignorar os valores digitados → fechar o formulário."
+      },
+      "correct": "B",
+      "explanation": "Preenche o objeto via set, chama InserirAnimal() e atualiza o DataGridView.",
+      "module": "3 — Integração C# + MySQL e CRUD (Questões 66 a 100)"
+    },
+    {
+      "id": "logic-090",
+      "number": 90,
+      "title": "Fluxo do Botão ALTERAR",
+      "statement": "Para que o botão ALTERAR funcione corretamente em um CRUD, qual dado é indispensável\nidentificar além dos novos valores dos campos?",
+      "options": {
+        "A": "A senha do administrador do Windows.",
+        "B": "O identificador único do registro (como idAnimal) para filtrar a cláusula WHERE no comando\n UPDATE.",
+        "C": "O nome da variável local do método Main.",
+        "D": "A quantidade total de tabelas do servidor MySQL.",
+        "E": "O código-fonte da biblioteca MySql.Data."
+      },
+      "correct": "B",
+      "explanation": "O id identifica exatamente qual linha será alterada no WHERE do UPDATE.",
+      "module": "3 — Integração C# + MySQL e CRUD (Questões 66 a 100)"
+    },
+    {
+      "id": "logic-091",
+      "number": 91,
+      "title": "Fluxo do Botão EXCLUIR",
+      "statement": "Qual cuidado é fundamental na montagem do comando SQL executado pelo botão EXCLUIR?",
+      "options": {
+        "A": "Utilizar SELECT * antes de qualquer palavra.",
+        "B": "Incluir a cláusula WHERE especificando o id do registro a ser apagado, evitando excluir todos os\nregistros da tabela.",
+        "C": "Usar ExecutarConsulta() para que o DataTable apague as linhas.",
+        "D": "Não chamar Conectar() antes de executar o comando.",
+        "E": "Substituir DELETE por INSERT."
+      },
+      "correct": "B",
+      "explanation": "Sem WHERE id = ..., o comando DELETE apagaria todos os registros da tabela.",
+      "module": "3 — Integração C# + MySQL e CRUD (Questões 66 a 100)"
+    },
+    {
+      "id": "logic-092",
+      "number": 92,
+      "title": "Função do Botão LIMPAR",
+      "statement": "No projeto CRUD_ANIMAIS citado no material da escola, qual é a finalidade do botão LIMPAR no\nformulário?",
+      "options": {
+        "A": "Apagar todos os registros da tabela animal no banco de dados MySQL (DELETE FROM animal).",
+        "B": "Limpar os textos dos campos de entrada da tela (como TextBox), preparando o formulário para\num novo preenchimento sem apagar dados do banco.",
+        "C": "Desinstalar o pacote MySql.Data do projeto.",
+        "D": "Fechar a conexão conn definitivamente para impedir novas consultas.",
+        "E": "Apagar os métodos get e set da classe Animal."
+      },
+      "correct": "B",
+      "explanation": "O botão Limpar limpa apenas os campos visuais do formulário na tela.",
+      "module": "3 — Integração C# + MySQL e CRUD (Questões 66 a 100)"
+    },
+    {
+      "id": "logic-093",
+      "number": 93,
+      "title": "Identificação de Erro em Código de Conexão",
+      "statement": "Analise o trecho de código abaixo:\n  public DataTable ExecutarConsulta(string query)\n  {\n      try\n      {\n          MySqlDataAdapter dados = new MySqlDataAdapter(query, conn);\n          DataTable dt = new DataTable();\n          dados.Fill(dt);\n          return dt;\n      }\n      finally\n      {\n          conn.Close();\n      }\n  }\nComparando com o código da apostila, o que está faltando antes de criar MySqlDataAdapter para\nque a consulta funcione?",
+      "options": {
+        "A": "Chamar o método Conectar(); para instanciar e abrir a conexão conn.",
+        "B": "Chamar comando.ExecuteNonQuery();.",
+        "C": "Alterar o tipo de retorno de DataTable para void.",
+        "D": "Substituir MySqlDataAdapter por DataGridView.",
+        "E": "Remover o bloco finally."
+      },
+      "correct": "A",
+      "explanation": "É necessário chamar Conectar(); antes para instanciar e abrir conn.",
+      "module": "3 — Integração C# + MySQL e CRUD (Questões 66 a 100)"
+    },
+    {
+      "id": "logic-094",
+      "number": 94,
+      "title": "Erro de Troca de Métodos da Classe Conexao",
+      "statement": "Um aluno escreveu o seguinte código dentro do método ListarAnimal():\n  public DataTable ListarAnimal()\n  {\n      string sql = \"SELECT * FROM animal\";\n      return conexao.ExecutarComando(sql);\n  }\nPor que esse código apresenta erro de compilação?",
+      "options": {
+        "A": "Porque a instrução SELECT * FROM animal não é válida em SQL.",
+        "B": "Porque ExecutarComando(sql) tem retorno void (não retorna DataTable); para SELECT, deve-se\nusar conexao.ExecutarConsulta(sql).",
+        "C": "Porque ListarAnimal() deveria ser private e não public.",
+        "D": "Porque falta a cláusula WHERE no SELECT.",
+        "E": "Porque sql deveria ser do tipo int."
+      },
+      "correct": "B",
+      "explanation": "ExecutarComando é void; consultas SELECT devem chamar ExecutarConsulta(sql).",
+      "module": "3 — Integração C# + MySQL e CRUD (Questões 66 a 100)"
+    },
+    {
+      "id": "logic-095",
+      "number": 95,
+      "title": "Erro de Troca de Métodos no InserirAnimal()",
+      "statement": "Um aluno implementou InserirAnimal() da seguinte forma:\n  public void InserirAnimal()\n  {\n      string sql = $\"INSERT INTO animal (nome) VALUES ('{this.nome}')\";\n      conexao.ExecutarConsulta(sql);\n  }\nQual é o problema conceitual e técnico nessa implementação?",
+      "options": {
+        "A": "ExecutarConsulta() é projetado para comandos SELECT com MySqlDataAdapter e DataTable;\ncomandos INSERT devem usar conexao.ExecutarComando(sql).",
+        "B": "Não se pode usar interpolação de string ($\"\") para montar comandos SQL em C#.",
+        "C": "O método InserirAnimal() deveria retornar obrigatoriamente um DataTable.",
+        "D": "O atributo this.nome não pode ser lido dentro da própria classe Animal.",
+        "E": "Falta usar SELECT dentro do comando INSERT."
+      },
+      "correct": "A",
+      "explanation": "INSERT não é consulta SELECT; deve ser executado com conexao.ExecutarComando(sql).",
+      "module": "3 — Integração C# + MySQL e CRUD (Questões 66 a 100)"
+    },
+    {
+      "id": "logic-096",
+      "number": 96,
+      "title": "Análise de Exceção no catch",
+      "statement": "Observe o trecho do método ExecutarComando:\n  catch (MySqlException ex)\n  {\n      throw new Exception($\"Instrução não executada.\\n{sql}\\n{ex.Message}\");\n  }\nO que esse bloco faz quando ocorre uma falha no MySQL?",
+      "options": {
+        "A": "Ignora silenciosamente o erro e finge que o registro foi salvo.",
+        "B": "Captura a exceção específica do MySQL (MySqlException) e lança uma nova Exception\ncontendo uma mensagem personalizada, o comando sql tentado e a descrição técnica do erro\n(ex.Message).",
+        "C": "Fecha o Visual Studio automaticamente.",
+        "D": "Tenta executar o comando SELECT no lugar do INSERT.",
+        "E": "Converte ex.Message em um DataTable."
+      },
+      "correct": "B",
+      "explanation": "O catch captura a MySqlException e relança uma Exception com detalhes do erro e da query.",
+      "module": "3 — Integração C# + MySQL e CRUD (Questões 66 a 100)"
+    },
+    {
+      "id": "logic-097",
+      "number": 97,
+      "title": "Encapsulamento Aplicado ao CRUD",
+      "statement": "Na classe Animal, por que os atributos (idAnimal, nome, idade, etc.) são declarados como private\ne acessados por get e set antes de chamar InserirAnimal()?",
+      "options": {
+        "A": "Porque o MySQL recusa conexões se a classe C# tiver atributos públicos.",
+        "B": "Para manter o encapsulamento dos dados do objeto, garantindo que os valores vindos do\nformulário sejam atribuídos de forma controlada ao objeto antes de montar o comando SQL.",
+        "C": "Porque métodos INSERT só conseguem ler variáveis locais do formulário.",
+        "D": "Porque DataGridView exige que todas as classes sejam private.",
+        "E": "Porque DateTime e double não podem ser atributos públicos em C#."
+      },
+      "correct": "B",
+      "explanation": "O encapsulamento organiza e protege os dados no objeto antes da persistência no banco.",
+      "module": "3 — Integração C# + MySQL e CRUD (Questões 66 a 100)"
+    },
+    {
+      "id": "logic-098",
+      "number": 98,
+      "title": "Interpretação de Montagem de SQL com Atributos da Classe",
+      "statement": "Observe o método abaixo dentro da classe Animal:\n  public void ExcluirAnimal()\n  {\n      string sql = $\"DELETE FROM animal WHERE idAnimal = {this.idAnimal}\";\n      conexao.ExecutarComando(sql);\n  }\nAntes de chamar objAnimal.ExcluirAnimal(), qual passo deve ter sido realizado no formulário?",
+      "options": {
+        "A": "objAnimal.setIdAnimal(idSelecionado); para que this.idAnimal contenha o código do\nanimal que será excluído.",
+        "B": "objAnimal.ListarAnimal(); para apagar todos os dados da tela.",
+        "C": "objAnimal.getIdAnimal(); para zerar o código do animal.",
+        "D": "conexao.ExecutarConsulta(sql); para confirmar a exclusão.",
+        "E": "objAnimal.setNome(\"\"); para remover o animal do banco."
+      },
+      "correct": "A",
+      "explanation": "setIdAnimal(...) preenche this.idAnimal para compor corretamente a cláusula WHERE.",
+      "module": "3 — Integração C# + MySQL e CRUD (Questões 66 a 100)"
+    },
+    {
+      "id": "logic-099",
+      "number": 99,
+      "title": "Análise de Fluxo Completo: Leitura + Exibição",
+      "statement": "Considere as duas linhas abaixo no código de um formulário:\n  Animal objAnimal = new Animal();\n  dgvAnimais.DataSource = objAnimal.ListarAnimal();\nO que acontece internamente quando a segunda linha é executada?",
+      "options": {
+        "A": "ListarAnimal() chama ExecutarConsulta(\"SELECT * FROM animal\"), que abre a conexão,\npreenche um DataTable via MySqlDataAdapter, fecha a conexão no finally e devolve o\nDataTable para ser exibido no DataGridView.",
+        "B": "ListarAnimal() chama ExecuteNonQuery(), apaga os registros antigos e exibe uma mensagem\nde erro.",
+        "C": "dgvAnimais abre a conexão diretamente com o MySQL sem passar pela classe Conexao.",
+        "D": "objAnimal cria uma nova tabela no banco chamada DataSource.",
+        "E": "A conexão com o MySQL permanece aberta indefinidamente após preencher o DataGridView."
+      },
+      "correct": "A",
+      "explanation": "ListarAnimal() usa ExecutarConsulta(), que abre a conexão, preenche o DataTable, fecha a conexão no finally e alimenta o DataGridView.",
+      "module": "3 — Integração C# + MySQL e CRUD (Questões 66 a 100)"
+    },
+    {
+      "id": "logic-100",
+      "number": 100,
+      "title": "Revisão Geral Integrando os Três Módulos",
+      "statement": "Em um sistema completo desenvolvido em C# com MySQL (como o projeto CRUD_ANIMAIS), os três\nmódulos estudados se conectam da seguinte forma:",
+      "options": {
+        "A": "Métodos modularizam as ações; classes encapsulam os dados das entidades com private e\nget/set; e a classe de conexão integra esses objetos ao banco MySQL por meio de\nExecutarConsulta() (SELECT) e ExecutarComando() (INSERT, UPDATE, DELETE).",
+        "B": "Métodos substituem as classes; o encapsulamento elimina o banco de dados; e o DataGridView\nexecuta o código sem precisar de C#.",
+        "C": "A classe Conexao armazena apenas variáveis locais void; a classe Animal contém a string de\nconexão; e os botões executam SQL sem objetos.",
+        "D": "O encapsulamento impede o uso de get e set; o MySqlCommand retorna DataTable; e o\nMySqlDataAdapter executa DELETE.",
+        "E": "Todos os métodos devem ser private void, todas as classes devem ser static e todas as\noperações SQL devem usar ExecuteNonQuery()."
+      },
+      "correct": "A",
+      "explanation": "Resume exatamente a arquitetura do projeto: métodos modularizados + classes encapsuladas + classe Conexao executando operações CRUD no MySQL. Lista de 100 Exercícios — Recuperação Final de Lógica e Programação (C#) Page 40 of 40",
+      "module": "3 — Integração C# + MySQL e CRUD (Questões 66 a 100)"
+    }
+  ]
+}

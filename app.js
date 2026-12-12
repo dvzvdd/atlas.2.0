@@ -1,0 +1,183 @@
+const SUBJECTS=[
+ {id:"frontend",title:"Front End",file:"frontend.json",glyph:"</>",tint:"#edf0ff",color:"#4e63d5"},
+ {id:"logic",title:"Lógica e Programação",file:"logic.json",glyph:"{ }",tint:"#f1edff",color:"#785bc7"},
+ {id:"physics",title:"Física",file:"physics.json",glyph:"◉",tint:"#eaf6f1",color:"#188568"},
+ {id:"math",title:"Matemática",file:"math.json",glyph:"∑",tint:"#fff4e8",color:"#c18237"}
+];
+const KEY="atlas_study_progress_v1";
+const ELIMINATION_KEY="atlas_eliminated_options_v1";
+const state={banks:{},subject:null,questions:[],index:0,progress:readProgress(),eliminated:readEliminated(),errorFilter:"all"};
+function readEliminated(){try{return JSON.parse(localStorage.getItem(ELIMINATION_KEY)||"{}")}catch{return {}}}
+function writeEliminated(){localStorage.setItem(ELIMINATION_KEY,JSON.stringify(state.eliminated))}
+function eliminatedFor(question){return state.eliminated[`${state.subject.id}:${question.id}`]||[]}
+function toggleEliminated(question,letter){
+ const key=`${state.subject.id}:${question.id}`;
+ const current=state.eliminated[key]||[];
+ state.eliminated[key]=current.includes(letter)?current.filter(item=>item!==letter):[...current,letter];
+ if(!state.eliminated[key].length)delete state.eliminated[key];
+ writeEliminated();renderQuestion();
+}
+const $=id=>document.getElementById(id);
+function readProgress(){try{return JSON.parse(localStorage.getItem(KEY)||"{}")}catch{return {}}}
+function writeProgress(){localStorage.setItem(KEY,JSON.stringify(state.progress))}
+function escapeHTML(value){return String(value??"").replace(/[&<>"']/g,ch=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[ch]))}
+function notify(message){const el=$("toast");el.textContent=message;el.classList.add("show");window.setTimeout(()=>el.classList.remove("show"),2600)}
+function savedFor(subjectId){return state.progress[subjectId]||{}}
+function currentAnswer(question){return savedFor(state.subject.id)[question.id]||null}
+function subjectAnsweredCount(subjectId){return Object.keys(savedFor(subjectId)).filter(key=>key!=="_completedAll").length}
+function canRetrySubject(subjectId){return !!savedFor(subjectId)._completedAll || subjectAnsweredCount(subjectId)>=100}
+function subjectIsComplete(){return Object.keys(savedFor(state.subject.id)).length>=state.questions.length}
+function calculate(){
+ let answered=0,correct=0;const subjects={};
+ for(const subject of SUBJECTS){
+  const records=savedFor(subject.id),questions=state.banks[subject.id]?.questions||[],modules={};
+  let subjectAnswered=0,subjectCorrect=0;
+  for(const q of questions){const record=records[q.id];if(!record)continue;subjectAnswered++;if(record.correct)subjectCorrect++;
+   const module=q.module||"Geral";if(!modules[module])modules[module]={answered:0,correct:0};
+   modules[module].answered++;if(record.correct)modules[module].correct++;
+  }
+  subjects[subject.id]={title:subject.title,answered:subjectAnswered,correct:subjectCorrect,modules};
+  answered+=subjectAnswered;correct+=subjectCorrect;
+ }
+ return {answered,correct,accuracy:answered?Math.round(correct/answered*100):0,subjects};
+}
+async function start(){
+ try{
+  const loaded=await Promise.all(SUBJECTS.map(async s=>{const response=await fetch(s.file);if(!response.ok)throw new Error(`Não foi possível abrir ${s.file}`);return [s.id,await response.json()]}));
+  loaded.forEach(([id,data])=>state.banks[id]=data);
+  buildNavigation();renderDashboard();updateErrorCount(collectErrors().length);
+ }catch(error){
+  document.querySelector(".app").innerHTML=`<div style="max-width:650px;margin:12vh auto;padding:30px;font:16px Arial;color:#26334b"><h1>Não foi possível carregar o Atlas</h1><p>${escapeHTML(error.message)}</p><p>Abra a pasta pelo VS Code com a extensão Live Server e acesse pelo endereço local. Os arquivos JSON precisam ser carregados por um servidor local.</p></div>`;
+ }
+}
+function buildNavigation(){
+ const nav=$("subject-nav");nav.innerHTML="";
+ for(const subject of SUBJECTS){
+  const button=document.createElement("button");button.className="side-link";button.innerHTML=`<span class="nav-glyph" style="background:${subject.tint};color:${subject.color}">${subject.glyph}</span>${escapeHTML(subject.title)}`;
+  button.addEventListener("click",()=>openSubject(subject.id));nav.append(button);
+ }
+ const grid=$("subject-grid");grid.innerHTML="";
+ for(const subject of SUBJECTS){
+  const button=document.createElement("button");button.className="subject-card";
+  button.innerHTML=`<span class="subject-glyph" style="background:${subject.tint};color:${subject.color}">${subject.glyph}</span><h3>${escapeHTML(subject.title)}</h3><p>100 questões disponíveis</p><span class="subject-bottom"><span>Começar a estudar</span><b>→</b></span>`;
+  button.addEventListener("click",()=>openSubject(subject.id));grid.append(button);
+ }
+}
+function renderDashboard(){
+ const stats=calculate();
+ $("global-accuracy").innerHTML=`${stats.accuracy}<small>%</small>`;
+ $("global-answered").innerHTML=`${stats.answered}<small> / 400</small>`;
+ $("global-correct").textContent=stats.correct;
+ $("global-description").textContent=stats.answered?`${stats.correct} acertos em ${stats.answered} questões respondidas.`:"Responda às primeiras questões para começar a medir seu desempenho.";
+ $("global-progress").style.width=stats.accuracy+"%";
+ const analysis=$("analysis-grid");analysis.innerHTML="";
+ const ranked=Object.entries(stats.subjects).filter(([,s])=>s.answered>0).sort((a,b)=>(a[1].correct/a[1].answered)-(b[1].correct/b[1].answered));
+ for(const subject of SUBJECTS){
+  const s=stats.subjects[subject.id],percentage=s.answered?Math.round(s.correct/s.answered*100):0;
+  const modules=Object.entries(s.modules).filter(([,m])=>m.answered>0).sort((a,b)=>(a[1].correct/a[1].answered)-(b[1].correct/b[1].answered));
+  const weak=modules[0];
+  const card=document.createElement("article");card.className="analysis-card";
+  card.innerHTML=`<div class="analysis-top"><span>${escapeHTML(s.title)}</span><strong>${s.answered?percentage+"%":"—"}</strong></div><div class="analysis-sub">${s.answered?`${s.correct} acertos de ${s.answered} respondidas`:"Nenhuma questão respondida ainda"}</div><div class="analysis-bar"><i style="width:${percentage}%"></i></div>${weak?`<div class="weak-topic">Menor desempenho: <b>${escapeHTML(weak[0])}</b> · ${Math.round(weak[1].correct/weak[1].answered*100)}%</div>`:""}`;
+  analysis.append(card);
+ }
+ const focus=ranked[0];
+ $("global-description").textContent=stats.answered?`${stats.correct} acertos em ${stats.answered} questões respondidas.`:"Responda às primeiras questões para começar a medir seu desempenho.";
+}
+function collectErrors(){
+ const errors=[];
+ for(const subject of SUBJECTS){
+  const records=savedFor(subject.id),questions=state.banks[subject.id]?.questions||[];
+  for(const q of questions){const record=records[q.id];if(record&&!record.correct)errors.push({subject,q,record})}
+ }
+ return errors;
+}
+function showErrors(filter="all"){
+ state.errorFilter=filter;
+ $("dashboard").classList.add("hidden");$("study-page").classList.add("hidden");$("errors-page").classList.remove("hidden");$("top-title").textContent="Meus erros";
+ const errors=collectErrors();$("errors-total").textContent=`${errors.length} ${errors.length===1?"erro":"erros"}`;
+ const filters=$("error-filters");filters.innerHTML="";
+ const choices=[{id:"all",label:"Todas" },...SUBJECTS.map(s=>({id:s.id,label:s.title}))];
+ choices.forEach(item=>{const button=document.createElement("button");button.className="error-filter"+(filter===item.id?" active":"");button.textContent=item.label;button.addEventListener("click",()=>showErrors(item.id));filters.append(button)});
+ const list=$("errors-list");list.innerHTML="";
+ const selected=filter==="all"?errors:errors.filter(e=>e.subject.id===filter);
+ if(!selected.length){list.innerHTML=`<div class="errors-empty"><div class="empty-mark">✓</div><h3>${errors.length?"Nenhum erro nesta matéria":"Nenhum erro registrado"}</h3><p>${errors.length?"Você não errou questões desta matéria até agora.":"Quando errar uma questão, ela aparecerá aqui para revisão."}</p></div>`;updateErrorCount(errors.length);return}
+ SUBJECTS.filter(s=>filter==="all"||s.id===filter).forEach(subject=>{
+  const items=selected.filter(e=>e.subject.id===subject.id);if(!items.length)return;
+  const group=document.createElement("section");group.className="error-group";
+  const heading=document.createElement("div");heading.className="error-group-heading";heading.innerHTML=`<h3>${escapeHTML(subject.title)}</h3><span>${items.length} ${items.length===1?"questão":"questões"}</span>`;group.append(heading);
+  items.forEach(({q,record})=>{
+   const card=document.createElement("article");card.className="error-card";
+   const chosen=q.options[record.choice]??"Alternativa não disponível",correct=q.options[q.correct]??"";
+   card.innerHTML=`<div class="error-card-meta"><span>${escapeHTML(q.module||"Geral")}</span><b>Questão ${String(q.number).padStart(2,"0")}</b></div><h4>${escapeHTML(q.title)}</h4><p class="error-statement">${escapeHTML(q.statement)}</p><div class="answer-review wrong-review"><b>Sua resposta (${escapeHTML(record.choice)}):</b> ${escapeHTML(chosen)}</div><div class="answer-review right-review"><b>Resposta correta (${escapeHTML(q.correct)}):</b> ${escapeHTML(correct)}</div><div class="error-explanation"><b>Explicação</b><p>${escapeHTML(q.explanation||"Não há explicação cadastrada.")}</p></div><button class="review-question-button">Abrir questão <span>→</span></button>`;
+   card.querySelector(".review-question-button").addEventListener("click",()=>{openSubject(subject.id);const index=state.questions.findIndex(item=>item.id===q.id);if(index>=0){state.index=index;renderQuestion()}});
+   group.append(card);
+  });
+  list.append(group);
+ });
+ updateErrorCount(errors.length);
+}
+function updateErrorCount(count){$("nav-error-count").textContent=count;$("nav-error-count").classList.toggle("has-errors",count>0)}
+function openSubject(id){
+ state.subject=SUBJECTS.find(s=>s.id===id);state.questions=state.banks[id].questions;state.index=0;
+ $("dashboard").classList.add("hidden");$("errors-page").classList.add("hidden");$("study-page").classList.remove("hidden");$("top-title").textContent=state.subject.title;
+ $("study-course").textContent=state.subject.title.toUpperCase();$("study-eyebrow").textContent="SUA SESSÃO DE ESTUDO";$("study-name").textContent=state.subject.title;$("study-desc").textContent="Responda com calma. Seu progresso é salvo automaticamente.";
+ buildQuestionIndex();renderQuestion();
+ window.scrollTo({top:0,behavior:"smooth"});
+}
+function buildQuestionIndex(){
+ const container=$("question-index-list");container.innerHTML="";
+ state.questions.forEach((q,index)=>{const button=document.createElement("button");button.className="index-button";button.textContent=String(q.number).padStart(2,"0");button.id=`index-${index}`;button.addEventListener("click",()=>{state.index=index;renderQuestion()});container.append(button)});
+}
+function renderQuestion(){
+ const q=state.questions[state.index],record=currentAnswer(q);
+ const completed=subjectAnsweredCount(state.subject.id);
+ $("index-count").textContent=`${completed} / ${state.questions.length}`;$("completion-value").textContent=Math.round(completed/state.questions.length*100)+"%";
+ $("module-label").textContent=q.module||"GERAL";$("question-label").textContent=`QUESTÃO ${String(q.number).padStart(2,"0")}`;
+ $("question-heading").textContent=q.title;$("question-prompt").textContent=q.statement;
+ const options=$("answer-list");options.innerHTML="";
+ Object.entries(q.options).forEach(([letter,text])=>{
+  const button=document.createElement("button");
+  const isEliminated=eliminatedFor(q).includes(letter);
+  button.className="answer-option"+(isEliminated?" eliminated":"");
+  button.innerHTML=`<span class="answer-letter">${letter}</span><span class="answer-text">${escapeHTML(text)}</span><span class="eliminate-option" role="button" tabindex="0" aria-label="${isEliminated?"Restaurar":"Eliminar"} alternativa ${letter}" title="${isEliminated?"Restaurar alternativa":"Marcar como eliminada"}">${isEliminated?"×":"X"}</span>`;
+  button.addEventListener("click",()=>answer(letter));
+  const eliminate=button.querySelector(".eliminate-option");
+  eliminate.addEventListener("click",event=>{event.stopPropagation();if(!record)toggleEliminated(q,letter)});
+  eliminate.addEventListener("keydown",event=>{if((event.key==="Enter"||event.key===" ")&&!record){event.preventDefault();event.stopPropagation();toggleEliminated(q,letter)}});
+  if(record)eliminate.style.display="none";
+  options.append(button);
+ });
+ $("answer-feedback").className="answer-feedback hidden";$("answer-feedback").innerHTML="";
+ $("retry-button").classList.toggle("hidden",!(record&&subjectIsComplete()));
+ if(record){displayResult(q,record);$("continue-button").disabled=false;$("save-message").textContent="Resposta recuperada do armazenamento local."}
+ else{$("continue-button").disabled=true;$("save-message").textContent="Sua resposta será salva automaticamente."}
+ $("continue-button").innerHTML=state.index===state.questions.length-1?'Finalizar matéria <span>✓</span>':'Próxima questão <span>→</span>';
+ document.querySelectorAll(".index-button").forEach((button,index)=>{button.classList.toggle("current",index===state.index);button.classList.toggle("done",!!currentAnswer(state.questions[index]))});
+ $("index-"+state.index)?.scrollIntoView({block:"nearest",inline:"nearest"});
+}
+function displayResult(q,record){
+ document.querySelectorAll(".answer-option").forEach((button,index)=>{button.disabled=true;const letter=Object.keys(q.options)[index];if(letter===q.correct)button.classList.add("correct");if(letter===record.choice&&!record.correct)button.classList.add("incorrect")});
+ const feedback=$("answer-feedback");feedback.className="answer-feedback "+(record.correct?"good":"bad");
+ feedback.innerHTML=`<strong>${record.correct?"Resposta correta.":"Resposta incorreta. Alternativa correta: "+q.correct}</strong>${escapeHTML(q.explanation||"Não há explicação cadastrada para esta questão.")}`;
+}
+function answer(choice){
+ const q=state.questions[state.index];if(currentAnswer(q))return;
+ const record={choice,correct:choice===q.correct,answeredAt:new Date().toISOString()};
+ if(!state.progress[state.subject.id])state.progress[state.subject.id]={};
+ state.progress[state.subject.id][q.id]=record;writeProgress();displayResult(q,record);
+ $("retry-button").classList.toggle("hidden",!subjectIsComplete());$("continue-button").disabled=false;$("save-message").textContent="✓ Resposta salva neste navegador.";
+ $("index-"+state.index)?.classList.add("done");$("index-count").textContent=`${subjectAnsweredCount(state.subject.id)} / ${state.questions.length}`;
+ $("completion-value").textContent=Math.round(subjectAnsweredCount(state.subject.id)/state.questions.length*100)+"%";
+ renderDashboard();
+}
+$("retry-button").addEventListener("click",()=>{if(!canRetrySubject(state.subject.id)){notify("Você só poderá refazer questões depois de responder às 100 questões desta matéria.");return}const q=state.questions[state.index];delete state.progress[state.subject.id][q.id];writeProgress();renderQuestion();renderDashboard();notify("Questão liberada para uma nova tentativa.")});
+$("continue-button").addEventListener("click",()=>{if(state.index<state.questions.length-1){state.index++;renderQuestion()}else{goHome();notify("Sessão concluída. Seu progresso está salvo.")}});
+function goHome(){$("study-page").classList.add("hidden");$("errors-page").classList.add("hidden");$("dashboard").classList.remove("hidden");$("top-title").textContent="Visão geral";renderDashboard();window.scrollTo({top:0,behavior:"smooth"})}
+$("back-home").addEventListener("click",goHome);$("home-link").addEventListener("click",goHome);$("errors-link").addEventListener("click",()=>showErrors("all"));$("go-home").addEventListener("click",event=>{event.preventDefault();goHome()});
+$("reset-open").addEventListener("click",()=>$("reset-modal").classList.remove("hidden"));
+$("reset-cancel").addEventListener("click",()=>$("reset-modal").classList.add("hidden"));
+$("reset-confirm").addEventListener("click",()=>{state.progress={};state.eliminated={};writeProgress();writeEliminated();$("reset-modal").classList.add("hidden");renderDashboard();updateErrorCount(0);if(state.subject){buildQuestionIndex();renderQuestion()}notify("Progresso apagado. Você pode recomeçar.")});
+$("backup-export").addEventListener("click",()=>{const payload={app:"Atlas",version:1,exportedAt:new Date().toISOString(),progress:state.progress};const blob=new Blob([JSON.stringify(payload,null,2)],{type:"application/json"});const url=URL.createObjectURL(blob);const a=document.createElement("a");a.href=url;a.download="atlas-backup.json";a.click();URL.revokeObjectURL(url);notify("Backup exportado.")});
+$("backup-import").addEventListener("change",async event=>{const file=event.target.files?.[0];if(!file)return;try{const payload=JSON.parse(await file.text());if(!payload.progress||typeof payload.progress!=="object")throw new Error("Arquivo de backup inválido.");state.progress=payload.progress;writeProgress();renderDashboard();updateErrorCount(collectErrors().length);if(state.subject){buildQuestionIndex();renderQuestion()}notify("Backup restaurado.")}catch(error){notify(error.message)}event.target.value=""});
+$("reset-modal").addEventListener("click",event=>{if(event.target===$("reset-modal"))$("reset-modal").classList.add("hidden")});
+start();
