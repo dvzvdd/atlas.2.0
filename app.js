@@ -87,6 +87,15 @@ function renderDashboard(){
  }
  const focus=ranked[0];
  $("global-description").textContent=stats.answered?`${stats.correct} acertos em ${stats.answered} questões respondidas.`:"Responda às primeiras questões para começar a medir seu desempenho.";
+ const tableBody=$("performance-table-body"),tableFoot=$("performance-table-foot");
+ tableBody.innerHTML="";
+ for(const subject of SUBJECTS){
+  const s=stats.subjects[subject.id],percentage=s.answered?Math.round(s.correct/s.answered*100):0;
+  const row=document.createElement("tr");
+  row.innerHTML=`<td>${escapeHTML(s.title)}</td><td>${s.answered}</td><td>${s.correct}</td><td><span class="table-average">${s.answered?percentage+"%":"—"}</span></td>`;
+  tableBody.append(row);
+ }
+ tableFoot.innerHTML=`<tr><th>Geral</th><th>${stats.answered}</th><th>${stats.correct}</th><th><span class="table-average">${stats.accuracy}%</span></th></tr>`;
 }
 function collectErrors(){
  const errors=[];
