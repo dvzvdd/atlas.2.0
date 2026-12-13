@@ -38,3 +38,9 @@ html,body{margin:0;min-height:100%;width:100%;overflow-x:hidden}body{background:
 .answer-option.eliminated .answer-letter{background:#eceef1;color:#9ba1ac}
 .answer-option.eliminated .eliminate-option{background:#fff0f1;border-color:#efc4c8;color:#c34e5b}
 .answer-option.eliminated:hover:not(:disabled){border-color:#d5d8de;background:#f4f5f6}
+
+/* Seleção e confirmação da resposta */
+.answer-option.selected{border-color:#5368d7;background:#f2f4ff;box-shadow:0 0 0 2px #5368d71c}
+.answer-option.selected .answer-letter{background:#5368d7;color:#fff}
+.confirm-answer{margin-top:15px;min-width:190px}
+.confirm-answer.hidden{display:none}

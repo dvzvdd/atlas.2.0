@@ -6,7 +6,7 @@ const SUBJECTS=[
 ];
 const KEY="atlas_study_progress_v1";
 const ELIMINATION_KEY="atlas_eliminated_options_v1";
-const state={banks:{},subject:null,questions:[],index:0,progress:readProgress(),eliminated:readEliminated(),errorFilter:"all"};
+const state={banks:{},subject:null,questions:[],index:0,progress:readProgress(),eliminated:readEliminated(),errorFilter:"all",selectedChoice:null};
 function readEliminated(){try{return JSON.parse(localStorage.getItem(ELIMINATION_KEY)||"{}")}catch{return {}}}
 function writeEliminated(){localStorage.setItem(ELIMINATION_KEY,JSON.stringify(state.eliminated))}
 function eliminatedFor(question){return state.eliminated[`${state.subject.id}:${question.id}`]||[]}
@@ -129,7 +129,7 @@ function buildQuestionIndex(){
  state.questions.forEach((q,index)=>{const button=document.createElement("button");button.className="index-button";button.textContent=String(q.number).padStart(2,"0");button.id=`index-${index}`;button.addEventListener("click",()=>{state.index=index;renderQuestion()});container.append(button)});
 }
 function renderQuestion(){
- const q=state.questions[state.index],record=currentAnswer(q);
+ const q=state.questions[state.index],record=currentAnswer(q);state.selectedChoice=null;
  const completed=subjectAnsweredCount(state.subject.id);
  $("index-count").textContent=`${completed} / ${state.questions.length}`;$("completion-value").textContent=Math.round(completed/state.questions.length*100)+"%";
  $("module-label").textContent=q.module||"GERAL";$("question-label").textContent=`QUESTÃO ${String(q.number).padStart(2,"0")}`;
@@ -140,13 +140,15 @@ function renderQuestion(){
   const isEliminated=eliminatedFor(q).includes(letter);
   button.className="answer-option"+(isEliminated?" eliminated":"");
   button.innerHTML=`<span class="answer-letter">${letter}</span><span class="answer-text">${escapeHTML(text)}</span><span class="eliminate-option" role="button" tabindex="0" aria-label="${isEliminated?"Restaurar":"Eliminar"} alternativa ${letter}" title="${isEliminated?"Restaurar alternativa":"Marcar como eliminada"}">${isEliminated?"×":"X"}</span>`;
-  button.addEventListener("click",()=>answer(letter));
+  button.addEventListener("click",()=>selectAnswer(letter));
   const eliminate=button.querySelector(".eliminate-option");
   eliminate.addEventListener("click",event=>{event.stopPropagation();if(!record)toggleEliminated(q,letter)});
   eliminate.addEventListener("keydown",event=>{if((event.key==="Enter"||event.key===" ")&&!record){event.preventDefault();event.stopPropagation();toggleEliminated(q,letter)}});
   if(record)eliminate.style.display="none";
   options.append(button);
  });
+ $("confirm-answer").disabled=true;
+ $("confirm-answer").classList.toggle("hidden",!!record);
  $("answer-feedback").className="answer-feedback hidden";$("answer-feedback").innerHTML="";
  $("retry-button").classList.toggle("hidden",!(record&&subjectIsComplete()));
  if(record){displayResult(q,record);$("continue-button").disabled=false;$("save-message").textContent="Resposta recuperada do armazenamento local."}
@@ -155,6 +157,21 @@ function renderQuestion(){
  document.querySelectorAll(".index-button").forEach((button,index)=>{button.classList.toggle("current",index===state.index);button.classList.toggle("done",!!currentAnswer(state.questions[index]))});
  $("index-"+state.index)?.scrollIntoView({block:"nearest",inline:"nearest"});
 }
+function selectAnswer(choice){
+ const q=state.questions[state.index];
+ if(currentAnswer(q))return;
+ if(eliminatedFor(q).includes(choice)){notify("Essa alternativa foi eliminada. Restaure-a pelo X para selecioná-la.");return}
+ state.selectedChoice=choice;
+ document.querySelectorAll(".answer-option").forEach(button=>{
+  button.classList.toggle("selected",button.querySelector(".answer-letter")?.textContent===choice);
+ });
+ $("confirm-answer").disabled=false;
+}
+$("confirm-answer").addEventListener("click",()=>{
+ if(!state.selectedChoice)return;
+ answer(state.selectedChoice);
+ $("confirm-answer").classList.add("hidden");
+});
 function displayResult(q,record){
  document.querySelectorAll(".answer-option").forEach((button,index)=>{button.disabled=true;const letter=Object.keys(q.options)[index];if(letter===q.correct)button.classList.add("correct");if(letter===record.choice&&!record.correct)button.classList.add("incorrect")});
  const feedback=$("answer-feedback");feedback.className="answer-feedback "+(record.correct?"good":"bad");
@@ -162,7 +179,7 @@ function displayResult(q,record){
 }
 function answer(choice){
  const q=state.questions[state.index];if(currentAnswer(q))return;
- const record={choice,correct:choice===q.correct,answeredAt:new Date().toISOString()};
+ const record={choice,correct:choice===q.correct,answeredAt:new Date().toISOString()};state.selectedChoice=null;
  if(!state.progress[state.subject.id])state.progress[state.subject.id]={};
  state.progress[state.subject.id][q.id]=record;writeProgress();displayResult(q,record);
  $("retry-button").classList.toggle("hidden",!subjectIsComplete());$("continue-button").disabled=false;$("save-message").textContent="✓ Resposta salva neste navegador.";
