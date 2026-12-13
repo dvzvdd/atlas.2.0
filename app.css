@@ -155,3 +155,27 @@ body[data-theme="dark"] .unmark-question-button{border-color:var(--line);color:#
 .module-stat-row small{color:var(--muted);font-size:10px}
 body[data-theme="dark"] .completion-pill{background:#203d37;color:#8bd1b5}
 @media(max-width:760px){.subject-stats{padding:16px}.subject-stats-summary{grid-template-columns:repeat(2,minmax(0,1fr))}.subject-charts{grid-template-columns:1fr}.result-chart{justify-content:space-around}}
+
+/* Nova área de revisão por matéria */
+.study-review-selector{display:flex;flex-direction:column;gap:8px;max-width:460px;margin:18px 0 24px;padding:18px;border:1px solid var(--line);border-radius:13px;background:var(--surface)}
+.study-review-selector label{font-size:12px;font-weight:800;color:var(--ink)}
+.study-review-selector select{width:100%;padding:12px 14px;border:1px solid var(--line);border-radius:9px;background:var(--surface);color:var(--ink);font:inherit;font-size:13px}
+.study-review-heading{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;margin:8px 0 18px}
+.study-review-heading h2{margin:5px 0;color:var(--ink);font-size:24px}
+.study-review-heading p{margin:0;color:var(--muted);font-size:12px}
+.study-review-module{margin:12px 0;border:1px solid var(--line);border-radius:13px;background:var(--surface);overflow:hidden}
+.study-review-module>summary{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:16px 18px;color:var(--ink);font-size:13px;font-weight:800;cursor:pointer;list-style:none}
+.study-review-module>summary::-webkit-details-marker{display:none}
+.study-review-module>summary:after{content:"+";font-size:18px;color:var(--muted)}
+.study-review-module[open]>summary:after{content:"−"}
+.study-review-module>summary small{margin-left:auto;color:var(--muted);font-size:10px;font-weight:600}
+.study-review-topics{padding:0 16px 16px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.study-review-topic{padding:15px;border:1px solid var(--line);border-radius:10px;background:var(--surface)}
+.study-review-topic-meta{font-size:9px;letter-spacing:.7px;font-weight:800;color:var(--muted)}
+.study-review-topic h3{margin:7px 0;font-size:13px;color:var(--ink)}
+.study-review-question{font-size:11px;line-height:1.55;color:var(--muted);white-space:pre-line}
+.study-review-key{margin-top:10px;padding:11px;border-radius:8px;background:var(--surface-2,#f4f6fa)}
+.study-review-key b{font-size:10px;color:var(--accent,#5368d7)}
+.study-review-key p{margin:5px 0 0;color:var(--ink);font-size:11px;line-height:1.55}
+body[data-theme="dark"] .study-review-key{background:#202b3b}
+@media(max-width:760px){.study-review-topics{grid-template-columns:1fr}.study-review-heading{flex-direction:column}}

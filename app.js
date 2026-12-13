@@ -119,7 +119,7 @@ function collectErrors(){
 }
 function showErrors(filter="all"){
  state.errorFilter=filter;
- $("dashboard").classList.add("hidden");$("study-page").classList.add("hidden");$("review-page").classList.add("hidden");$("errors-page").classList.remove("hidden");$("top-title").textContent="Meus erros";
+ $("dashboard").classList.add("hidden");$("study-page").classList.add("hidden");$("study-review-page").classList.add("hidden");$("review-page").classList.add("hidden");$("errors-page").classList.remove("hidden");$("top-title").textContent="Meus erros";
  const errors=collectErrors();$("errors-total").textContent=`${errors.length} ${errors.length===1?"erro":"erros"}`;
  const filters=$("error-filters");filters.innerHTML="";
  const choices=[{id:"all",label:"Todas" },...SUBJECTS.map(s=>({id:s.id,label:s.title}))];
@@ -143,7 +143,7 @@ function showErrors(filter="all"){
  updateErrorCount(errors.length);
 }
 function showReview(){
- $("dashboard").classList.add("hidden");$("study-page").classList.add("hidden");$("errors-page").classList.add("hidden");$("review-page").classList.remove("hidden");$("top-title").textContent="Questões marcadas para revisão";
+ $("dashboard").classList.add("hidden");$("study-page").classList.add("hidden");$("study-review-page").classList.add("hidden");$("errors-page").classList.add("hidden");$("review-page").classList.remove("hidden");$("top-title").textContent="Questões marcadas para revisão";
  const entries=Object.values(state.review),list=$("review-list");list.innerHTML="";
  $("review-total").textContent=`${entries.length} ${entries.length===1?"questão marcada":"questões marcadas"}`;
  if(!entries.length){list.innerHTML=`<div class="errors-empty"><div class="empty-mark">☆</div><h3>Nenhuma questão marcada</h3><p>Use “Marcar para revisão” durante os estudos para guardar questões que deseja rever depois.</p></div>`;return}
@@ -187,9 +187,34 @@ function renderSubjectStats(){
  });
  panel.classList.remove("hidden");
 }
+function showStudyReview(){
+ $("dashboard").classList.add("hidden");$("study-page").classList.add("hidden");$("errors-page").classList.add("hidden");$("review-page").classList.add("hidden");$("study-review-page").classList.remove("hidden");
+ $("top-title").textContent="Revisão";
+ const selector=$("study-review-subject");
+ if(!selector.value){$("study-review-output").innerHTML=`<div class="errors-empty"><div class="empty-mark">▤</div><h3>Escolha uma matéria</h3><p>O Atlas vai montar uma revisão com os conteúdos e explicações do material de cada matéria.</p></div>`}
+ else renderStudyReview(selector.value);
+}
+function renderStudyReview(subjectId){
+ const subject=SUBJECTS.find(item=>item.id===subjectId),questions=state.banks[subjectId]?.questions||[],output=$("study-review-output");
+ if(!subject||!questions.length){output.innerHTML=`<div class="errors-empty"><h3>Conteúdo indisponível</h3><p>Não foi possível carregar a revisão desta matéria.</p></div>`;return}
+ const modules=new Map();
+ questions.forEach(q=>{const name=q.module||"Conteúdos gerais";if(!modules.has(name))modules.set(name,[]);modules.get(name).push(q)});
+ output.innerHTML=`<div class="study-review-heading"><div><span class="eyebrow">${escapeHTML(subject.title.toUpperCase())}</span><h2>Guia de revisão</h2><p>${questions.length} tópicos organizados a partir das questões e explicações desta matéria.</p></div><span class="errors-total">${modules.size} módulos</span></div>`;
+ for(const [module,items] of modules){
+  const section=document.createElement("details");section.className="study-review-module";section.open=modules.size===1;
+  const summary=document.createElement("summary");summary.innerHTML=`<span>${escapeHTML(module)}</span><small>${items.length} tópicos</small>`;section.append(summary);
+  const list=document.createElement("div");list.className="study-review-topics";
+  items.forEach((q,index)=>{
+   const card=document.createElement("article");card.className="study-review-topic";
+   card.innerHTML=`<div class="study-review-topic-meta">TÓPICO ${String(q.number).padStart(2,"0")}</div><h3>${escapeHTML(q.title)}</h3><p class="study-review-question">${escapeHTML(q.statement)}</p><div class="study-review-key"><b>Para lembrar</b><p>${escapeHTML(q.explanation||"Consulte o enunciado e as alternativas desta questão para revisar o conceito.")}</p></div>`;
+   list.append(card);
+  });
+  section.append(list);output.append(section);
+ }
+}
 function openSubject(id){
  state.subject=SUBJECTS.find(s=>s.id===id);state.questions=state.banks[id].questions;state.index=0;
- $("dashboard").classList.add("hidden");$("errors-page").classList.add("hidden");$("review-page").classList.add("hidden");$("study-page").classList.remove("hidden");$("top-title").textContent=state.subject.title;
+ $("dashboard").classList.add("hidden");$("errors-page").classList.add("hidden");$("review-page").classList.add("hidden");$("study-review-page").classList.add("hidden");$("study-page").classList.remove("hidden");$("top-title").textContent=state.subject.title;
  $("study-course").textContent=state.subject.title.toUpperCase();$("study-eyebrow").textContent="SUA SESSÃO DE ESTUDO";$("study-name").textContent=state.subject.title;$("study-desc").textContent="Responda com calma. Seu progresso é salvo automaticamente.";
  buildQuestionIndex();renderQuestion();
  window.scrollTo({top:0,behavior:"smooth"});
@@ -268,8 +293,8 @@ function answer(choice){
 }
 $("retry-button").addEventListener("click",()=>{if(!canRetrySubject(state.subject.id)){notify("Você só poderá refazer questões depois de responder às 100 questões desta matéria.");return}const q=state.questions[state.index];delete state.progress[state.subject.id][q.id];writeProgress();renderQuestion();renderDashboard();notify("Questão liberada para uma nova tentativa.")});
 $("continue-button").addEventListener("click",()=>{if(state.index<state.questions.length-1){state.index++;renderQuestion()}else{goHome();notify("Sessão concluída. Seu progresso está salvo.")}});
-function goHome(){$("study-page").classList.add("hidden");$("errors-page").classList.add("hidden");$("review-page").classList.add("hidden");$("dashboard").classList.remove("hidden");$("top-title").textContent="Visão geral";renderDashboard();window.scrollTo({top:0,behavior:"smooth"})}
-$("back-home").addEventListener("click",goHome);$("home-link").addEventListener("click",goHome);$("errors-link").addEventListener("click",()=>showErrors("all"));$("review-link").addEventListener("click",showReview);$("review-mark-button").addEventListener("click",toggleReviewMark);$("go-home").addEventListener("click",event=>{event.preventDefault();goHome()});
+function goHome(){$("study-page").classList.add("hidden");$("errors-page").classList.add("hidden");$("review-page").classList.add("hidden");$("study-review-page").classList.add("hidden");$("dashboard").classList.remove("hidden");$("top-title").textContent="Visão geral";renderDashboard();window.scrollTo({top:0,behavior:"smooth"})}
+$("back-home").addEventListener("click",goHome);$("home-link").addEventListener("click",goHome);$("errors-link").addEventListener("click",()=>showErrors("all"));$("review-link").addEventListener("click",showReview);$("study-review-link").addEventListener("click",showStudyReview);$("study-review-subject").addEventListener("change",event=>renderStudyReview(event.target.value));$("review-mark-button").addEventListener("click",toggleReviewMark);$("go-home").addEventListener("click",event=>{event.preventDefault();goHome()});
 $("reset-open").addEventListener("click",()=>$("reset-modal").classList.remove("hidden"));
 $("reset-cancel").addEventListener("click",()=>$("reset-modal").classList.add("hidden"));
 $("reset-confirm").addEventListener("click",()=>{state.progress={};state.eliminated={};writeProgress();writeEliminated();$("reset-modal").classList.add("hidden");renderDashboard();updateErrorCount(0);if(state.subject){buildQuestionIndex();renderQuestion()}notify("Progresso apagado. Você pode recomeçar.")});
