@@ -7,6 +7,11 @@ const SUBJECTS=[
 const KEY="atlas_study_progress_v1";
 const ELIMINATION_KEY="atlas_eliminated_options_v1";
 const state={banks:{},subject:null,questions:[],index:0,progress:readProgress(),eliminated:readEliminated(),errorFilter:"all",selectedChoice:null};
+const UI_THEME_KEY="atlas_theme_preference";
+const UI_MENU_KEY="atlas_menu_collapsed";
+function applyTheme(theme){document.body.dataset.theme=theme;localStorage.setItem(UI_THEME_KEY,theme);const button=$("theme-toggle");if(button){button.innerHTML=theme==="dark"?"☀ <span>Tema</span>":"☾ <span>Tema</span>";button.setAttribute("aria-label",theme==="dark"?"Ativar tema claro":"Ativar tema escuro");}}
+function applyMenu(collapsed){document.body.classList.toggle("sidebar-collapsed",collapsed);localStorage.setItem(UI_MENU_KEY,collapsed?"1":"0");const button=$("sidebar-toggle");if(button){button.textContent=collapsed?"☰":"‹";button.title=collapsed?"Expandir menu":"Recolher menu";button.setAttribute("aria-label",button.title);}}
+
 function readEliminated(){try{return JSON.parse(localStorage.getItem(ELIMINATION_KEY)||"{}")}catch{return {}}}
 function writeEliminated(){localStorage.setItem(ELIMINATION_KEY,JSON.stringify(state.eliminated))}
 function eliminatedFor(question){return state.eliminated[`${state.subject.id}:${question.id}`]||[]}
@@ -197,4 +202,8 @@ $("reset-confirm").addEventListener("click",()=>{state.progress={};state.elimina
 $("backup-export").addEventListener("click",()=>{const payload={app:"Atlas",version:1,exportedAt:new Date().toISOString(),progress:state.progress};const blob=new Blob([JSON.stringify(payload,null,2)],{type:"application/json"});const url=URL.createObjectURL(blob);const a=document.createElement("a");a.href=url;a.download="atlas-backup.json";a.click();URL.revokeObjectURL(url);notify("Backup exportado.")});
 $("backup-import").addEventListener("change",async event=>{const file=event.target.files?.[0];if(!file)return;try{const payload=JSON.parse(await file.text());if(!payload.progress||typeof payload.progress!=="object")throw new Error("Arquivo de backup inválido.");state.progress=payload.progress;writeProgress();renderDashboard();updateErrorCount(collectErrors().length);if(state.subject){buildQuestionIndex();renderQuestion()}notify("Backup restaurado.")}catch(error){notify(error.message)}event.target.value=""});
 $("reset-modal").addEventListener("click",event=>{if(event.target===$("reset-modal"))$("reset-modal").classList.add("hidden")});
+applyTheme(localStorage.getItem(UI_THEME_KEY)||"light");
+applyMenu(localStorage.getItem(UI_MENU_KEY)==="1");
+$("theme-toggle").addEventListener("click",()=>applyTheme(document.body.dataset.theme==="dark"?"light":"dark"));
+$("sidebar-toggle").addEventListener("click",()=>applyMenu(!document.body.classList.contains("sidebar-collapsed")));
 start();
