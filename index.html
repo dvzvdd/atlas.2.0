@@ -20,6 +20,7 @@
     <button class="side-link" id="errors-link"><span class="side-icon">!</span> Meus erros <span class="nav-error-count" id="nav-error-count">0</span></button>
     <button class="side-link" id="review-link"><span class="side-icon">☆</span> Questões marcadas para revisão <span class="nav-error-count" id="nav-review-count">0</span></button>
     <button class="side-link" id="study-review-link"><span class="side-icon">▤</span> Revisão</button>
+    <button class="side-link" id="written-link"><span class="side-icon">✎</span> Questões escritas</button>
     <div class="side-caption subjects-caption">SUAS MATÉRIAS</div>
     <nav id="subject-nav" class="subject-nav"></nav>
     <div class="sidebar-bottom">
@@ -125,6 +126,24 @@
       </div>
       <div id="study-review-output" class="study-review-output">
         <div class="errors-empty"><div class="empty-mark">▤</div><h3>Escolha uma matéria</h3><p>O Atlas vai montar uma revisão com os conteúdos e explicações do material de cada matéria.</p></div>
+      </div>
+    </section>
+
+    <section id="written-page" class="page hidden">
+      <div class="section-head errors-page-head">
+        <div><div class="eyebrow">RESPOSTAS DISCURSIVAS</div><h2>Questões escritas</h2><p>Responda com suas palavras. Suas respostas ficam salvas neste navegador.</p></div>
+      </div>
+      <div class="study-review-selector">
+        <label for="written-subject">Escolha a matéria</label>
+        <select id="written-subject">
+          <option value="">Selecione uma matéria</option>
+          <option value="logic">Lógica e Programação</option>
+          <option value="frontend">Front End</option>
+          <option value="physics">Física</option>
+        </select>
+      </div>
+      <div id="written-output" class="written-output">
+        <div class="errors-empty"><div class="empty-mark">✎</div><h3>Escolha uma matéria</h3><p>As questões discursivas foram montadas com base nos conteúdos das questões objetivas do Atlas.</p></div>
       </div>
     </section>
 

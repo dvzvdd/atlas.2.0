@@ -1,0 +1,290 @@
+{
+  "frontend": {
+    "id": "frontend",
+    "title": "Front End",
+    "questions": [
+      {
+        "id": "frontend-001",
+        "number": 1,
+        "title": "O que é JavaScript",
+        "module": "1 — Introdução ao JavaScript (Questões 01 a 10)",
+        "prompt": "Com suas palavras, explique o conteúdo avaliado em “O que é JavaScript”. Use a situação abaixo como referência: O que é JavaScript no contexto do desenvolvimento web moderno?",
+        "reference_answer": "JavaScript é uma linguagem interpretada/executada no navegador que dá interatividade e lógica às páginas web.",
+        "source_question": "frontend-001"
+      },
+      {
+        "id": "frontend-002",
+        "number": 2,
+        "title": "Para que serve JavaScript no desenvolvimento Front End",
+        "module": "1 — Introdução ao JavaScript (Questões 01 a 10)",
+        "prompt": "Com suas palavras, explique o conteúdo avaliado em “Para que serve JavaScript no desenvolvimento Front End”. Use a situação abaixo como referência: Qual das alternativas apresenta uma função típica do JavaScript no Front End?",
+        "reference_answer": "No Front End, JavaScript manipula o DOM, responde a eventos do usuário, valida entradas e atualiza a interface dinamicamente.",
+        "source_question": "frontend-002"
+      },
+      {
+        "id": "frontend-003",
+        "number": 3,
+        "title": "Integração entre HTML, CSS e JavaScript",
+        "module": "1 — Introdução ao JavaScript (Questões 01 a 10)",
+        "prompt": "Com suas palavras, explique o conteúdo avaliado em “Integração entre HTML, CSS e JavaScript”. Use a situação abaixo como referência: Em uma aplicação web Front End, como HTML, CSS e JavaScript costumam trabalhar juntos?",
+        "reference_answer": "HTML estrutura, CSS estiliza e JavaScript adiciona comportamento dinâmico.",
+        "source_question": "frontend-003"
+      },
+      {
+        "id": "frontend-004",
+        "number": 4,
+        "title": "Integração entre HTML, CSS e JavaScript",
+        "module": "1 — Introdução ao JavaScript (Questões 01 a 10)",
+        "prompt": "Com suas palavras, explique o conteúdo avaliado em “Integração entre HTML, CSS e JavaScript”. Use a situação abaixo como referência: Qual é a forma recomendada de vincular um arquivo JavaScript externo chamado app.js ao final do <body> de um documento HTML?",
+        "reference_answer": "A tag <script src=\"app.js\"></script> inclui um arquivo JavaScript externo.",
+        "source_question": "frontend-004"
+      },
+      {
+        "id": "frontend-005",
+        "number": 5,
+        "title": "Funcionamento básico do JavaScript",
+        "module": "1 — Introdução ao JavaScript (Questões 01 a 10)",
+        "prompt": "Com suas palavras, explique o conteúdo avaliado em “Funcionamento básico do JavaScript”. Use a situação abaixo como referência: Considere o código HTML abaixo: <button id=\"btn-acao\">Clique aqui</button> <script src=\"script.js\"></script> Por que colocar <script src=\"script.js\"></script> ao final do <body> é uma prática comum em projetos Front End?",
+        "reference_answer": "Colocar o <script> ao final do <body> garante que os elementos anteriores já existam no DOM quando o script for executado.",
+        "source_question": "frontend-005"
+      },
+      {
+        "id": "frontend-006",
+        "number": 6,
+        "title": "Funcionamento básico do JavaScript",
+        "module": "1 — Introdução ao JavaScript (Questões 01 a 10)",
+        "prompt": "Com suas palavras, explique o conteúdo avaliado em “Funcionamento básico do JavaScript”. Use a situação abaixo como referência: Observe o trecho de código JavaScript: console.log(\"Início\"); console.log(\"Meio\"); console.log(\"Fim\"); O que acontece quando esse código é executado no navegador?",
+        "reference_answer": "Os três console.log executam em ordem sequencial, imprimindo \"Início\" , \"Meio\" e \"Fim\" .",
+        "source_question": "frontend-006"
+      },
+      {
+        "id": "frontend-007",
+        "number": 7,
+        "title": "O que é JavaScript",
+        "module": "1 — Introdução ao JavaScript (Questões 01 a 10)",
+        "prompt": "Com suas palavras, explique o conteúdo avaliado em “O que é JavaScript”. Use a situação abaixo como referência: Qual afirmação descreve corretamente o ambiente de execução padrão do JavaScript no Front End?",
+        "reference_answer": "Nos navegadores, o JavaScript roda no motor JS integrado (como V8, SpiderMonkey, JavaScriptCore). Lista de 100 Exercícios — Recuperação Final de Desenvolvimento Front End (JS) Page 27 of 31",
+        "source_question": "frontend-007"
+      },
+      {
+        "id": "frontend-008",
+        "number": 8,
+        "title": "Integração entre HTML, CSS e JavaScript",
+        "module": "1 — Introdução ao JavaScript (Questões 01 a 10)",
+        "prompt": "Com suas palavras, explique o conteúdo avaliado em “Integração entre HTML, CSS e JavaScript”. Use a situação abaixo como referência: Um aluno altera a classe de um elemento HTML via JavaScript para aplicar um novo visual definido em um arquivo .css . Qual relação entre as tecnologias está ocorrendo?",
+        "reference_answer": "O JavaScript altera classes/elementos no DOM e o CSS define como esses estados visuais são renderizados.",
+        "source_question": "frontend-008"
+      },
+      {
+        "id": "frontend-009",
+        "number": 9,
+        "title": "Funcionamento básico do JavaScript",
+        "module": "1 — Introdução ao JavaScript (Questões 01 a 10)",
+        "prompt": "Com suas palavras, explique o conteúdo avaliado em “Funcionamento básico do JavaScript”. Use a situação abaixo como referência: Dado o código abaixo: // Mensagem inicial para o usuário alert(\"Bem-vindo ao sistema!\"); Qual é o papel da primeira linha no funcionamento do código?",
+        "reference_answer": "Linhas iniciadas com // são comentários de linha única e não são executadas.",
+        "source_question": "frontend-009"
+      },
+      {
+        "id": "frontend-010",
+        "number": 10,
+        "title": "Para que serve JavaScript no desenvolvimento Front End",
+        "module": "1 — Introdução ao JavaScript (Questões 01 a 10)",
+        "prompt": "Com suas palavras, explique o conteúdo avaliado em “Para que serve JavaScript no desenvolvimento Front End”. Use a situação abaixo como referência: Em uma página de cadastro de alunos, qual tarefa é tipicamente executada com JavaScript no lado do cliente?",
+        "reference_answer": "Validações de campos e mensagens de feedback na tela são tarefas clássicas de JavaScript no Front End.",
+        "source_question": "frontend-010"
+      }
+    ]
+  },
+  "logic": {
+    "id": "logic",
+    "title": "Lógica e Programação",
+    "questions": [
+      {
+        "id": "logic-001",
+        "number": 1,
+        "title": "Definição e Objetivo de Métodos",
+        "module": "1 — Modularização e Criação de Métodos (Questões 01 a 35)",
+        "prompt": "Com suas palavras, explique o conteúdo avaliado em “Definição e Objetivo de Métodos”. Use a situação abaixo como referência: Na programação em C#, qual é a principal finalidade da criação de métodos dentro de uma classe?",
+        "reference_answer": "Métodos dividem o código em blocos menores e reutilizáveis (modularização).",
+        "source_question": "logic-001"
+      },
+      {
+        "id": "logic-002",
+        "number": 2,
+        "title": "Estrutura de um Método",
+        "module": "1 — Modularização e Criação de Métodos (Questões 01 a 35)",
+        "prompt": "Com suas palavras, explique o conteúdo avaliado em “Estrutura de um Método”. Use a situação abaixo como referência: Todo método em C# é dividido estruturalmente em duas partes fundamentais. Quais são elas?",
+        "reference_answer": "A estrutura de um método é formada pela assinatura (cabeçalho) e pelo corpo ({ ... }).",
+        "source_question": "logic-002"
+      },
+      {
+        "id": "logic-003",
+        "number": 3,
+        "title": "Visibilidade de Métodos",
+        "module": "1 — Modularização e Criação de Métodos (Questões 01 a 35)",
+        "prompt": "Com suas palavras, explique o conteúdo avaliado em “Visibilidade de Métodos”. Use a situação abaixo como referência: Qual modificador de visibilidade deve ser utilizado na assinatura de um método quando se deseja que ele seja acessado apenas dentro da própria classe onde foi declarado?",
+        "reference_answer": "private restringe o acesso ao interior da própria classe.",
+        "source_question": "logic-003"
+      },
+      {
+        "id": "logic-004",
+        "number": 4,
+        "title": "Tipo de Retorno void",
+        "module": "1 — Modularização e Criação de Métodos (Questões 01 a 35)",
+        "prompt": "Com suas palavras, explique o conteúdo avaliado em “Tipo de Retorno void”. Use a situação abaixo como referência: Quando um método em C# é declarado com o tipo de retorno void, isso significa que:",
+        "reference_answer": "void indica ausência de retorno de valor.",
+        "source_question": "logic-004"
+      },
+      {
+        "id": "logic-005",
+        "number": 5,
+        "title": "Identificação de Assinatura Correta",
+        "module": "1 — Modularização e Criação de Métodos (Questões 01 a 35)",
+        "prompt": "Com suas palavras, explique o conteúdo avaliado em “Identificação de Assinatura Correta”. Use a situação abaixo como referência: explique e justifique a alternativa que apresenta uma assinatura de método escrita corretamente em C# para um método público, sem retorno, que recebe um número inteiro chamado quantidade:",
+        "reference_answer": "Ordem correta da assinatura: visibilidade (public), tipo de retorno (void), nome (AtualizarEstoque) e parâmetro (int quantidade).",
+        "source_question": "logic-005"
+      },
+      {
+        "id": "logic-006",
+        "number": 6,
+        "title": "Parâmetros de Entrada",
+        "module": "1 — Modularização e Criação de Métodos (Questões 01 a 35)",
+        "prompt": "Com suas palavras, explique o conteúdo avaliado em “Parâmetros de Entrada”. Use a situação abaixo como referência: Sobre os parâmetros de entrada definidos na assinatura de um método em C#, é correto afirmar que:",
+        "reference_answer": "Parâmetros são entradas opcionais na definição; quando existem, recebem valores na chamada.",
+        "source_question": "logic-006"
+      },
+      {
+        "id": "logic-007",
+        "number": 7,
+        "title": "Variáveis Locais",
+        "module": "1 — Modularização e Criação de Métodos (Questões 01 a 35)",
+        "prompt": "Com suas palavras, explique o conteúdo avaliado em “Variáveis Locais”. Use a situação abaixo como referência: Uma variável declarada no interior do corpo de um método (entre { e }) é classificada como:",
+        "reference_answer": "Variáveis criadas dentro de um método são locais e existem apenas no escopo desse método.",
+        "source_question": "logic-007"
+      },
+      {
+        "id": "logic-008",
+        "number": 8,
+        "title": "Uso da Instrução return",
+        "module": "1 — Modularização e Criação de Métodos (Questões 01 a 35)",
+        "prompt": "Com suas palavras, explique o conteúdo avaliado em “Uso da Instrução return”. Use a situação abaixo como referência: Em um método cuja assinatura inicia com public double CalcularTotal(...), qual é o papel da instrução return?",
+        "reference_answer": "return encerra o método e devolve o valor compatível com o tipo declarado (double).",
+        "source_question": "logic-008"
+      },
+      {
+        "id": "logic-009",
+        "number": 9,
+        "title": "Tipos de Retorno em C#",
+        "module": "1 — Modularização e Criação de Métodos (Questões 01 a 35)",
+        "prompt": "Com suas palavras, explique o conteúdo avaliado em “Tipos de Retorno em C#”. Use a situação abaixo como referência: Observe o fragmento de código abaixo: public ????? VerificarEstoqueMinimo(int qtd) { if (qtd < 5) return true; else return false; } Qual tipo de retorno deve substituir ????? para que o código compile corretamente?",
+        "reference_answer": "Como o método retorna true ou false, o tipo de retorno deve ser bool.",
+        "source_question": "logic-009"
+      },
+      {
+        "id": "logic-010",
+        "number": 10,
+        "title": "Chamada de Método",
+        "module": "1 — Modularização e Criação de Métodos (Questões 01 a 35)",
+        "prompt": "Com suas palavras, explique o conteúdo avaliado em “Chamada de Método”. Use a situação abaixo como referência: Suponha que existe um objeto instanciado chamado calc pertencente à classe Calculadora, a qual possui o método public int Somar(int a, int b). Qual alternativa mostra a chamada correta desse método?",
+        "reference_answer": "A chamada usa objeto.Metodo(argumentos) e atribui o resultado a uma variável compatível.",
+        "source_question": "logic-010"
+      }
+    ]
+  },
+  "physics": {
+    "id": "physics",
+    "title": "Física",
+    "questions": [
+      {
+        "id": "physics-001",
+        "number": 1,
+        "title": "Dualidade da luz",
+        "module": "I — ÓPTICA: Dualidade, Fontes, Meios e Princípios (Questões 01 a 25)",
+        "prompt": "Com suas palavras, explique o conteúdo avaliado em “Dualidade da luz”. Use a situação abaixo como referência: Na Física Moderna, a luz apresenta comportamento dual, manifestando propriedades ondulatórias ou corpusculares conforme o fenômeno observado. Explique quais conceitos estão envolvidos e justifique, respectivamente, um fenômeno explicado pelo modelo corpuscular (fótons) e um explicado pelo modelo ondulatório:",
+        "reference_answer": "O efeito fotoelétrico evidencia o comportamento corpuscular (fótons); a difração evidencia o comportamento ondulatório.",
+        "source_question": "physics-001"
+      },
+      {
+        "id": "physics-002",
+        "number": 2,
+        "title": "Efeito fotoelétrico e fótons",
+        "module": "I — ÓPTICA: Dualidade, Fontes, Meios e Princípios (Questões 01 a 25)",
+        "prompt": "Com suas palavras, explique o conteúdo avaliado em “Efeito fotoelétrico e fótons”. Use a situação abaixo como referência: Sobre a interpretação quântica de Albert Einstein para o efeito fotoelétrico (1905), analise as afirmações: I. Cada fóton transporta uma quantidade discreta de energia proporcional à frequência da radiação. II. Aumentar a intensidade de um feixe monocromático significa aumentar o número de fótons incidentes por segundo, e não a energia individual de cada fóton. III. Se a frequência da luz for menor que a frequência de corte do metal, basta aumentar muito o brilho da lâmpada para arrancar elétrons.",
+        "reference_answer": "I e II estão corretas (E = h·f e intensidade proporcional ao nº de fótons). III é falsa pois abaixo da frequência de corte não há emissão.",
+        "source_question": "physics-002"
+      },
+      {
+        "id": "physics-003",
+        "number": 3,
+        "title": "Meios de propagação da luz",
+        "module": "I — ÓPTICA: Dualidade, Fontes, Meios e Princípios (Questões 01 a 25)",
+        "prompt": "Com suas palavras, explique o conteúdo avaliado em “Meios de propagação da luz”. Use a situação abaixo como referência: Um vidro fosco usado em janelas de banheiros permite que a claridade entre no ambiente, mas impede distinguir com nitidez os contornos de uma pessoa do lado de fora. Esse vidro comporta-se como um meio:",
+        "reference_answer": "Meios translúcidos permitem passagem irregular da luz, impedindo visualização nítida.",
+        "source_question": "physics-003"
+      },
+      {
+        "id": "physics-004",
+        "number": 4,
+        "title": "Meios de propagação da luz",
+        "module": "I — ÓPTICA: Dualidade, Fontes, Meios e Princípios (Questões 01 a 25)",
+        "prompt": "Com suas palavras, explique o conteúdo avaliado em “Meios de propagação da luz”. Use a situação abaixo como referência: Uma chapa de aço polido de 5 mm de espessura não permite que a luz a atravesse, refletindo ou absorvendo toda a radiação visível incidente. Na Óptica Geométrica, essa chapa é classificada como um meio:",
+        "reference_answer": "Meios opacos não permitem a propagação da luz visível através deles.",
+        "source_question": "physics-004"
+      },
+      {
+        "id": "physics-005",
+        "number": 5,
+        "title": "Dispersão da luz branca",
+        "module": "I — ÓPTICA: Dualidade, Fontes, Meios e Princípios (Questões 01 a 25)",
+        "prompt": "Com suas palavras, explique o conteúdo avaliado em “Dispersão da luz branca”. Use a situação abaixo como referência: Ao atravessar um prisma de cristal, um feixe estreito de luz solar branca separa-se nas cores do espectro visível, sendo a luz violeta mais desviada que a luz vermelha. Isso ocorre porque, no interior do cristal:",
+        "reference_answer": "O índice de refração do vidro depende da frequência (dispersão), sendo maior para o violeta (maior desvio).",
+        "source_question": "physics-005"
+      },
+      {
+        "id": "physics-006",
+        "number": 6,
+        "title": "Fontes de luz primária e secundária",
+        "module": "I — ÓPTICA: Dualidade, Fontes, Meios e Princípios (Questões 01 a 25)",
+        "prompt": "Com suas palavras, explique o conteúdo avaliado em “Fontes de luz primária e secundária”. Use a situação abaixo como referência: Em uma sala iluminada apenas por um refletor de luz branca, uma bandeira totalmente azul é vista pela plateia nessa cor. Fisicamente, a bandeira comporta-se como:",
+        "reference_answer": "Corpos iluminados são fontes secundárias; a bandeira azul reflete difusamente a luz azul e absorve as demais. Lista de 100 Exercícios — Recuperação Final de Física (2ª Série • Colégio Cotemig) Page 25 of 29",
+        "source_question": "physics-006"
+      },
+      {
+        "id": "physics-007",
+        "number": 7,
+        "title": "Fontes de luz e visão",
+        "module": "I — ÓPTICA: Dualidade, Fontes, Meios e Princípios (Questões 01 a 25)",
+        "prompt": "Com suas palavras, explique o conteúdo avaliado em “Fontes de luz e visão”. Use a situação abaixo como referência: Dentro de uma câmara escura hermeticamente fechada, sem nenhuma fonte emissora de luz no interior, colocam-se uma folha de papel branco, um espelho plano e um anel de ouro. Após 10 minutos no escuro absoluto, um observador no interior da sala enxergará:",
+        "reference_answer": "Sem fonte de luz, não há raios luminosos refletidos pelos objetos até os olhos do observador.",
+        "source_question": "physics-007"
+      },
+      {
+        "id": "physics-008",
+        "number": 8,
+        "title": "Câmara escura de orifício (Base Q.07)",
+        "module": "I — ÓPTICA: Dualidade, Fontes, Meios e Princípios (Questões 01 a 25)",
+        "prompt": "Com suas palavras, explique o conteúdo avaliado em “Câmara escura de orifício (Base Q.07)”. Use a situação abaixo como referência: Uma vela acesa é posicionada diante do pequeno orifício de uma câmara escura de papelão, formando uma imagem projetada sobre o anteparo translúcido no fundo da caixa. Em relação à chama real da vela, a imagem projetada é:",
+        "reference_answer": "Na câmara escura de orifício, os raios cruzam o furo em linha reta, projetando imagem real, invertida e menor.",
+        "source_question": "physics-008"
+      },
+      {
+        "id": "physics-009",
+        "number": 9,
+        "title": "Câmara escura de orifício (Base Q.08)",
+        "module": "I — ÓPTICA: Dualidade, Fontes, Meios e Princípios (Questões 01 a 25)",
+        "prompt": "Com suas palavras, explique o conteúdo avaliado em “Câmara escura de orifício (Base Q.08)”. Use a situação abaixo como referência: A luz da Lua Cheia penetra por um pequeno orifício no teto de um galpão escuro quando a Lua está a pino. Sabendo que o raio da Lua é aproximadamente 1.700 km e sua distância até a Terra é 3,4 × 105 km, qual será o raio da imagem circular projetada no piso, situado a 6,0 m abaixo do orifício?",
+        "reference_answer": "Rimg / 6,0 = 1.700 / (3,4 × 105) ⇒ Rimg = 6,0 × 0,005 = 0,03 m = 3,0 cm.",
+        "source_question": "physics-009"
+      },
+      {
+        "id": "physics-010",
+        "number": 10,
+        "title": "Câmara escura de orifício (Base Q.08)",
+        "module": "I — ÓPTICA: Dualidade, Fontes, Meios e Princípios (Questões 01 a 25)",
+        "prompt": "Com suas palavras, explique o conteúdo avaliado em “Câmara escura de orifício (Base Q.08)”. Use a situação abaixo como referência: Em outro galpão escuro, o piso encontra-se a 8,0 m abaixo de um pequeno furo no telhado. Mantendo o raio da Lua igual a 1.700 km e sua distância à Terra igual a 3,4 × 105 km, o diâmetro da imagem lunar formada no chão será de aproximadamente:",
+        "reference_answer": "Raio = 8,0 × (1.700 / 3,4 × 105) = 0,04 m = 4,0 cm; logo, diâmetro = 2 × 4,0 = 8,0 cm.",
+        "source_question": "physics-010"
+      }
+    ]
+  }
+}
