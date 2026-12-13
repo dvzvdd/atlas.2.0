@@ -164,6 +164,29 @@ function showReview(){
  });
 }
 function updateErrorCount(count){$("nav-error-count").textContent=count;$("nav-error-count").classList.toggle("has-errors",count>0)}
+function renderSubjectStats(){
+ const panel=$("subject-stats");
+ if(!state.subject||subjectAnsweredCount(state.subject.id)<state.questions.length){panel.classList.add("hidden");return}
+ const records=savedFor(state.subject.id),total=state.questions.length;
+ const correct=state.questions.filter(q=>records[q.id]?.correct).length;
+ const wrong=total-correct,accuracy=Math.round(correct/total*100);
+ $("subject-stats-summary").innerHTML=`
+  <div class="subject-stat"><span>Questões concluídas</span><strong>${total} / ${total}</strong></div>
+  <div class="subject-stat"><span>Acertos</span><strong class="stat-good">${correct}</strong></div>
+  <div class="subject-stat"><span>Erros</span><strong class="stat-bad">${wrong}</strong></div>
+  <div class="subject-stat"><span>Aproveitamento</span><strong>${accuracy}%</strong></div>`;
+ $("subject-result-chart").innerHTML=`<div class="result-donut" style="--good:${accuracy}%"><div><strong>${accuracy}%</strong><span>de acertos</span></div></div>
+  <div class="result-legend"><span><i class="legend-right"></i>Acertos <b>${correct}</b></span><span><i class="legend-wrong"></i>Erros <b>${wrong}</b></span></div>`;
+ const modules={};
+ state.questions.forEach(q=>{const name=q.module||"Geral";if(!modules[name])modules[name]={total:0,correct:0};modules[name].total++;if(records[q.id]?.correct)modules[name].correct++});
+ const chart=$("subject-module-chart");chart.innerHTML="";
+ Object.entries(modules).forEach(([name,data])=>{
+  const pct=Math.round(data.correct/data.total*100),row=document.createElement("div");row.className="module-stat-row";
+  row.innerHTML=`<div class="module-stat-label"><span>${escapeHTML(name)}</span><b>${pct}%</b></div><div class="module-stat-track"><i style="width:${pct}%"></i></div><small>${data.correct} acertos de ${data.total} questões</small>`;
+  chart.append(row);
+ });
+ panel.classList.remove("hidden");
+}
 function openSubject(id){
  state.subject=SUBJECTS.find(s=>s.id===id);state.questions=state.banks[id].questions;state.index=0;
  $("dashboard").classList.add("hidden");$("errors-page").classList.add("hidden");$("review-page").classList.add("hidden");$("study-page").classList.remove("hidden");$("top-title").textContent=state.subject.title;
