@@ -115,3 +115,14 @@ body[data-theme="dark"] .table-average{background:#293454;color:#b9c5ff}
 body[data-theme="dark"] .index-button.done.right{background:#203d37;border-color:#31594d;color:#8bd1b5}
 body[data-theme="dark"] .index-button.done.wrong{background:#482d35;border-color:#75434d;color:#ffc0c7}
 body[data-theme="dark"] .index-button.current{background:#4e63d7!important;border-color:#4e63d7!important;color:#fff!important}
+
+.question-tools{display:flex;justify-content:flex-start;margin:14px 0 12px}
+.review-mark-button{border:1px solid var(--line);background:var(--surface);color:var(--muted);border-radius:9px;padding:9px 13px;font:inherit;font-size:12px;font-weight:700;cursor:pointer;transition:.18s}
+.review-mark-button:hover{border-color:#d5a64b;color:#b17b1d;background:#fff9e9}
+.review-mark-button.marked{border-color:#d8b45d;background:#fff5d9;color:#91620b}
+.review-card-actions{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.unmark-question-button{border:1px solid var(--line);background:transparent;color:var(--muted);border-radius:8px;padding:9px 12px;font:inherit;font-size:11px;font-weight:700;cursor:pointer}
+.unmark-question-button:hover{border-color:#d45a66;color:#bd4652}
+body[data-theme="dark"] .review-mark-button{background:#202b3b;border-color:var(--line);color:#c5cede}
+body[data-theme="dark"] .review-mark-button.marked{background:#493d24;border-color:#806b37;color:#f2d48b}
+body[data-theme="dark"] .unmark-question-button{border-color:var(--line);color:#c5cede}

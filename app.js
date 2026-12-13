@@ -6,7 +6,8 @@ const SUBJECTS=[
 ];
 const KEY="atlas_study_progress_v1";
 const ELIMINATION_KEY="atlas_eliminated_options_v1";
-const state={banks:{},subject:null,questions:[],index:0,progress:readProgress(),eliminated:readEliminated(),errorFilter:"all",selectedChoice:null};
+const REVIEW_KEY="atlas_review_questions_v1";
+const state={banks:{},subject:null,questions:[],index:0,progress:readProgress(),eliminated:readEliminated(),review:readReview(),errorFilter:"all",selectedChoice:null};
 const UI_THEME_KEY="atlas_theme_preference";
 const UI_MENU_KEY="atlas_menu_collapsed";
 function applyTheme(theme){document.body.dataset.theme=theme;localStorage.setItem(UI_THEME_KEY,theme);const button=$("theme-toggle");if(button){button.innerHTML=theme==="dark"?"☀ <span>Tema</span>":"☾ <span>Tema</span>";button.setAttribute("aria-label",theme==="dark"?"Ativar tema claro":"Ativar tema escuro");}}
@@ -14,6 +15,17 @@ function applyMenu(collapsed){document.body.classList.toggle("sidebar-collapsed"
 
 function readEliminated(){try{return JSON.parse(localStorage.getItem(ELIMINATION_KEY)||"{}")}catch{return {}}}
 function writeEliminated(){localStorage.setItem(ELIMINATION_KEY,JSON.stringify(state.eliminated))}
+function readReview(){try{return JSON.parse(localStorage.getItem(REVIEW_KEY)||"{}")}catch{return {}}}
+function writeReview(){localStorage.setItem(REVIEW_KEY,JSON.stringify(state.review))}
+function reviewKey(subjectId,questionId){return `${subjectId}:${questionId}`}
+function isMarkedForReview(subjectId,questionId){return !!state.review[reviewKey(subjectId,questionId)]}
+function toggleReviewMark(){
+ const q=state.questions[state.index],key=reviewKey(state.subject.id,q.id),wasMarked=!!state.review[key];
+ if(wasMarked)delete state.review[key];else state.review[key]={subjectId:state.subject.id,questionId:q.id,markedAt:new Date().toISOString()};
+ writeReview();renderQuestion();updateReviewCount();
+ notify(wasMarked?"Marcação removida.":"Questão marcada para revisão.");
+}
+function updateReviewCount(){const badge=$("nav-review-count");if(!badge)return;const count=Object.keys(state.review).length;badge.textContent=count;badge.classList.toggle("has-errors",count>0)}
 function eliminatedFor(question){return state.eliminated[`${state.subject.id}:${question.id}`]||[]}
 function toggleEliminated(question,letter){
  const key=`${state.subject.id}:${question.id}`;
@@ -50,7 +62,7 @@ async function start(){
  try{
   const loaded=await Promise.all(SUBJECTS.map(async s=>{const response=await fetch(s.file);if(!response.ok)throw new Error(`Não foi possível abrir ${s.file}`);return [s.id,await response.json()]}));
   loaded.forEach(([id,data])=>state.banks[id]=data);
-  buildNavigation();renderDashboard();updateErrorCount(collectErrors().length);
+  buildNavigation();renderDashboard();updateErrorCount(collectErrors().length);updateReviewCount();
  }catch(error){
   document.querySelector(".app").innerHTML=`<div style="max-width:650px;margin:12vh auto;padding:30px;font:16px Arial;color:#26334b"><h1>Não foi possível carregar o Atlas</h1><p>${escapeHTML(error.message)}</p><p>Abra a pasta pelo VS Code com a extensão Live Server e acesse pelo endereço local. Os arquivos JSON precisam ser carregados por um servidor local.</p></div>`;
  }
@@ -107,7 +119,7 @@ function collectErrors(){
 }
 function showErrors(filter="all"){
  state.errorFilter=filter;
- $("dashboard").classList.add("hidden");$("study-page").classList.add("hidden");$("errors-page").classList.remove("hidden");$("top-title").textContent="Meus erros";
+ $("dashboard").classList.add("hidden");$("study-page").classList.add("hidden");$("review-page").classList.add("hidden");$("errors-page").classList.remove("hidden");$("top-title").textContent="Meus erros";
  const errors=collectErrors();$("errors-total").textContent=`${errors.length} ${errors.length===1?"erro":"erros"}`;
  const filters=$("error-filters");filters.innerHTML="";
  const choices=[{id:"all",label:"Todas" },...SUBJECTS.map(s=>({id:s.id,label:s.title}))];
@@ -130,10 +142,31 @@ function showErrors(filter="all"){
  });
  updateErrorCount(errors.length);
 }
+function showReview(){
+ $("dashboard").classList.add("hidden");$("study-page").classList.add("hidden");$("errors-page").classList.add("hidden");$("review-page").classList.remove("hidden");$("top-title").textContent="Questões marcadas para revisão";
+ const entries=Object.values(state.review),list=$("review-list");list.innerHTML="";
+ $("review-total").textContent=`${entries.length} ${entries.length===1?"questão marcada":"questões marcadas"}`;
+ if(!entries.length){list.innerHTML=`<div class="errors-empty"><div class="empty-mark">☆</div><h3>Nenhuma questão marcada</h3><p>Use “Marcar para revisão” durante os estudos para guardar questões que deseja rever depois.</p></div>`;return}
+ SUBJECTS.forEach(subject=>{
+  const questions=state.banks[subject.id]?.questions||[];
+  const items=entries.filter(entry=>entry.subjectId===subject.id).map(entry=>({entry,q:questions.find(q=>q.id===entry.questionId)})).filter(item=>item.q);
+  if(!items.length)return;
+  const group=document.createElement("section");group.className="error-group";
+  const heading=document.createElement("div");heading.className="error-group-heading";heading.innerHTML=`<h3>${escapeHTML(subject.title)}</h3><span>${items.length} ${items.length===1?"questão":"questões"}</span>`;group.append(heading);
+  items.forEach(({entry,q})=>{
+   const card=document.createElement("article");card.className="error-card review-card";
+   card.innerHTML=`<div class="error-card-meta"><span>${escapeHTML(q.module||"Geral")}</span><b>Questão ${String(q.number).padStart(2,"0")}</b></div><h4>${escapeHTML(q.title)}</h4><p class="error-statement">${escapeHTML(q.statement)}</p><div class="review-card-actions"><button class="review-question-button">Abrir questão <span>→</span></button><button class="unmark-question-button">Remover marcação</button></div>`;
+   card.querySelector(".review-question-button").addEventListener("click",()=>{openSubject(subject.id);const index=state.questions.findIndex(item=>item.id===q.id);if(index>=0){state.index=index;renderQuestion()}});
+   card.querySelector(".unmark-question-button").addEventListener("click",()=>{delete state.review[reviewKey(entry.subjectId,entry.questionId)];writeReview();showReview();updateReviewCount()});
+   group.append(card);
+  });
+  list.append(group);
+ });
+}
 function updateErrorCount(count){$("nav-error-count").textContent=count;$("nav-error-count").classList.toggle("has-errors",count>0)}
 function openSubject(id){
  state.subject=SUBJECTS.find(s=>s.id===id);state.questions=state.banks[id].questions;state.index=0;
- $("dashboard").classList.add("hidden");$("errors-page").classList.add("hidden");$("study-page").classList.remove("hidden");$("top-title").textContent=state.subject.title;
+ $("dashboard").classList.add("hidden");$("errors-page").classList.add("hidden");$("review-page").classList.add("hidden");$("study-page").classList.remove("hidden");$("top-title").textContent=state.subject.title;
  $("study-course").textContent=state.subject.title.toUpperCase();$("study-eyebrow").textContent="SUA SESSÃO DE ESTUDO";$("study-name").textContent=state.subject.title;$("study-desc").textContent="Responda com calma. Seu progresso é salvo automaticamente.";
  buildQuestionIndex();renderQuestion();
  window.scrollTo({top:0,behavior:"smooth"});
@@ -148,6 +181,9 @@ function renderQuestion(){
  $("index-count").textContent=`${completed} / ${state.questions.length}`;$("completion-value").textContent=Math.round(completed/state.questions.length*100)+"%";
  $("module-label").textContent=q.module||"GERAL";$("question-label").textContent=`QUESTÃO ${String(q.number).padStart(2,"0")}`;
  $("question-heading").textContent=q.title;$("question-prompt").textContent=q.statement;
+  const marked=isMarkedForReview(state.subject.id,q.id);
+  $("review-mark-button").classList.toggle("marked",marked);
+  $("review-mark-button").textContent=marked?"★ Marcada para revisão · Remover":"☆ Marcar para revisão";
  const options=$("answer-list");options.innerHTML="";
  Object.entries(q.options).forEach(([letter,text])=>{
   const button=document.createElement("button");
@@ -209,13 +245,13 @@ function answer(choice){
 }
 $("retry-button").addEventListener("click",()=>{if(!canRetrySubject(state.subject.id)){notify("Você só poderá refazer questões depois de responder às 100 questões desta matéria.");return}const q=state.questions[state.index];delete state.progress[state.subject.id][q.id];writeProgress();renderQuestion();renderDashboard();notify("Questão liberada para uma nova tentativa.")});
 $("continue-button").addEventListener("click",()=>{if(state.index<state.questions.length-1){state.index++;renderQuestion()}else{goHome();notify("Sessão concluída. Seu progresso está salvo.")}});
-function goHome(){$("study-page").classList.add("hidden");$("errors-page").classList.add("hidden");$("dashboard").classList.remove("hidden");$("top-title").textContent="Visão geral";renderDashboard();window.scrollTo({top:0,behavior:"smooth"})}
-$("back-home").addEventListener("click",goHome);$("home-link").addEventListener("click",goHome);$("errors-link").addEventListener("click",()=>showErrors("all"));$("go-home").addEventListener("click",event=>{event.preventDefault();goHome()});
+function goHome(){$("study-page").classList.add("hidden");$("errors-page").classList.add("hidden");$("review-page").classList.add("hidden");$("dashboard").classList.remove("hidden");$("top-title").textContent="Visão geral";renderDashboard();window.scrollTo({top:0,behavior:"smooth"})}
+$("back-home").addEventListener("click",goHome);$("home-link").addEventListener("click",goHome);$("errors-link").addEventListener("click",()=>showErrors("all"));$("review-link").addEventListener("click",showReview);$("review-mark-button").addEventListener("click",toggleReviewMark);$("go-home").addEventListener("click",event=>{event.preventDefault();goHome()});
 $("reset-open").addEventListener("click",()=>$("reset-modal").classList.remove("hidden"));
 $("reset-cancel").addEventListener("click",()=>$("reset-modal").classList.add("hidden"));
 $("reset-confirm").addEventListener("click",()=>{state.progress={};state.eliminated={};writeProgress();writeEliminated();$("reset-modal").classList.add("hidden");renderDashboard();updateErrorCount(0);if(state.subject){buildQuestionIndex();renderQuestion()}notify("Progresso apagado. Você pode recomeçar.")});
 $("backup-export").addEventListener("click",()=>{const payload={app:"Atlas",version:1,exportedAt:new Date().toISOString(),progress:state.progress};const blob=new Blob([JSON.stringify(payload,null,2)],{type:"application/json"});const url=URL.createObjectURL(blob);const a=document.createElement("a");a.href=url;a.download="atlas-backup.json";a.click();URL.revokeObjectURL(url);notify("Backup exportado.")});
-$("backup-import").addEventListener("change",async event=>{const file=event.target.files?.[0];if(!file)return;try{const payload=JSON.parse(await file.text());if(!payload.progress||typeof payload.progress!=="object")throw new Error("Arquivo de backup inválido.");state.progress=payload.progress;writeProgress();renderDashboard();updateErrorCount(collectErrors().length);if(state.subject){buildQuestionIndex();renderQuestion()}notify("Backup restaurado.")}catch(error){notify(error.message)}event.target.value=""});
+$("backup-import").addEventListener("change",async event=>{const file=event.target.files?.[0];if(!file)return;try{const payload=JSON.parse(await file.text());if(!payload.progress||typeof payload.progress!=="object")throw new Error("Arquivo de backup inválido.");state.progress=payload.progress;writeProgress();renderDashboard();updateErrorCount(collectErrors().length);updateReviewCount();if(state.subject){buildQuestionIndex();renderQuestion()}notify("Backup restaurado.")}catch(error){notify(error.message)}event.target.value=""});
 $("reset-modal").addEventListener("click",event=>{if(event.target===$("reset-modal"))$("reset-modal").classList.add("hidden")});
 applyTheme(localStorage.getItem(UI_THEME_KEY)||"light");
 applyMenu(localStorage.getItem(UI_MENU_KEY)==="1");

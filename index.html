@@ -18,6 +18,7 @@
     <div class="side-caption">MENU</div>
     <button class="side-link selected" id="home-link"><span class="side-icon">⌂</span> Visão geral</button>
     <button class="side-link" id="errors-link"><span class="side-icon">!</span> Meus erros <span class="nav-error-count" id="nav-error-count">0</span></button>
+    <button class="side-link" id="review-link"><span class="side-icon">☆</span> Questões marcadas para revisão <span class="nav-error-count" id="nav-review-count">0</span></button>
     <div class="side-caption subjects-caption">SUAS MATÉRIAS</div>
     <nav id="subject-nav" class="subject-nav"></nav>
     <div class="sidebar-bottom">
@@ -99,6 +100,14 @@
       <div class="errors-list" id="errors-list"></div>
     </section>
 
+    <section id="review-page" class="page hidden">
+      <div class="section-head errors-page-head">
+        <div><div class="eyebrow">REVISÃO PERSONALIZADA</div><h2>Questões marcadas para revisão</h2><p>Questões que você salvou para estudar novamente.</p></div>
+        <span class="errors-total" id="review-total">0 questões marcadas</span>
+      </div>
+      <div class="errors-list" id="review-list"></div>
+    </section>
+
     <section id="study-page" class="page hidden">
       <div class="study-top">
         <button class="back-link" id="back-home">← Visão geral</button>
@@ -118,6 +127,7 @@
           <div class="exercise-meta"><span id="module-label" class="module-label">MÓDULO</span><span id="question-label">QUESTÃO 01</span></div>
           <h2 id="question-heading"></h2>
           <div id="question-prompt" class="question-prompt"></div>
+          <div class="question-tools"><button id="review-mark-button" class="review-mark-button" type="button">☆ Marcar para revisão</button></div>
           <div id="answer-list" class="answer-list"></div>
           <button id="confirm-answer" class="button-primary confirm-answer" disabled>Confirmar resposta <span>✓</span></button>
           <div id="answer-feedback" class="answer-feedback hidden"></div>
