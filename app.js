@@ -168,7 +168,13 @@ function renderQuestion(){
  if(record){displayResult(q,record);$("continue-button").disabled=false;$("save-message").textContent="Resposta recuperada do armazenamento local."}
  else{$("continue-button").disabled=true;$("save-message").textContent="Sua resposta será salva automaticamente."}
  $("continue-button").innerHTML=state.index===state.questions.length-1?'Finalizar matéria <span>✓</span>':'Próxima questão <span>→</span>';
- document.querySelectorAll(".index-button").forEach((button,index)=>{button.classList.toggle("current",index===state.index);button.classList.toggle("done",!!currentAnswer(state.questions[index]))});
+ document.querySelectorAll(".index-button").forEach((button,index)=>{
+  const saved=currentAnswer(state.questions[index]);
+  button.classList.toggle("current",index===state.index);
+  button.classList.toggle("done",!!saved);
+  button.classList.toggle("right",!!saved&&saved.correct);
+  button.classList.toggle("wrong",!!saved&&!saved.correct);
+ });
  $("index-"+state.index)?.scrollIntoView({block:"nearest",inline:"nearest"});
 }
 function selectAnswer(choice){

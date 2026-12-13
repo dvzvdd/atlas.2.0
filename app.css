@@ -105,3 +105,13 @@ body[data-theme="dark"] .performance-table-wrap{background:#1b2432;border-color:
 body[data-theme="dark"] .performance-table thead th,body[data-theme="dark"] .performance-table tfoot th{background:#202b3b;color:#c5cede}
 body[data-theme="dark"] .performance-table th,body[data-theme="dark"] .performance-table td{border-color:var(--line)}
 body[data-theme="dark"] .table-average{background:#293454;color:#b9c5ff}
+
+/* O número da questão reflete o resultado, não apenas se foi respondida. */
+.index-button.done.right{background:#eaf6f1;border-color:#b9e2d1;color:#168567}
+.index-button.done.wrong{background:#fff0f1;border-color:#efc3c8;color:#bd4652}
+.index-button.current{background:#4e63d7!important;border-color:#4e63d7!important;color:#fff!important}
+.legend-right{background:#29a57c}
+.legend-wrong{background:#d45a66}
+body[data-theme="dark"] .index-button.done.right{background:#203d37;border-color:#31594d;color:#8bd1b5}
+body[data-theme="dark"] .index-button.done.wrong{background:#482d35;border-color:#75434d;color:#ffc0c7}
+body[data-theme="dark"] .index-button.current{background:#4e63d7!important;border-color:#4e63d7!important;color:#fff!important}
