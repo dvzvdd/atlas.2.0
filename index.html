@@ -200,9 +200,16 @@
 <div class="toast" id="toast"></div>
 <div class="modal-backdrop hidden" id="reset-modal">
   <div class="modal">
-    <div class="modal-mark">↻</div><h2>Recomeçar do zero?</h2>
-    <p>Isso apagará todas as respostas e estatísticas salvas neste navegador. As questões permanecerão disponíveis.</p>
-    <div class="modal-actions"><button class="button-quiet" id="reset-cancel">Cancelar</button><button class="button-danger" id="reset-confirm">Apagar progresso</button></div>
+    <div class="modal-mark">↻</div><h2>Zerar progresso de uma matéria</h2>
+    <p>Escolha qual matéria deseja reiniciar. As outras matérias continuarão com todo o progresso preservado.</p>
+    <label class="reset-subject-label" for="reset-subject">Matéria que deseja zerar</label>
+    <select id="reset-subject" class="reset-subject-select">
+      <option value="frontend">Front End</option>
+      <option value="logic">Lógica e Programação</option>
+      <option value="physics">Física</option>
+      <option value="math">Matemática</option>
+    </select>
+    <div class="modal-actions"><button class="button-quiet" id="reset-cancel">Cancelar</button><button class="button-danger" id="reset-confirm">Zerar esta matéria</button></div>
   </div>
 </div>
 <script src="app.js"></script>

@@ -331,7 +331,20 @@ function goHome(){$("study-page").classList.add("hidden");$("errors-page").class
 $("back-home").addEventListener("click",goHome);$("home-link").addEventListener("click",goHome);$("errors-link").addEventListener("click",()=>showErrors("all"));$("review-link").addEventListener("click",showReview);$("study-review-link").addEventListener("click",showStudyReview);$("written-link").addEventListener("click",showWrittenPage);$("written-subject").addEventListener("change",event=>renderWrittenQuestions(event.target.value));$("study-review-subject").addEventListener("change",event=>renderStudyReview(event.target.value));$("review-mark-button").addEventListener("click",toggleReviewMark);$("go-home").addEventListener("click",event=>{event.preventDefault();goHome()});
 $("reset-open").addEventListener("click",()=>$("reset-modal").classList.remove("hidden"));
 $("reset-cancel").addEventListener("click",()=>$("reset-modal").classList.add("hidden"));
-$("reset-confirm").addEventListener("click",()=>{state.progress={};state.eliminated={};writeProgress();writeEliminated();$("reset-modal").classList.add("hidden");renderDashboard();updateErrorCount(0);if(state.subject){buildQuestionIndex();renderQuestion()}notify("Progresso apagado. Você pode recomeçar.")});
+$("reset-confirm").addEventListener("click",()=>{
+ const subjectId=$("reset-subject").value;
+ const subject=SUBJECTS.find(item=>item.id===subjectId);
+ if(!subject)return;
+ // Apaga somente os registros da matéria escolhida; preserva as demais.
+ delete state.progress[subjectId];
+ for(const key of Object.keys(state.eliminated))if(key.startsWith(subjectId+":"))delete state.eliminated[key];
+ for(const key of Object.keys(state.review))if(key.startsWith(subjectId+":"))delete state.review[key];
+ writeProgress();writeEliminated();writeReview();
+ $("reset-modal").classList.add("hidden");
+ renderDashboard();updateErrorCount(collectErrors().length);updateReviewCount();
+ if(state.subject?.id===subjectId){state.index=0;state.selectedChoice=null;buildQuestionIndex();renderQuestion()}
+ notify("Progresso de "+subject.title+" zerado. As outras matérias foram preservadas.");
+});
 $("backup-export").addEventListener("click",()=>{const payload={app:"Atlas",version:1,exportedAt:new Date().toISOString(),progress:state.progress};const blob=new Blob([JSON.stringify(payload,null,2)],{type:"application/json"});const url=URL.createObjectURL(blob);const a=document.createElement("a");a.href=url;a.download="atlas-backup.json";a.click();URL.revokeObjectURL(url);notify("Backup exportado.")});
 $("backup-import").addEventListener("change",async event=>{const file=event.target.files?.[0];if(!file)return;try{const payload=JSON.parse(await file.text());if(!payload.progress||typeof payload.progress!=="object")throw new Error("Arquivo de backup inválido.");state.progress=payload.progress;writeProgress();renderDashboard();updateErrorCount(collectErrors().length);updateReviewCount();if(state.subject){buildQuestionIndex();renderQuestion()}notify("Backup restaurado.")}catch(error){notify(error.message)}event.target.value=""});
 $("reset-modal").addEventListener("click",event=>{if(event.target===$("reset-modal"))$("reset-modal").classList.add("hidden")});

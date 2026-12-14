@@ -220,3 +220,10 @@ body[data-theme="dark"] .study-review-selector select option{background:#202b3b!
 .code-feedback{margin-top:14px;padding:14px 16px;border-radius:10px;font-size:13px;line-height:1.65}
 .code-feedback.hidden{display:none}.code-feedback.good{background:#eaf7f0;border:1px solid #b9e2ce;color:#176344}.code-feedback.bad{background:#fff4e8;border:1px solid #f0d1a8;color:#80521c}
 body[data-theme="dark"] .code-feedback.good{background:#17372d;border-color:#28634d;color:#b9efd5}body[data-theme="dark"] .code-feedback.bad{background:#3b3020;border-color:#72552b;color:#ffe0a8}
+
+/* Seletor para zerar somente uma matéria */
+.reset-subject-label{display:block;margin:16px 0 7px;font-size:13px;font-weight:700;color:var(--text)}
+.reset-subject-select{width:100%;padding:12px 14px;border:1px solid var(--border);border-radius:10px;background:var(--surface);color:var(--text);font:inherit;font-weight:600;outline-offset:2px}
+.reset-subject-select option{background:#fff;color:#182235}
+body[data-theme="dark"] .reset-subject-select{background:#202b3b;color:#f4f6fb;color-scheme:dark}
+body[data-theme="dark"] .reset-subject-select option{background:#202b3b;color:#f4f6fb}
