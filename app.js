@@ -7,7 +7,7 @@ const SUBJECTS=[
 const KEY="atlas_study_progress_v1";
 const ELIMINATION_KEY="atlas_eliminated_options_v1";
 const REVIEW_KEY="atlas_review_questions_v1";
-const state={banks:{},subject:null,questions:[],index:0,progress:readProgress(),eliminated:readEliminated(),review:readReview(),errorFilter:"all",selectedChoice:null};
+const state={banks:{},subject:null,questions:[],index:0,progress:readProgress(),eliminated:readEliminated(),review:readReview(),errorFilter:"all",selectedChoice:null,optionMaps:{}};
 const UI_THEME_KEY="atlas_theme_preference";
 const UI_MENU_KEY="atlas_menu_collapsed";
 function applyTheme(theme){document.body.dataset.theme=theme;localStorage.setItem(UI_THEME_KEY,theme);const button=$("theme-toggle");if(button){button.innerHTML=theme==="dark"?"☀ <span>Tema</span>":"☾ <span>Tema</span>";button.setAttribute("aria-label",theme==="dark"?"Ativar tema claro":"Ativar tema escuro");}}
@@ -248,6 +248,12 @@ async function renderWrittenQuestions(subjectId){
 }
 function openSubject(id){
  state.subject=SUBJECTS.find(s=>s.id===id);state.questions=state.banks[id].questions;state.index=0;
+ state.optionMaps={};
+ state.questions.forEach(q=>{
+  const originals=Object.keys(q.options),shuffled=[...originals];
+  for(let i=shuffled.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[shuffled[i],shuffled[j]]=[shuffled[j],shuffled[i]];}
+  state.optionMaps[q.id]=Object.fromEntries(shuffled.map((original,index)=>[String.fromCharCode(65+index),original]));
+ });
  $("dashboard").classList.add("hidden");$("errors-page").classList.add("hidden");$("review-page").classList.add("hidden");$("study-review-page").classList.add("hidden");$("written-page").classList.add("hidden");$("study-page").classList.remove("hidden");$("top-title").textContent=state.subject.title;
  $("study-course").textContent=state.subject.title.toUpperCase();$("study-eyebrow").textContent="SUA SESSÃO DE ESTUDO";$("study-name").textContent=state.subject.title;$("study-desc").textContent="Responda com calma. Seu progresso é salvo automaticamente.";
  buildQuestionIndex();renderQuestion();
@@ -267,15 +273,17 @@ function renderQuestion(){
   $("review-mark-button").classList.toggle("marked",marked);
   $("review-mark-button").textContent=marked?"★ Marcada para revisão · Remover":"☆ Marcar para revisão";
  const options=$("answer-list");options.innerHTML="";
- Object.entries(q.options).forEach(([letter,text])=>{
+ const optionMap=state.optionMaps[q.id]||Object.fromEntries(Object.keys(q.options).map(k=>[k,k]));
+ Object.entries(optionMap).forEach(([letter,originalLetter])=>{
+  const text=q.options[originalLetter];
   const button=document.createElement("button");
-  const isEliminated=eliminatedFor(q).includes(letter);
+  const isEliminated=eliminatedFor(q).includes(originalLetter);
   button.className="answer-option"+(isEliminated?" eliminated":"");
   button.innerHTML=`<span class="answer-letter">${letter}</span><span class="answer-text">${escapeHTML(text)}</span><span class="eliminate-option" role="button" tabindex="0" aria-label="${isEliminated?"Restaurar":"Eliminar"} alternativa ${letter}" title="${isEliminated?"Restaurar alternativa":"Marcar como eliminada"}">${isEliminated?"×":"X"}</span>`;
   button.addEventListener("click",()=>selectAnswer(letter));
   const eliminate=button.querySelector(".eliminate-option");
-  eliminate.addEventListener("click",event=>{event.stopPropagation();if(!record)toggleEliminated(q,letter)});
-  eliminate.addEventListener("keydown",event=>{if((event.key==="Enter"||event.key===" ")&&!record){event.preventDefault();event.stopPropagation();toggleEliminated(q,letter)}});
+  eliminate.addEventListener("click",event=>{event.stopPropagation();if(!record)toggleEliminated(q,originalLetter)});
+  eliminate.addEventListener("keydown",event=>{if((event.key==="Enter"||event.key===" ")&&!record){event.preventDefault();event.stopPropagation();toggleEliminated(q,originalLetter)}});
   if(record)eliminate.style.display="none";
   options.append(button);
  });
@@ -298,8 +306,9 @@ function renderQuestion(){
 function selectAnswer(choice){
  const q=state.questions[state.index];
  if(currentAnswer(q))return;
- if(eliminatedFor(q).includes(choice)){notify("Essa alternativa foi eliminada. Restaure-a pelo X para selecioná-la.");return}
- state.selectedChoice=choice;
+ const originalChoice=(state.optionMaps[q.id]||{})[choice]||choice;
+ if(eliminatedFor(q).includes(originalChoice)){notify("Essa alternativa foi eliminada. Restaure-a pelo X para selecioná-la.");return}
+ state.selectedChoice=originalChoice;
  document.querySelectorAll(".answer-option").forEach(button=>{
   button.classList.toggle("selected",button.querySelector(".answer-letter")?.textContent===choice);
  });
