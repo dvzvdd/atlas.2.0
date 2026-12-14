@@ -222,28 +222,29 @@ function showWrittenPage(){
 }
 async function renderWrittenQuestions(subjectId){
  const output=$("written-output");
- if(!subjectId){output.innerHTML=`<div class="errors-empty"><h3>Escolha uma matéria</h3><p>Selecione uma das três matérias para carregar as questões discursivas.</p></div>`;return}
+ if(!subjectId){output.innerHTML=`<div class="errors-empty"><h3>Escolha uma matéria</h3><p>Selecione uma matéria para carregar os desafios de programação.</p></div>`;return}
  try{
-  const response=await fetch("written.json");const banks=await response.json();const bank=banks[subjectId];
+  const response=await fetch("written.json");if(!response.ok)throw new Error("written.json não encontrado");
+  const banks=await response.json(),bank=banks[subjectId];
   if(!bank){output.textContent="Matéria não encontrada.";return}
-  const answers=readWrittenAnswers(),groups=new Map();
-  bank.questions.forEach(q=>{if(!groups.has(q.module))groups.set(q.module,[]);groups.get(q.module).push(q)});
-  output.innerHTML=`<div class="written-heading"><div><span class="eyebrow">${escapeHTML(bank.title.toUpperCase())}</span><h2>Pratique respostas discursivas</h2><p>${bank.questions.length} questões baseadas no banco original desta matéria.</p></div><span class="errors-total">${bank.questions.length} questões</span></div>`;
-  for(const [module,questions] of groups){
-   const section=document.createElement("details");section.className="study-review-module";const summary=document.createElement("summary");summary.innerHTML=`<span>${escapeHTML(module)}</span><small>${questions.length} questões</small>`;section.append(summary);
-   const list=document.createElement("div");list.className="written-list";
-   questions.forEach((q)=>{
-    const key=`${subjectId}:${q.id}`,card=document.createElement("article");card.className="written-question-card";
-    const saved=answers[key]||"";
-    card.innerHTML=`<div class="study-review-topic-meta">QUESTÃO ${String(q.number).padStart(2,"0")}</div><h3>${escapeHTML(q.title)}</h3><p class="written-prompt">${escapeHTML(q.prompt)}</p><label for="written-${q.id}">Sua resposta</label><textarea id="written-${q.id}" rows="4" placeholder="Digite sua explicação aqui...">${escapeHTML(saved)}</textarea><div class="written-actions"><span class="written-save-status">${saved?"Resposta salva":"Resposta salva automaticamente"}</span><button type="button" class="show-reference-button">Ver resposta de referência</button></div><div class="written-reference hidden"><b>Resposta de referência</b><p>${escapeHTML(q.reference_answer||"Não há explicação cadastrada para esta questão.")}</p></div>`;
-    const textarea=card.querySelector("textarea"),status=card.querySelector(".written-save-status");
-    textarea.addEventListener("input",()=>{saveWrittenAnswer(key,textarea.value);status.textContent="Salvo automaticamente"});
-    card.querySelector(".show-reference-button").addEventListener("click",event=>{const ref=card.querySelector(".written-reference");ref.classList.toggle("hidden");event.currentTarget.textContent=ref.classList.contains("hidden")?"Ver resposta de referência":"Ocultar resposta de referência"});
-    list.append(card);
+  const answers=readWrittenAnswers();
+  output.innerHTML=`<div class="written-heading"><div><span class="eyebrow">${escapeHTML(bank.title.toUpperCase())}</span><h2>Desafios de código</h2><p>${bank.questions.length} exercícios. Escreva seu código e clique em Corrigir código.</p></div><span class="errors-total">${bank.questions.length} desafios</span></div>`;
+  const list=document.createElement("div");list.className="written-list";
+  bank.questions.forEach(q=>{
+   const key=`${subjectId}:${q.id}`,saved=answers[key]||"",card=document.createElement("article");card.className="written-question-card coding-card";
+   card.innerHTML=`<div class="study-review-topic-meta">DESAFIO ${String(q.number).padStart(2,"0")} · ${escapeHTML(q.language.toUpperCase())}</div><h3>${escapeHTML(q.title)}</h3><p class="written-prompt">${escapeHTML(q.prompt)}</p><label for="code-${q.id}">Seu código</label><textarea class="code-editor" id="code-${q.id}" rows="9" spellcheck="false" autocapitalize="off" autocomplete="off" placeholder="Digite seu código aqui...">${escapeHTML(saved)}</textarea><div class="written-actions"><span class="written-save-status">${saved?"Código salvo":"Salvamento automático"}</span><button type="button" class="button-primary grade-code-button">Corrigir código</button></div><div class="code-feedback hidden" aria-live="polite"></div>`;
+   const editor=card.querySelector("textarea"),status=card.querySelector(".written-save-status"),feedback=card.querySelector(".code-feedback");
+   editor.addEventListener("input",()=>{saveWrittenAnswer(key,editor.value);status.textContent="Código salvo automaticamente";feedback.classList.add("hidden")});
+   card.querySelector(".grade-code-button").addEventListener("click",()=>{
+    const code=editor.value.trim();if(!code){feedback.className="code-feedback bad";feedback.textContent="Escreva uma solução antes de corrigir.";return}
+    const checks=q.checks||[],passed=checks.filter(pattern=>{try{return new RegExp(pattern,"i").test(code)}catch{return false}}),missing=checks.filter(pattern=>{try{return !new RegExp(pattern,"i").test(code)}catch{return true}}),score=Math.round(passed.length/Math.max(checks.length,1)*100);
+    feedback.className="code-feedback "+(score===100?"good":"bad");
+    feedback.innerHTML=`<strong>${score===100?"Desafio concluído!":"Correção: "+score+"% dos critérios identificados"}</strong><p>${passed.length} de ${checks.length} critérios encontrados.</p>${missing.length?`<p>Revise estes pontos do enunciado: ${missing.map((_,i)=>`critério ${checks.indexOf(missing[i])+1}`).join(", ")}.</p>`:"<p>Todos os critérios essenciais foram encontrados no seu código.</p>"}<small>Correção automática por análise da estrutura do código; confira também se a solução funciona ao executar.</small>`;
    });
-   section.append(list);output.append(section);
-  }
- }catch(error){output.innerHTML=`<div class="errors-empty"><h3>Não foi possível carregar as questões</h3><p>Verifique se o arquivo written.json foi enviado junto com os outros arquivos do Atlas.</p></div>`}
+   list.append(card);
+  });
+  output.append(list);
+ }catch(error){output.innerHTML=`<div class="errors-empty"><h3>Não foi possível carregar os desafios</h3><p>Verifique se written.json está na raiz do projeto junto com os demais arquivos.</p></div>`}
 }
 function openSubject(id){
  state.subject=SUBJECTS.find(s=>s.id===id);state.questions=state.banks[id].questions;state.index=0;

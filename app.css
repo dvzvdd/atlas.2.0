@@ -54,7 +54,11 @@ html,body{margin:0;min-height:100%;width:100%;overflow-x:hidden}body{background:
 body.sidebar-collapsed .sidebar{width:76px;padding-left:12px;padding-right:12px}
 body.sidebar-collapsed .main{margin-left:76px;width:calc(100% - 76px)}
 body.sidebar-collapsed .brand{justify-content:center;padding-left:0;padding-right:0}
-body.sidebar-collapsed .brand>span:last-child,body.sidebar-collapsed .side-caption,body.sidebar-collapsed .save-indicator,body.sidebar-collapsed .side-link:not(.selected){display:none}
+body.sidebar-collapsed .brand>span:last-child,body.sidebar-collapsed .side-caption,body.sidebar-collapsed .save-indicator{display:none}
+body.sidebar-collapsed .side-link{display:flex;justify-content:center;gap:0;padding-left:5px;padding-right:5px;font-size:0;position:relative}
+body.sidebar-collapsed .side-link .side-icon,body.sidebar-collapsed .side-link .nav-glyph{display:grid;flex:0 0 28px;font-size:18px}
+body.sidebar-collapsed .subject-nav{display:grid;gap:7px}
+body.sidebar-collapsed .subject-nav .side-link{display:flex}
 body.sidebar-collapsed .side-link{justify-content:center;padding-left:5px;padding-right:5px;font-size:0}
 body.sidebar-collapsed .side-icon{font-size:19px}
 body.sidebar-collapsed .nav-glyph{flex:0 0 28px}
@@ -195,3 +199,24 @@ body[data-theme="dark"] .study-review-key{background:#202b3b}
 .written-reference b{font-size:11px}.written-reference p{font-size:12px;line-height:1.55;margin:6px 0 0}
 .written-reference.hidden{display:none}
 body[data-theme="dark"] .written-reference{background:#202b3b}
+
+/* Melhor contraste no seletor de matéria da área de questões escritas */
+#written-subject{background-color:var(--white);color:var(--ink);border:1px solid var(--line);color-scheme:light}
+#written-subject option{background:#fff;color:#1e293b}
+body[data-theme="dark"] #written-subject{background-color:#1b2432;color:#f1f4fa;border-color:#465268;color-scheme:dark}
+body[data-theme="dark"] #written-subject option{background-color:#1b2432;color:#f1f4fa}
+
+/* Seletor de matérias legível nos dois temas */
+.study-review-selector select{color-scheme:light;background:#fff!important;color:#182235!important;border:1px solid #aeb8c8!important;font-weight:600}
+.study-review-selector select option{background:#fff!important;color:#182235!important}
+body[data-theme="dark"] .study-review-selector select{color-scheme:dark;background:#202b3b!important;color:#f4f6fb!important;border-color:#536176!important}
+body[data-theme="dark"] .study-review-selector select option{background:#202b3b!important;color:#f4f6fb!important}
+
+/* Desafios de programação */
+.code-editor{width:100%;min-height:190px;resize:vertical;padding:16px;border:1px solid var(--line);border-radius:10px;background:#111a29;color:#e6edf7;font:13px/1.65 Consolas,Monaco,monospace;tab-size:2;white-space:pre;overflow:auto}
+.code-editor:focus{outline:2px solid #7185e8;outline-offset:1px}
+.coding-card .written-actions{align-items:center;flex-wrap:wrap}
+.grade-code-button{padding:10px 15px;border:0;border-radius:8px;background:#4d62d5;color:white;font-weight:700;cursor:pointer}
+.code-feedback{margin-top:14px;padding:14px 16px;border-radius:10px;font-size:13px;line-height:1.65}
+.code-feedback.hidden{display:none}.code-feedback.good{background:#eaf7f0;border:1px solid #b9e2ce;color:#176344}.code-feedback.bad{background:#fff4e8;border:1px solid #f0d1a8;color:#80521c}
+body[data-theme="dark"] .code-feedback.good{background:#17372d;border-color:#28634d;color:#b9efd5}body[data-theme="dark"] .code-feedback.bad{background:#3b3020;border-color:#72552b;color:#ffe0a8}

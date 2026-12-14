@@ -4,94 +4,148 @@
     "title": "Front End",
     "questions": [
       {
-        "id": "frontend-001",
+        "id": "frontend-code-001",
         "number": 1,
-        "title": "O que é JavaScript",
-        "module": "1 — Introdução ao JavaScript (Questões 01 a 10)",
-        "prompt": "Com suas palavras, explique o conteúdo avaliado em “O que é JavaScript”. Use a situação abaixo como referência: O que é JavaScript no contexto do desenvolvimento web moderno?",
-        "reference_answer": "JavaScript é uma linguagem interpretada/executada no navegador que dá interatividade e lógica às páginas web.",
-        "source_question": "frontend-001"
+        "title": "Estrutura HTML básica",
+        "module": "Desafios de programação",
+        "prompt": "Crie uma página HTML com título “Minha página”, um cabeçalho h1 e um parágrafo.",
+        "language": "html/css/javascript",
+        "starter": "<!DOCTYPE html>\n<html>\n<head><title>Minha página</title></head>\n<body>\n  <!-- seu código -->\n</body>\n</html>",
+        "checks": [
+          "<!doctype html",
+          "<h1[^>]*>.*?</h1>",
+          "<p[^>]*>.*?</p>"
+        ]
       },
       {
-        "id": "frontend-002",
+        "id": "frontend-code-002",
         "number": 2,
-        "title": "Para que serve JavaScript no desenvolvimento Front End",
-        "module": "1 — Introdução ao JavaScript (Questões 01 a 10)",
-        "prompt": "Com suas palavras, explique o conteúdo avaliado em “Para que serve JavaScript no desenvolvimento Front End”. Use a situação abaixo como referência: Qual das alternativas apresenta uma função típica do JavaScript no Front End?",
-        "reference_answer": "No Front End, JavaScript manipula o DOM, responde a eventos do usuário, valida entradas e atualiza a interface dinamicamente.",
-        "source_question": "frontend-002"
+        "title": "Cartão de perfil",
+        "module": "Desafios de programação",
+        "prompt": "Monte um cartão com uma imagem, nome em h2 e uma descrição em p.",
+        "language": "html/css/javascript",
+        "starter": "<article class=\"perfil\">\n  <!-- seu código -->\n</article>",
+        "checks": [
+          "<(article|div)[^>]*class=[\"\\']perfil",
+          "<img\\b",
+          "<h2\\b",
+          "<p\\b"
+        ]
       },
       {
-        "id": "frontend-003",
+        "id": "frontend-code-003",
         "number": 3,
-        "title": "Integração entre HTML, CSS e JavaScript",
-        "module": "1 — Introdução ao JavaScript (Questões 01 a 10)",
-        "prompt": "Com suas palavras, explique o conteúdo avaliado em “Integração entre HTML, CSS e JavaScript”. Use a situação abaixo como referência: Em uma aplicação web Front End, como HTML, CSS e JavaScript costumam trabalhar juntos?",
-        "reference_answer": "HTML estrutura, CSS estiliza e JavaScript adiciona comportamento dinâmico.",
-        "source_question": "frontend-003"
+        "title": "Lista de tarefas",
+        "module": "Desafios de programação",
+        "prompt": "Crie uma lista não ordenada com três tarefas usando ul e li.",
+        "language": "html/css/javascript",
+        "starter": "<ul>\n  <!-- itens -->\n</ul>",
+        "checks": [
+          "<ul\\b",
+          "<li\\b[^>]*>.*?</li>",
+          "(?:<li\\b[^>]*>.*?</li>.*?){2}<li\\b"
+        ]
       },
       {
-        "id": "frontend-004",
+        "id": "frontend-code-004",
         "number": 4,
-        "title": "Integração entre HTML, CSS e JavaScript",
-        "module": "1 — Introdução ao JavaScript (Questões 01 a 10)",
-        "prompt": "Com suas palavras, explique o conteúdo avaliado em “Integração entre HTML, CSS e JavaScript”. Use a situação abaixo como referência: Qual é a forma recomendada de vincular um arquivo JavaScript externo chamado app.js ao final do <body> de um documento HTML?",
-        "reference_answer": "A tag <script src=\"app.js\"></script> inclui um arquivo JavaScript externo.",
-        "source_question": "frontend-004"
+        "title": "Botão estilizado",
+        "module": "Desafios de programação",
+        "prompt": "Crie um botão com texto “Enviar” e classe enviar.",
+        "language": "html/css/javascript",
+        "starter": "<!-- botão aqui -->",
+        "checks": [
+          "<button\\b",
+          "class=[\"\\']enviar",
+          ">\\s*Enviar\\s*</button>"
+        ]
       },
       {
-        "id": "frontend-005",
+        "id": "frontend-code-005",
         "number": 5,
-        "title": "Funcionamento básico do JavaScript",
-        "module": "1 — Introdução ao JavaScript (Questões 01 a 10)",
-        "prompt": "Com suas palavras, explique o conteúdo avaliado em “Funcionamento básico do JavaScript”. Use a situação abaixo como referência: Considere o código HTML abaixo: <button id=\"btn-acao\">Clique aqui</button> <script src=\"script.js\"></script> Por que colocar <script src=\"script.js\"></script> ao final do <body> é uma prática comum em projetos Front End?",
-        "reference_answer": "Colocar o <script> ao final do <body> garante que os elementos anteriores já existam no DOM quando o script for executado.",
-        "source_question": "frontend-005"
+        "title": "CSS: cores e espaçamento",
+        "module": "Desafios de programação",
+        "prompt": "Crie uma regra para .card com fundo branco, padding de 20px e bordas arredondadas.",
+        "language": "html/css/javascript",
+        "starter": ".card {\n  /* estilos */\n}",
+        "checks": [
+          "\\.card\\s*\\{",
+          "background(?:-color)?\\s*:\\s*(white|#fff|#ffffff)",
+          "padding\\s*:\\s*20px",
+          "border-radius\\s*:"
+        ]
       },
       {
-        "id": "frontend-006",
+        "id": "frontend-code-006",
         "number": 6,
-        "title": "Funcionamento básico do JavaScript",
-        "module": "1 — Introdução ao JavaScript (Questões 01 a 10)",
-        "prompt": "Com suas palavras, explique o conteúdo avaliado em “Funcionamento básico do JavaScript”. Use a situação abaixo como referência: Observe o trecho de código JavaScript: console.log(\"Início\"); console.log(\"Meio\"); console.log(\"Fim\"); O que acontece quando esse código é executado no navegador?",
-        "reference_answer": "Os três console.log executam em ordem sequencial, imprimindo \"Início\" , \"Meio\" e \"Fim\" .",
-        "source_question": "frontend-006"
+        "title": "CSS: layout flexível",
+        "module": "Desafios de programação",
+        "prompt": "Use Flexbox em .container para alinhar itens ao centro e criar 16px de espaço.",
+        "language": "html/css/javascript",
+        "starter": ".container {\n  /* estilos */\n}",
+        "checks": [
+          "\\.container\\s*\\{",
+          "display\\s*:\\s*flex",
+          "align-items\\s*:\\s*center",
+          "gap\\s*:\\s*16px"
+        ]
       },
       {
-        "id": "frontend-007",
+        "id": "frontend-code-007",
         "number": 7,
-        "title": "O que é JavaScript",
-        "module": "1 — Introdução ao JavaScript (Questões 01 a 10)",
-        "prompt": "Com suas palavras, explique o conteúdo avaliado em “O que é JavaScript”. Use a situação abaixo como referência: Qual afirmação descreve corretamente o ambiente de execução padrão do JavaScript no Front End?",
-        "reference_answer": "Nos navegadores, o JavaScript roda no motor JS integrado (como V8, SpiderMonkey, JavaScriptCore). Lista de 100 Exercícios — Recuperação Final de Desenvolvimento Front End (JS) Page 27 of 31",
-        "source_question": "frontend-007"
+        "title": "JavaScript: variável",
+        "module": "Desafios de programação",
+        "prompt": "Declare uma constante chamada nome com o valor “Atlas” e mostre-a no console.",
+        "language": "html/css/javascript",
+        "starter": "// escreva seu código",
+        "checks": [
+          "const\\s+nome\\s*=",
+          "[\"\\']Atlas[\"\\']",
+          "console\\.log\\s*\\(\\s*nome\\s*\\)"
+        ]
       },
       {
-        "id": "frontend-008",
+        "id": "frontend-code-008",
         "number": 8,
-        "title": "Integração entre HTML, CSS e JavaScript",
-        "module": "1 — Introdução ao JavaScript (Questões 01 a 10)",
-        "prompt": "Com suas palavras, explique o conteúdo avaliado em “Integração entre HTML, CSS e JavaScript”. Use a situação abaixo como referência: Um aluno altera a classe de um elemento HTML via JavaScript para aplicar um novo visual definido em um arquivo .css . Qual relação entre as tecnologias está ocorrendo?",
-        "reference_answer": "O JavaScript altera classes/elementos no DOM e o CSS define como esses estados visuais são renderizados.",
-        "source_question": "frontend-008"
+        "title": "JavaScript: função de soma",
+        "module": "Desafios de programação",
+        "prompt": "Crie uma função soma(a, b) que retorne a soma dos dois parâmetros.",
+        "language": "html/css/javascript",
+        "starter": "// função aqui",
+        "checks": [
+          "function\\s+soma\\s*\\(\\s*a\\s*,\\s*b\\s*\\)",
+          "return\\s+a\\s*\\+\\s*b"
+        ]
       },
       {
-        "id": "frontend-009",
+        "id": "frontend-code-009",
         "number": 9,
-        "title": "Funcionamento básico do JavaScript",
-        "module": "1 — Introdução ao JavaScript (Questões 01 a 10)",
-        "prompt": "Com suas palavras, explique o conteúdo avaliado em “Funcionamento básico do JavaScript”. Use a situação abaixo como referência: Dado o código abaixo: // Mensagem inicial para o usuário alert(\"Bem-vindo ao sistema!\"); Qual é o papel da primeira linha no funcionamento do código?",
-        "reference_answer": "Linhas iniciadas com // são comentários de linha única e não são executadas.",
-        "source_question": "frontend-009"
+        "title": "JavaScript: condição",
+        "module": "Desafios de programação",
+        "prompt": "Crie uma função que receba idade e retorne “Maior de idade” se idade for pelo menos 18; caso contrário, “Menor de idade”.",
+        "language": "html/css/javascript",
+        "starter": "// função aqui",
+        "checks": [
+          "function\\s+\\w+\\s*\\(\\s*idade\\s*\\)",
+          "if\\s*\\(\\s*idade\\s*>=\\s*18\\s*\\)",
+          "Maior de idade",
+          "Menor de idade"
+        ]
       },
       {
-        "id": "frontend-010",
+        "id": "frontend-code-010",
         "number": 10,
-        "title": "Para que serve JavaScript no desenvolvimento Front End",
-        "module": "1 — Introdução ao JavaScript (Questões 01 a 10)",
-        "prompt": "Com suas palavras, explique o conteúdo avaliado em “Para que serve JavaScript no desenvolvimento Front End”. Use a situação abaixo como referência: Em uma página de cadastro de alunos, qual tarefa é tipicamente executada com JavaScript no lado do cliente?",
-        "reference_answer": "Validações de campos e mensagens de feedback na tela são tarefas clássicas de JavaScript no Front End.",
-        "source_question": "frontend-010"
+        "title": "JavaScript: repetição",
+        "module": "Desafios de programação",
+        "prompt": "Use for para imprimir os números de 1 até 5 no console.",
+        "language": "html/css/javascript",
+        "starter": "// laço aqui",
+        "checks": [
+          "for\\s*\\(",
+          "let\\s+\\w+\\s*=\\s*1",
+          "<=\\s*5",
+          "console\\.log"
+        ]
       }
     ]
   },
@@ -100,94 +154,138 @@
     "title": "Lógica e Programação",
     "questions": [
       {
-        "id": "logic-001",
+        "id": "logic-code-001",
         "number": 1,
-        "title": "Definição e Objetivo de Métodos",
-        "module": "1 — Modularização e Criação de Métodos (Questões 01 a 35)",
-        "prompt": "Com suas palavras, explique o conteúdo avaliado em “Definição e Objetivo de Métodos”. Use a situação abaixo como referência: Na programação em C#, qual é a principal finalidade da criação de métodos dentro de uma classe?",
-        "reference_answer": "Métodos dividem o código em blocos menores e reutilizáveis (modularização).",
-        "source_question": "logic-001"
+        "title": "Variáveis e saída",
+        "module": "Desafios de programação",
+        "prompt": "Declare int idade = 18 e mostre o valor com Console.WriteLine.",
+        "language": "csharp",
+        "starter": "// C#",
+        "checks": [
+          "int\\s+idade\\s*=\\s*18\\s*;",
+          "Console\\.WriteLine\\s*\\(\\s*idade\\s*\\)"
+        ]
       },
       {
-        "id": "logic-002",
+        "id": "logic-code-002",
         "number": 2,
-        "title": "Estrutura de um Método",
-        "module": "1 — Modularização e Criação de Métodos (Questões 01 a 35)",
-        "prompt": "Com suas palavras, explique o conteúdo avaliado em “Estrutura de um Método”. Use a situação abaixo como referência: Todo método em C# é dividido estruturalmente em duas partes fundamentais. Quais são elas?",
-        "reference_answer": "A estrutura de um método é formada pela assinatura (cabeçalho) e pelo corpo ({ ... }).",
-        "source_question": "logic-002"
+        "title": "Soma de dois números",
+        "module": "Desafios de programação",
+        "prompt": "Crie um método Soma que receba dois int e retorne a soma.",
+        "language": "csharp",
+        "starter": "// método aqui",
+        "checks": [
+          "int\\s+Soma\\s*\\(\\s*int\\s+\\w+\\s*,\\s*int\\s+\\w+\\s*\\)",
+          "return\\s+\\w+\\s*\\+\\s*\\w+\\s*;"
+        ]
       },
       {
-        "id": "logic-003",
+        "id": "logic-code-003",
         "number": 3,
-        "title": "Visibilidade de Métodos",
-        "module": "1 — Modularização e Criação de Métodos (Questões 01 a 35)",
-        "prompt": "Com suas palavras, explique o conteúdo avaliado em “Visibilidade de Métodos”. Use a situação abaixo como referência: Qual modificador de visibilidade deve ser utilizado na assinatura de um método quando se deseja que ele seja acessado apenas dentro da própria classe onde foi declarado?",
-        "reference_answer": "private restringe o acesso ao interior da própria classe.",
-        "source_question": "logic-003"
+        "title": "Estrutura condicional",
+        "module": "Desafios de programação",
+        "prompt": "Escreva um if/else que verifique se nota é maior ou igual a 60 e imprima Aprovado ou Reprovado.",
+        "language": "csharp",
+        "starter": "// C#",
+        "checks": [
+          "if\\s*\\(\\s*nota\\s*>=\\s*60\\s*\\)",
+          "Aprovado",
+          "else",
+          "Reprovado"
+        ]
       },
       {
-        "id": "logic-004",
+        "id": "logic-code-004",
         "number": 4,
-        "title": "Tipo de Retorno void",
-        "module": "1 — Modularização e Criação de Métodos (Questões 01 a 35)",
-        "prompt": "Com suas palavras, explique o conteúdo avaliado em “Tipo de Retorno void”. Use a situação abaixo como referência: Quando um método em C# é declarado com o tipo de retorno void, isso significa que:",
-        "reference_answer": "void indica ausência de retorno de valor.",
-        "source_question": "logic-004"
+        "title": "Laço for",
+        "module": "Desafios de programação",
+        "prompt": "Use for para mostrar os números de 1 a 10 com Console.WriteLine.",
+        "language": "csharp",
+        "starter": "// C#",
+        "checks": [
+          "for\\s*\\(",
+          "\\w+\\s*=\\s*1",
+          "<=\\s*10",
+          "Console\\.WriteLine"
+        ]
       },
       {
-        "id": "logic-005",
+        "id": "logic-code-005",
         "number": 5,
-        "title": "Identificação de Assinatura Correta",
-        "module": "1 — Modularização e Criação de Métodos (Questões 01 a 35)",
-        "prompt": "Com suas palavras, explique o conteúdo avaliado em “Identificação de Assinatura Correta”. Use a situação abaixo como referência: explique e justifique a alternativa que apresenta uma assinatura de método escrita corretamente em C# para um método público, sem retorno, que recebe um número inteiro chamado quantidade:",
-        "reference_answer": "Ordem correta da assinatura: visibilidade (public), tipo de retorno (void), nome (AtualizarEstoque) e parâmetro (int quantidade).",
-        "source_question": "logic-005"
+        "title": "Laço while",
+        "module": "Desafios de programação",
+        "prompt": "Use while para repetir enquanto contador for menor que 5 e incrementar contador.",
+        "language": "csharp",
+        "starter": "int contador = 0;\n// complete",
+        "checks": [
+          "while\\s*\\(\\s*contador\\s*<\\s*5\\s*\\)",
+          "contador\\s*\\+\\+|contador\\s*\\+=\\s*1"
+        ]
       },
       {
-        "id": "logic-006",
+        "id": "logic-code-006",
         "number": 6,
-        "title": "Parâmetros de Entrada",
-        "module": "1 — Modularização e Criação de Métodos (Questões 01 a 35)",
-        "prompt": "Com suas palavras, explique o conteúdo avaliado em “Parâmetros de Entrada”. Use a situação abaixo como referência: Sobre os parâmetros de entrada definidos na assinatura de um método em C#, é correto afirmar que:",
-        "reference_answer": "Parâmetros são entradas opcionais na definição; quando existem, recebem valores na chamada.",
-        "source_question": "logic-006"
+        "title": "Vetor de inteiros",
+        "module": "Desafios de programação",
+        "prompt": "Declare um vetor de inteiros com os valores 2, 4 e 6.",
+        "language": "csharp",
+        "starter": "// C#",
+        "checks": [
+          "int\\s*\\[\\s*\\]\\s*\\w+\\s*=\\s*\\{\\s*2\\s*,\\s*4\\s*,\\s*6\\s*\\}"
+        ]
       },
       {
-        "id": "logic-007",
+        "id": "logic-code-007",
         "number": 7,
-        "title": "Variáveis Locais",
-        "module": "1 — Modularização e Criação de Métodos (Questões 01 a 35)",
-        "prompt": "Com suas palavras, explique o conteúdo avaliado em “Variáveis Locais”. Use a situação abaixo como referência: Uma variável declarada no interior do corpo de um método (entre { e }) é classificada como:",
-        "reference_answer": "Variáveis criadas dentro de um método são locais e existem apenas no escopo desse método.",
-        "source_question": "logic-007"
+        "title": "Método para calcular média",
+        "module": "Desafios de programação",
+        "prompt": "Crie um método Media que receba três doubles e retorne a média aritmética.",
+        "language": "csharp",
+        "starter": "// C#",
+        "checks": [
+          "double\\s+Media\\s*\\(\\s*double\\s+\\w+\\s*,\\s*double\\s+\\w+\\s*,\\s*double\\s+\\w+\\s*\\)",
+          "return\\s+\\([^;]*\\)\\s*/\\s*3|return\\s+\\w+\\s*\\+\\s*\\w+\\s*\\+\\s*\\w+\\s*/\\s*3"
+        ]
       },
       {
-        "id": "logic-008",
+        "id": "logic-code-008",
         "number": 8,
-        "title": "Uso da Instrução return",
-        "module": "1 — Modularização e Criação de Métodos (Questões 01 a 35)",
-        "prompt": "Com suas palavras, explique o conteúdo avaliado em “Uso da Instrução return”. Use a situação abaixo como referência: Em um método cuja assinatura inicia com public double CalcularTotal(...), qual é o papel da instrução return?",
-        "reference_answer": "return encerra o método e devolve o valor compatível com o tipo declarado (double).",
-        "source_question": "logic-008"
+        "title": "Classe Pessoa",
+        "module": "Desafios de programação",
+        "prompt": "Crie uma classe Pessoa com propriedade pública Nome do tipo string.",
+        "language": "csharp",
+        "starter": "// C#",
+        "checks": [
+          "class\\s+Pessoa",
+          "public\\s+string\\s+Nome\\s*\\{\\s*get\\s*;\\s*set\\s*;\\s*\\}"
+        ]
       },
       {
-        "id": "logic-009",
+        "id": "logic-code-009",
         "number": 9,
-        "title": "Tipos de Retorno em C#",
-        "module": "1 — Modularização e Criação de Métodos (Questões 01 a 35)",
-        "prompt": "Com suas palavras, explique o conteúdo avaliado em “Tipos de Retorno em C#”. Use a situação abaixo como referência: Observe o fragmento de código abaixo: public ????? VerificarEstoqueMinimo(int qtd) { if (qtd < 5) return true; else return false; } Qual tipo de retorno deve substituir ????? para que o código compile corretamente?",
-        "reference_answer": "Como o método retorna true ou false, o tipo de retorno deve ser bool.",
-        "source_question": "logic-009"
+        "title": "Switch case",
+        "module": "Desafios de programação",
+        "prompt": "Use switch na variável opcao com cases 1 e 2 e um default.",
+        "language": "csharp",
+        "starter": "// C#",
+        "checks": [
+          "switch\\s*\\(\\s*opcao\\s*\\)",
+          "case\\s+1\\s*:",
+          "case\\s+2\\s*:",
+          "default\\s*:"
+        ]
       },
       {
-        "id": "logic-010",
+        "id": "logic-code-010",
         "number": 10,
-        "title": "Chamada de Método",
-        "module": "1 — Modularização e Criação de Métodos (Questões 01 a 35)",
-        "prompt": "Com suas palavras, explique o conteúdo avaliado em “Chamada de Método”. Use a situação abaixo como referência: Suponha que existe um objeto instanciado chamado calc pertencente à classe Calculadora, a qual possui o método public int Somar(int a, int b). Qual alternativa mostra a chamada correta desse método?",
-        "reference_answer": "A chamada usa objeto.Metodo(argumentos) e atribui o resultado a uma variável compatível.",
-        "source_question": "logic-010"
+        "title": "Matriz 2x2",
+        "module": "Desafios de programação",
+        "prompt": "Declare uma matriz int 2x2 com os valores 1, 2 na primeira linha e 3, 4 na segunda.",
+        "language": "csharp",
+        "starter": "// C#",
+        "checks": [
+          "int\\s*\\[\\s*,\\s*\\]\\s*\\w+\\s*=\\s*\\{\\s*\\{\\s*1\\s*,\\s*2\\s*\\}\\s*,\\s*\\{\\s*3\\s*,\\s*4\\s*\\}\\s*\\}"
+        ]
       }
     ]
   },
@@ -196,94 +294,135 @@
     "title": "Física",
     "questions": [
       {
-        "id": "physics-001",
+        "id": "physics-code-001",
         "number": 1,
-        "title": "Dualidade da luz",
-        "module": "I — ÓPTICA: Dualidade, Fontes, Meios e Princípios (Questões 01 a 25)",
-        "prompt": "Com suas palavras, explique o conteúdo avaliado em “Dualidade da luz”. Use a situação abaixo como referência: Na Física Moderna, a luz apresenta comportamento dual, manifestando propriedades ondulatórias ou corpusculares conforme o fenômeno observado. Explique quais conceitos estão envolvidos e justifique, respectivamente, um fenômeno explicado pelo modelo corpuscular (fótons) e um explicado pelo modelo ondulatório:",
-        "reference_answer": "O efeito fotoelétrico evidencia o comportamento corpuscular (fótons); a difração evidencia o comportamento ondulatório.",
-        "source_question": "physics-001"
+        "title": "Velocidade média",
+        "module": "Desafios de programação",
+        "prompt": "Crie uma função velocidadeMedia(distancia, tempo) que retorne distância dividida pelo tempo.",
+        "language": "javascript",
+        "starter": "// JavaScript",
+        "checks": [
+          "function\\s+velocidadeMedia\\s*\\(\\s*distancia\\s*,\\s*tempo\\s*\\)",
+          "return\\s+distancia\\s*/\\s*tempo"
+        ]
       },
       {
-        "id": "physics-002",
+        "id": "physics-code-002",
         "number": 2,
-        "title": "Efeito fotoelétrico e fótons",
-        "module": "I — ÓPTICA: Dualidade, Fontes, Meios e Princípios (Questões 01 a 25)",
-        "prompt": "Com suas palavras, explique o conteúdo avaliado em “Efeito fotoelétrico e fótons”. Use a situação abaixo como referência: Sobre a interpretação quântica de Albert Einstein para o efeito fotoelétrico (1905), analise as afirmações: I. Cada fóton transporta uma quantidade discreta de energia proporcional à frequência da radiação. II. Aumentar a intensidade de um feixe monocromático significa aumentar o número de fótons incidentes por segundo, e não a energia individual de cada fóton. III. Se a frequência da luz for menor que a frequência de corte do metal, basta aumentar muito o brilho da lâmpada para arrancar elétrons.",
-        "reference_answer": "I e II estão corretas (E = h·f e intensidade proporcional ao nº de fótons). III é falsa pois abaixo da frequência de corte não há emissão.",
-        "source_question": "physics-002"
+        "title": "Aceleração média",
+        "module": "Desafios de programação",
+        "prompt": "Crie uma função aceleracao(deltaV, deltaT) que calcule Δv/Δt.",
+        "language": "javascript",
+        "starter": "// JavaScript",
+        "checks": [
+          "function\\s+aceleracao\\s*\\(\\s*deltaV\\s*,\\s*deltaT\\s*\\)",
+          "return\\s+deltaV\\s*/\\s*deltaT"
+        ]
       },
       {
-        "id": "physics-003",
+        "id": "physics-code-003",
         "number": 3,
-        "title": "Meios de propagação da luz",
-        "module": "I — ÓPTICA: Dualidade, Fontes, Meios e Princípios (Questões 01 a 25)",
-        "prompt": "Com suas palavras, explique o conteúdo avaliado em “Meios de propagação da luz”. Use a situação abaixo como referência: Um vidro fosco usado em janelas de banheiros permite que a claridade entre no ambiente, mas impede distinguir com nitidez os contornos de uma pessoa do lado de fora. Esse vidro comporta-se como um meio:",
-        "reference_answer": "Meios translúcidos permitem passagem irregular da luz, impedindo visualização nítida.",
-        "source_question": "physics-003"
+        "title": "Segunda lei de Newton",
+        "module": "Desafios de programação",
+        "prompt": "Crie forca(massa, aceleracao) que retorne massa vezes aceleração.",
+        "language": "javascript",
+        "starter": "// JavaScript",
+        "checks": [
+          "function\\s+forca\\s*\\(\\s*massa\\s*,\\s*aceleracao\\s*\\)",
+          "return\\s+massa\\s*\\*\\s*aceleracao"
+        ]
       },
       {
-        "id": "physics-004",
+        "id": "physics-code-004",
         "number": 4,
-        "title": "Meios de propagação da luz",
-        "module": "I — ÓPTICA: Dualidade, Fontes, Meios e Princípios (Questões 01 a 25)",
-        "prompt": "Com suas palavras, explique o conteúdo avaliado em “Meios de propagação da luz”. Use a situação abaixo como referência: Uma chapa de aço polido de 5 mm de espessura não permite que a luz a atravesse, refletindo ou absorvendo toda a radiação visível incidente. Na Óptica Geométrica, essa chapa é classificada como um meio:",
-        "reference_answer": "Meios opacos não permitem a propagação da luz visível através deles.",
-        "source_question": "physics-004"
+        "title": "Energia cinética",
+        "module": "Desafios de programação",
+        "prompt": "Crie energiaCinetica(massa, velocidade) usando Ec = m*v²/2.",
+        "language": "javascript",
+        "starter": "// JavaScript",
+        "checks": [
+          "function\\s+energiaCinetica\\s*\\(\\s*massa\\s*,\\s*velocidade\\s*\\)",
+          "massa\\s*\\*\\s*velocidade\\s*\\*\\*\\s*2|Math\\.pow\\s*\\(\\s*velocidade\\s*,\\s*2\\s*\\)",
+          "/\\s*2"
+        ]
       },
       {
-        "id": "physics-005",
+        "id": "physics-code-005",
         "number": 5,
-        "title": "Dispersão da luz branca",
-        "module": "I — ÓPTICA: Dualidade, Fontes, Meios e Princípios (Questões 01 a 25)",
-        "prompt": "Com suas palavras, explique o conteúdo avaliado em “Dispersão da luz branca”. Use a situação abaixo como referência: Ao atravessar um prisma de cristal, um feixe estreito de luz solar branca separa-se nas cores do espectro visível, sendo a luz violeta mais desviada que a luz vermelha. Isso ocorre porque, no interior do cristal:",
-        "reference_answer": "O índice de refração do vidro depende da frequência (dispersão), sendo maior para o violeta (maior desvio).",
-        "source_question": "physics-005"
+        "title": "Energia potencial gravitacional",
+        "module": "Desafios de programação",
+        "prompt": "Crie energiaPotencial(massa, gravidade, altura) usando Epg=m*g*h.",
+        "language": "javascript",
+        "starter": "// JavaScript",
+        "checks": [
+          "function\\s+energiaPotencial\\s*\\(\\s*massa\\s*,\\s*gravidade\\s*,\\s*altura\\s*\\)",
+          "return\\s+massa\\s*\\*\\s*gravidade\\s*\\*\\s*altura"
+        ]
       },
       {
-        "id": "physics-006",
+        "id": "physics-code-006",
         "number": 6,
-        "title": "Fontes de luz primária e secundária",
-        "module": "I — ÓPTICA: Dualidade, Fontes, Meios e Princípios (Questões 01 a 25)",
-        "prompt": "Com suas palavras, explique o conteúdo avaliado em “Fontes de luz primária e secundária”. Use a situação abaixo como referência: Em uma sala iluminada apenas por um refletor de luz branca, uma bandeira totalmente azul é vista pela plateia nessa cor. Fisicamente, a bandeira comporta-se como:",
-        "reference_answer": "Corpos iluminados são fontes secundárias; a bandeira azul reflete difusamente a luz azul e absorve as demais. Lista de 100 Exercícios — Recuperação Final de Física (2ª Série • Colégio Cotemig) Page 25 of 29",
-        "source_question": "physics-006"
+        "title": "Densidade",
+        "module": "Desafios de programação",
+        "prompt": "Crie densidade(massa, volume) que retorne massa/volume.",
+        "language": "javascript",
+        "starter": "// JavaScript",
+        "checks": [
+          "function\\s+densidade\\s*\\(\\s*massa\\s*,\\s*volume\\s*\\)",
+          "return\\s+massa\\s*/\\s*volume"
+        ]
       },
       {
-        "id": "physics-007",
+        "id": "physics-code-007",
         "number": 7,
-        "title": "Fontes de luz e visão",
-        "module": "I — ÓPTICA: Dualidade, Fontes, Meios e Princípios (Questões 01 a 25)",
-        "prompt": "Com suas palavras, explique o conteúdo avaliado em “Fontes de luz e visão”. Use a situação abaixo como referência: Dentro de uma câmara escura hermeticamente fechada, sem nenhuma fonte emissora de luz no interior, colocam-se uma folha de papel branco, um espelho plano e um anel de ouro. Após 10 minutos no escuro absoluto, um observador no interior da sala enxergará:",
-        "reference_answer": "Sem fonte de luz, não há raios luminosos refletidos pelos objetos até os olhos do observador.",
-        "source_question": "physics-007"
+        "title": "Pressão",
+        "module": "Desafios de programação",
+        "prompt": "Crie pressao(forca, area) que calcule força dividida pela área.",
+        "language": "javascript",
+        "starter": "// JavaScript",
+        "checks": [
+          "function\\s+pressao\\s*\\(\\s*forca\\s*,\\s*area\\s*\\)",
+          "return\\s+forca\\s*/\\s*area"
+        ]
       },
       {
-        "id": "physics-008",
+        "id": "physics-code-008",
         "number": 8,
-        "title": "Câmara escura de orifício (Base Q.07)",
-        "module": "I — ÓPTICA: Dualidade, Fontes, Meios e Princípios (Questões 01 a 25)",
-        "prompt": "Com suas palavras, explique o conteúdo avaliado em “Câmara escura de orifício (Base Q.07)”. Use a situação abaixo como referência: Uma vela acesa é posicionada diante do pequeno orifício de uma câmara escura de papelão, formando uma imagem projetada sobre o anteparo translúcido no fundo da caixa. Em relação à chama real da vela, a imagem projetada é:",
-        "reference_answer": "Na câmara escura de orifício, os raios cruzam o furo em linha reta, projetando imagem real, invertida e menor.",
-        "source_question": "physics-008"
+        "title": "Calor sensível",
+        "module": "Desafios de programação",
+        "prompt": "Crie calor(massa, calorEspecifico, variacaoTemperatura) usando Q=m*c*ΔT.",
+        "language": "javascript",
+        "starter": "// JavaScript",
+        "checks": [
+          "function\\s+calor\\s*\\(\\s*massa\\s*,\\s*calorEspecifico\\s*,\\s*variacaoTemperatura\\s*\\)",
+          "return\\s+massa\\s*\\*\\s*calorEspecifico\\s*\\*\\s*variacaoTemperatura"
+        ]
       },
       {
-        "id": "physics-009",
+        "id": "physics-code-009",
         "number": 9,
-        "title": "Câmara escura de orifício (Base Q.08)",
-        "module": "I — ÓPTICA: Dualidade, Fontes, Meios e Princípios (Questões 01 a 25)",
-        "prompt": "Com suas palavras, explique o conteúdo avaliado em “Câmara escura de orifício (Base Q.08)”. Use a situação abaixo como referência: A luz da Lua Cheia penetra por um pequeno orifício no teto de um galpão escuro quando a Lua está a pino. Sabendo que o raio da Lua é aproximadamente 1.700 km e sua distância até a Terra é 3,4 × 105 km, qual será o raio da imagem circular projetada no piso, situado a 6,0 m abaixo do orifício?",
-        "reference_answer": "Rimg / 6,0 = 1.700 / (3,4 × 105) ⇒ Rimg = 6,0 × 0,005 = 0,03 m = 3,0 cm.",
-        "source_question": "physics-009"
+        "title": "Lei de Ohm",
+        "module": "Desafios de programação",
+        "prompt": "Crie tensao(corrente, resistencia) usando U=R*i.",
+        "language": "javascript",
+        "starter": "// JavaScript",
+        "checks": [
+          "function\\s+tensao\\s*\\(\\s*corrente\\s*,\\s*resistencia\\s*\\)",
+          "return\\s+corrente\\s*\\*\\s*resistencia"
+        ]
       },
       {
-        "id": "physics-010",
+        "id": "physics-code-010",
         "number": 10,
-        "title": "Câmara escura de orifício (Base Q.08)",
-        "module": "I — ÓPTICA: Dualidade, Fontes, Meios e Princípios (Questões 01 a 25)",
-        "prompt": "Com suas palavras, explique o conteúdo avaliado em “Câmara escura de orifício (Base Q.08)”. Use a situação abaixo como referência: Em outro galpão escuro, o piso encontra-se a 8,0 m abaixo de um pequeno furo no telhado. Mantendo o raio da Lua igual a 1.700 km e sua distância à Terra igual a 3,4 × 105 km, o diâmetro da imagem lunar formada no chão será de aproximadamente:",
-        "reference_answer": "Raio = 8,0 × (1.700 / 3,4 × 105) = 0,04 m = 4,0 cm; logo, diâmetro = 2 × 4,0 = 8,0 cm.",
-        "source_question": "physics-010"
+        "title": "Conversão Celsius para Kelvin",
+        "module": "Desafios de programação",
+        "prompt": "Crie paraKelvin(celsius) que some 273.15 ao valor recebido.",
+        "language": "javascript",
+        "starter": "// JavaScript",
+        "checks": [
+          "function\\s+paraKelvin\\s*\\(\\s*celsius\\s*\\)",
+          "return\\s+celsius\\s*\\+\\s*273(?:\\.15)?"
+        ]
       }
     ]
   }

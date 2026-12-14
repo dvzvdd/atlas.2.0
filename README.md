@@ -44,3 +44,10 @@ Para proteção adicional, use **Exportar backup**. O arquivo JSON pode ser impo
 
 ## Observação
 O site não envia suas respostas para nenhum servidor. Todo o progresso fica no navegador.
+
+## Atualização: menu, seletores e desafios de código
+- Menu lateral recolhido agora mantém os ícones de todas as seções e matérias visíveis.
+- Os seletores de matéria receberam cores de texto e fundo com contraste nos temas claro e escuro.
+- A aba “Questões escritas” foi convertida em desafios de programação: 10 de Front End (HTML/CSS/JavaScript), 10 de Lógica e Programação (C#) e 10 de Física (JavaScript aplicado a fórmulas físicas).
+- O código digitado é salvo automaticamente no navegador.
+- “Corrigir código” verifica automaticamente a presença dos elementos essenciais definidos em cada desafio e mostra os critérios encontrados e os que precisam ser revistos. Essa correção estrutural não substitui executar e testar o programa.
