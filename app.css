@@ -232,3 +232,15 @@ body[data-theme="dark"] .reset-subject-select option{background:#202b3b;color:#f
 body.sidebar-collapsed #reset-open{display:flex!important;justify-content:center;align-items:center;font-size:0!important;padding:11px 5px!important;min-height:42px}
 body.sidebar-collapsed #reset-open .side-icon{display:block!important;font-size:21px!important;flex:0 0 28px}
 @media(max-width:760px){.sidebar #reset-open{display:flex!important}body.sidebar-collapsed .sidebar #reset-open{display:flex!important;justify-content:center;font-size:0!important}body.sidebar-collapsed .sidebar #reset-open .side-icon{display:block!important;font-size:21px!important}}
+
+/* Ação de reinício sempre visível no painel principal */
+.dashboard-reset-row{display:flex;align-items:center;justify-content:space-between;gap:16px;margin:0 0 22px;padding:15px 18px;border:1px solid var(--line);border-radius:13px;background:var(--card,#fff)}
+.dashboard-reset-copy strong{display:block;font-size:13px;color:var(--ink)}
+.dashboard-reset-copy span{display:block;font-size:11px;color:var(--muted);margin-top:3px}
+.dashboard-reset-button{display:inline-flex;align-items:center;justify-content:center;gap:8px;white-space:nowrap;border:1px solid #d98b91;background:#fff5f5;color:#a33e49;border-radius:9px;padding:10px 14px;font:700 12px "DM Sans",sans-serif;cursor:pointer}
+.dashboard-reset-button:hover{background:#ffe8e9;border-color:#c96a74}
+.dashboard-reset-button span{font-size:18px;line-height:1}
+body[data-theme="dark"] .dashboard-reset-row{background:#1b2432;border-color:var(--line)}
+body[data-theme="dark"] .dashboard-reset-button{background:#39262d;color:#ffb8bf;border-color:#75434c}
+body[data-theme="dark"] .dashboard-reset-button:hover{background:#4a2c34}
+@media(max-width:520px){.dashboard-reset-row{align-items:flex-start;flex-direction:column}.dashboard-reset-button{width:100%}}

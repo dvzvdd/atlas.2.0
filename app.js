@@ -330,6 +330,7 @@ $("continue-button").addEventListener("click",()=>{if(state.index<state.question
 function goHome(){$("study-page").classList.add("hidden");$("errors-page").classList.add("hidden");$("review-page").classList.add("hidden");$("study-review-page").classList.add("hidden");$("written-page").classList.add("hidden");$("dashboard").classList.remove("hidden");$("top-title").textContent="Visão geral";renderDashboard();window.scrollTo({top:0,behavior:"smooth"})}
 $("back-home").addEventListener("click",goHome);$("home-link").addEventListener("click",goHome);$("errors-link").addEventListener("click",()=>showErrors("all"));$("review-link").addEventListener("click",showReview);$("study-review-link").addEventListener("click",showStudyReview);$("written-link").addEventListener("click",showWrittenPage);$("written-subject").addEventListener("change",event=>renderWrittenQuestions(event.target.value));$("study-review-subject").addEventListener("change",event=>renderStudyReview(event.target.value));$("review-mark-button").addEventListener("click",toggleReviewMark);$("go-home").addEventListener("click",event=>{event.preventDefault();goHome()});
 $("reset-open").addEventListener("click",()=>$("reset-modal").classList.remove("hidden"));
+$("reset-open-dashboard").addEventListener("click",()=>$("reset-modal").classList.remove("hidden"));
 $("reset-cancel").addEventListener("click",()=>$("reset-modal").classList.add("hidden"));
 $("reset-confirm").addEventListener("click",()=>{
  const subjectId=$("reset-subject").value;
