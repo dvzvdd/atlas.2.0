@@ -110,7 +110,16 @@
     <section id="review-page" class="page hidden">
       <div class="section-head errors-page-head">
         <div><div class="eyebrow">REVISÃO PERSONALIZADA</div><h2>Questões marcadas para revisão</h2><p>Questões que você salvou para estudar novamente.</p></div>
-        <span class="errors-total" id="review-total">0 questões marcadas</span>
+        <div class="review-toolbar">
+          <select id="review-subject-filter" class="review-subject-filter" aria-label="Filtrar questões marcadas por matéria">
+            <option value="all">Todas as matérias</option>
+            <option value="frontend">Front End</option>
+            <option value="logic">Lógica e Programação</option>
+            <option value="physics">Física</option>
+            <option value="math">Matemática</option>
+          </select>
+          <span class="errors-total" id="review-total">0 questões marcadas</span>
+        </div>
       </div>
       <div class="errors-list" id="review-list"></div>
     </section>

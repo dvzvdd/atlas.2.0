@@ -7,7 +7,7 @@ const SUBJECTS=[
 const KEY="atlas_study_progress_v1";
 const ELIMINATION_KEY="atlas_eliminated_options_v1";
 const REVIEW_KEY="atlas_review_questions_v1";
-const state={banks:{},subject:null,questions:[],index:0,progress:readProgress(),eliminated:readEliminated(),review:readReview(),errorFilter:"all",selectedChoice:null,optionMaps:{}};
+const state={banks:{},subject:null,questions:[],index:0,progress:readProgress(),eliminated:readEliminated(),review:readReview(),errorFilter:"all",reviewFilter:"all",selectedChoice:null,optionMaps:{}};
 const UI_THEME_KEY="atlas_theme_preference";
 const UI_MENU_KEY="atlas_menu_collapsed";
 function applyTheme(theme){document.body.dataset.theme=theme;localStorage.setItem(UI_THEME_KEY,theme);const button=$("theme-toggle");if(button){button.innerHTML=theme==="dark"?"☀ <span>Tema</span>":"☾ <span>Tema</span>";button.setAttribute("aria-label",theme==="dark"?"Ativar tema claro":"Ativar tema escuro");}}
@@ -142,11 +142,13 @@ function showErrors(filter="all"){
  });
  updateErrorCount(errors.length);
 }
-function showReview(){
+function showReview(filter=state.reviewFilter){
+ state.reviewFilter=filter;
+ const subjectFilter=$("review-subject-filter");if(subjectFilter&&subjectFilter.value!==filter)subjectFilter.value=filter;
  $("dashboard").classList.add("hidden");$("study-page").classList.add("hidden");$("study-review-page").classList.add("hidden");$("errors-page").classList.add("hidden");$("review-page").classList.remove("hidden");$("written-page").classList.add("hidden");$("top-title").textContent="Questões marcadas para revisão";
- const entries=Object.values(state.review),list=$("review-list");list.innerHTML="";
+ const allEntries=Object.values(state.review),entries=filter==="all"?allEntries:allEntries.filter(entry=>entry.subjectId===filter),list=$("review-list");list.innerHTML="";
  $("review-total").textContent=`${entries.length} ${entries.length===1?"questão marcada":"questões marcadas"}`;
- if(!entries.length){list.innerHTML=`<div class="errors-empty"><div class="empty-mark">☆</div><h3>Nenhuma questão marcada</h3><p>Use “Marcar para revisão” durante os estudos para guardar questões que deseja rever depois.</p></div>`;return}
+ if(!entries.length){list.innerHTML=`<div class="errors-empty"><div class="empty-mark">☆</div><h3>${allEntries.length?"Nenhuma questão marcada nesta matéria":"Nenhuma questão marcada"}</h3><p>${allEntries.length?"Escolha outra matéria ou selecione Todas as matérias.":"Use “Marcar para revisão” durante os estudos para guardar questões que deseja rever depois."}</p></div>`;return}
  SUBJECTS.forEach(subject=>{
   const questions=state.banks[subject.id]?.questions||[];
   const items=entries.filter(entry=>entry.subjectId===subject.id).map(entry=>({entry,q:questions.find(q=>q.id===entry.questionId)})).filter(item=>item.q);
@@ -371,4 +373,5 @@ applyTheme(localStorage.getItem(UI_THEME_KEY)||"light");
 applyMenu(localStorage.getItem(UI_MENU_KEY)==="1");
 $("theme-toggle").addEventListener("click",()=>applyTheme(document.body.dataset.theme==="dark"?"light":"dark"));
 $("sidebar-toggle").addEventListener("click",()=>applyMenu(!document.body.classList.contains("sidebar-collapsed")));
+$("review-subject-filter").addEventListener("change",event=>showReview(event.target.value));
 start();
