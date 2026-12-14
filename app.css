@@ -227,3 +227,8 @@ body[data-theme="dark"] .code-feedback.good{background:#17372d;border-color:#286
 .reset-subject-select option{background:#fff;color:#182235}
 body[data-theme="dark"] .reset-subject-select{background:#202b3b;color:#f4f6fb;color-scheme:dark}
 body[data-theme="dark"] .reset-subject-select option{background:#202b3b;color:#f4f6fb}
+
+/* Acesso ao reset também no menu recolhido e em telas estreitas */
+body.sidebar-collapsed #reset-open{display:flex!important;justify-content:center;align-items:center;font-size:0!important;padding:11px 5px!important;min-height:42px}
+body.sidebar-collapsed #reset-open .side-icon{display:block!important;font-size:21px!important;flex:0 0 28px}
+@media(max-width:760px){.sidebar #reset-open{display:flex!important}body.sidebar-collapsed .sidebar #reset-open{display:flex!important;justify-content:center;font-size:0!important}body.sidebar-collapsed .sidebar #reset-open .side-icon{display:block!important;font-size:21px!important}}
