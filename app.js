@@ -320,9 +320,18 @@ $("confirm-answer").addEventListener("click",()=>{
  $("confirm-answer").classList.add("hidden");
 });
 function displayResult(q,record){
- document.querySelectorAll(".answer-option").forEach((button,index)=>{button.disabled=true;const letter=Object.keys(q.options)[index];if(letter===q.correct)button.classList.add("correct");if(letter===record.choice&&!record.correct)button.classList.add("incorrect")});
+ const optionMap=state.optionMaps[q.id]||Object.fromEntries(Object.keys(q.options).map(k=>[k,k]));
+ const visibleForOriginal=Object.fromEntries(Object.entries(optionMap).map(([visible,original])=>[original,visible]));
+ document.querySelectorAll(".answer-option").forEach(button=>{
+  button.disabled=true;
+  const visibleLetter=button.querySelector(".answer-letter")?.textContent;
+  const originalLetter=optionMap[visibleLetter];
+  if(originalLetter===q.correct)button.classList.add("correct");
+  if(originalLetter===record.choice&&!record.correct)button.classList.add("incorrect");
+ });
+ const correctVisible=visibleForOriginal[q.correct]||q.correct;
  const feedback=$("answer-feedback");feedback.className="answer-feedback "+(record.correct?"good":"bad");
- feedback.innerHTML=`<strong>${record.correct?"Resposta correta.":"Resposta incorreta. Alternativa correta: "+q.correct}</strong>${escapeHTML(q.explanation||"Não há explicação cadastrada para esta questão.")}`;
+ feedback.innerHTML=`<strong>${record.correct?"Resposta correta.":"Resposta incorreta. Alternativa correta: "+correctVisible}</strong>${escapeHTML(q.explanation||"Não há explicação cadastrada para esta questão.")}`;
 }
 function answer(choice){
  const q=state.questions[state.index];if(currentAnswer(q))return;
