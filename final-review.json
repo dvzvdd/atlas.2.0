@@ -1,0 +1,1202 @@
+{
+  "logic": {
+    "title": "Lógica e Programação",
+    "questions": [
+      {
+        "id": "logic-1",
+        "number": 1,
+        "title": "Questão 1",
+        "statement": "Na declaração de métodos em C#, qual palavra-chave indica que o método não retorna nenhum valor?",
+        "options": {
+          "A": "null",
+          "B": "empty",
+          "C": "void",
+          "D": "static",
+          "E": "private"
+        },
+        "correct": "C",
+        "explanation": "void indica que o método executa uma ação sem retornar nenhum valor."
+      },
+      {
+        "id": "logic-2",
+        "number": 2,
+        "title": "Questão 2",
+        "statement": "Na sigla CRUD, utilizada em sistemas com banco de dados, as quatro operações correspondem, respectivamente, a:",
+        "options": {
+          "A": "Create (Criar), Read (Ler), Update (Atualizar) e Delete (Excluir).",
+          "B": "Connect (Conectar), Run (Executar), Upload (Enviar) e Download (Baixar).",
+          "C": "Compile (Compilar), Return (Retornar), Undo (Desfazer) e Debug (Depurar).",
+          "D": "Class (Classe), Reference (Referência), Unit (Unidade) e Data (Dados).",
+          "E": "Copy (Copiar), Reset (Reiniciar), Use (Usar) e Drop (Apagar)."
+        },
+        "correct": "A",
+        "explanation": "CRUD significa Create, Read, Update e Delete (Cadastrar, Consultar, Alterar e Excluir)."
+      },
+      {
+        "id": "logic-3",
+        "number": 3,
+        "title": "Questão 3",
+        "statement": "Em Programação Orientada a Objetos (POO) em C#, qual palavra-chave é usada para criar (instanciar) um novo objeto a partir de uma classe?",
+        "options": {
+          "A": "class",
+          "B": "return",
+          "C": "new",
+          "D": "this",
+          "E": "using"
+        },
+        "correct": "C",
+        "explanation": "A palavra reservada new instancia objetos em memória a partir de uma classe."
+      },
+      {
+        "id": "logic-4",
+        "number": 4,
+        "title": "Questão 4",
+        "statement": "Qual pacote deve ser importado em um projeto C# para habilitar a comunicação com um banco de dados MySQL?",
+        "options": {
+          "A": "System.Data.SqlClient",
+          "B": "MySql.Data",
+          "C": "Microsoft.Office.Interop",
+          "D": "System.Drawing",
+          "E": "Newtonsoft.Json"
+        },
+        "correct": "B",
+        "explanation": "O pacote MySql.Data fornece as classes de integração entre C# e MySQL."
+      },
+      {
+        "id": "logic-5",
+        "number": 5,
+        "title": "Questão 5",
+        "statement": "Qual alternativa apresenta uma assinatura de método escrita corretamente em C# para um método público chamado ExibirSaudacao que recebe uma string chamada nome e não retorna valor?",
+        "options": {
+          "A": "public string void ExibirSaudacao(string nome)",
+          "B": "void public ExibirSaudacao(nome string)",
+          "C": "public void ExibirSaudacao(string nome)",
+          "D": "private ExibirSaudacao(string nome): void",
+          "E": "public ExibirSaudacao(nome) Simulado de Lógica e Programação — 20 Questões Page 1 of 6 Nível 2 — Médio (Questões 6 a 10)"
+        },
+        "correct": "C",
+        "explanation": "Ordem correta em C#: visibilidade + retorno + nome + (tipo parâmetro)."
+      },
+      {
+        "id": "logic-6",
+        "number": 6,
+        "title": "Questão 6",
+        "statement": "Analise o método em C# abaixo. Qual será o valor retornado pela chamada ValidarLogin(16, true)? public bool ValidarLogin(int idade, bool temAutorizacao) { return (idade >= 18) && temAutorizacao; }",
+        "options": {
+          "A": "true",
+          "B": "false",
+          "C": "16",
+          "D": "null",
+          "E": "Erro de compilação"
+        },
+        "correct": "B",
+        "explanation": "(16 >= 18) é false; no operador &&, false && true resulta em false."
+      },
+      {
+        "id": "logic-7",
+        "number": 7,
+        "title": "Questão 7",
+        "statement": "Sobre o encapsulamento em C# utilizando atributos private e métodos get e set, é CORRETO afirmar que sua principal finalidade é:",
+        "options": {
+          "A": "Impedir que qualquer classe do programa seja instanciada com new.",
+          "B": "Tornar todos os atributos acessíveis diretamente de fora da classe, sem controle.",
+          "C": "Controlar o acesso aos dados da classe, permitindo validações ou regras na leitura e alteração de valores.",
+          "D": "Substituir completamente o uso de bancos de dados MySQL.",
+          "E": "Obrigar todos os métodos a retornarem valores do tipo string."
+        },
+        "correct": "C",
+        "explanation": "Métodos get e set protegem atributos private e permitem validações."
+      },
+      {
+        "id": "logic-8",
+        "number": 8,
+        "title": "Questão 8",
+        "statement": "Dada a classe Produto abaixo, qual alternativa demonstra a criação correta de um objeto e a chamada do método AdicionarEstoque? public class Produto { public string Nome; public int QuantidadeEstoque; public void AdicionarEstoque(int qtd) { QuantidadeEstoque += qtd; } }",
+        "options": {
+          "A": "Produto p = new Produto(); p.AdicionarEstoque(10);",
+          "B": "Produto.AdicionarEstoque(10);",
+          "C": "int x = new Produto.AdicionarEstoque(10);",
+          "D": "Produto p = Produto(); p.AdicionarEstoque = 10;",
+          "E": "AdicionarEstoque.p(10);"
+        },
+        "correct": "A",
+        "explanation": "Como o método não é estático, instancia-se new Produto() e chama-se pelo objeto p."
+      },
+      {
+        "id": "logic-9",
+        "number": 9,
+        "title": "Questão 9",
+        "statement": "Na classe de conexão com MySQL em C#, qual é a classe responsável por representar e abrir a conexão com o banco de dados?",
+        "options": {
+          "A": "MySqlCommand",
+          "B": "MySqlDataAdapter",
+          "C": "MySqlConnection",
+          "D": "DataTable",
+          "E": "DataGridView Simulado de Lógica e Programação — 20 Questões Page 2 of 6"
+        },
+        "correct": "C",
+        "explanation": "MySqlConnection gerencia e abre (.Open()) a conexão com o banco."
+      },
+      {
+        "id": "logic-10",
+        "number": 10,
+        "title": "Questão 10",
+        "statement": "Considere o método abaixo em C#: public double Media(int v1, int v2, int v3) { return (v1 + v2 + v3) / 3.0; } Por que foi escrito 3.0 (número decimal) em vez de 3 (inteiro)?",
+        "options": {
+          "A": "Porque o C# proíbe dividir por números inteiros dentro de métodos.",
+          "B": "Para evitar divisão inteira (que descartaria a parte decimal do resultado).",
+          "C": "Porque v1, v2 e v3 são do tipo string.",
+          "D": "Para converter automaticamente o retorno para bool.",
+          "E": "Porque métodos public exigem sempre ponto decimal. Nível 3 — Difícil (Questões 11 a 15)"
+        },
+        "correct": "B",
+        "explanation": "Em C#, dividir int / int descarta as casas decimais; usar 3.0 força divisão real"
+      },
+      {
+        "id": "logic-11",
+        "number": 11,
+        "title": "Questão 11",
+        "statement": "Observe a assinatura incompleta do método que deverá ser acessível apenas dentro da própria classe, retornar um texto, chamar-se GerarCodigo e receber um inteiro id e uma string categoria: _______ _______ GerarCodigo(_______ id, _______ categoria) Qual alternativa preenche as lacunas corretamente, na ordem?",
+        "options": {
+          "A": "public, string, int, string",
+          "B": "private, void, int, string",
+          "C": "private, string, int, string",
+          "D": "internal, int, string, int",
+          "E": "private, string, double, char"
+        },
+        "correct": "C",
+        "explanation": "private restringe à própria classe, retorno string, parâmetros int id e string"
+      },
+      {
+        "id": "logic-12",
+        "number": 12,
+        "title": "Questão 12",
+        "statement": "Em uma classe de conexão C# + MySQL, para executar comandos SQL que não retornam tabela de dados (como INSERT, UPDATE e DELETE), utiliza-se:",
+        "options": {
+          "A": "MySqlDataAdapter e DataTable.",
+          "B": "MySqlCommand com o método ExecuteNonQuery().",
+          "C": "DataGridView com o método Open().",
+          "D": "MySqlConnection com o método Fill().",
+          "E": "string.Format() sem abrir conexão."
+        },
+        "correct": "B",
+        "explanation": "Comandos sem retorno de tabela (INSERT, UPDATE, DELETE) usam MySqlCommand."
+      },
+      {
+        "id": "logic-13",
+        "number": 13,
+        "title": "Questão 13",
+        "statement": "Na classe Conexao abaixo, qual parte da string dadosConexao define o nome do banco de dados e qual bloco trata possíveis falhas ao tentar abrir a conexão? string dadosConexao = \"server=localhost; database=DB_EscolaCRUD; uid=root; pwd=;\"; try { conn = new MySqlConnection(dadosConexao); conn.Open(); } catch (MySqlException ex) { throw new Exception(\"A conexão não foi estabelecida.\\n\" + ex.Message); }",
+        "options": {
+          "A": "server=localhost e o bloco try.",
+          "B": "database=DB_EscolaCRUD e o bloco catch (MySqlException ex).",
+          "C": "uid=root e o método Open().",
+          "D": "pwd=; e o comando new MySqlConnection.",
+          "E": "DB_EscolaCRUD não é o banco, e sim a tabela principal. Simulado de Lógica e Programação — 20 Questões Page 3 of 6"
+        },
+        "correct": "B",
+        "explanation": "database=DB_EscolaCRUD indica o banco; catch (MySqlException ex) captura"
+      },
+      {
+        "id": "logic-14",
+        "number": 14,
+        "title": "Questão 14",
+        "statement": "Qual será a saída do método ClassificarIMC(80, 1.80) abaixo? (Dica: 80 / 3,24 ≈ 24,69) public string ClassificarIMC(double peso, double altura) { double imc = peso / (altura * altura); if (imc < 18.5) return \"Abaixo do peso\"; else if (imc >= 18.5 && imc < 24.9) return \"Peso normal\"; else if (imc >= 25 && imc < 29.9) return \"Sobrepeso\"; else return \"Obesidade\"; }",
+        "options": {
+          "A": "\"Abaixo do peso\"",
+          "B": "\"Peso normal\"",
+          "C": "\"Sobrepeso\"",
+          "D": "\"Obesidade\"",
+          "E": "Erro de execução"
+        },
+        "correct": "B",
+        "explanation": "80 / (1,80 × 1,80) ≈ 24,69, que satisfaz >= 18.5 && < 24.9 (Peso normal)."
+      },
+      {
+        "id": "logic-15",
+        "number": 15,
+        "title": "Questão 15",
+        "statement": "Em um método ExecutarConsulta(string sql) que executa um comando SELECT no MySQL e devolve os registros para preencher um DataGridView, quais classes são combinadas para armazenar e retornar os dados?",
+        "options": {
+          "A": "MySqlDataAdapter para preencher um DataTable, retornando o DataTable.",
+          "B": "MySqlCommand para preencher um bool, retornando true.",
+          "C": "MySqlConnection para retornar diretamente uma string.",
+          "D": "void, pois consultas SELECT nunca retornam dados.",
+          "E": "Console.ReadLine() para converter SQL em int. Nível 4 — Muito Difícil (Questões 16 a 20)"
+        },
+        "correct": "A",
+        "explanation": "MySqlDataAdapter preenche um DataTable com os registros retornados pelo"
+      },
+      {
+        "id": "logic-16",
+        "number": 16,
+        "title": "Questão 16",
+        "statement": "Analise novamente o método ClassificarIMC da questão 14. Existe uma falha lógica de intervalo nas condições else if. Qual valor de imc causará uma classificação incorreta de \"Obesidade\"?",
+        "options": {
+          "A": "17.0",
+          "B": "22.5",
+          "C": "24.95 (valores entre 24,9 e 25,0)",
+          "D": "27.0",
+          "E": "35.0"
+        },
+        "correct": "C",
+        "explanation": "Valores entre 24,9 e 25,0 (como 24,95) falham nas condições anteriores e caem no else"
+      },
+      {
+        "id": "logic-17",
+        "number": 17,
+        "title": "Questão 17",
+        "statement": "Qual método completo em C# implementa corretamente a regra: retornar true se valorCompra >= 150.0 OU se clienteVip for true; caso contrário, retornar false?",
+        "options": {
+          "A": "public bool PodeResgatarDesconto(double valorCompra, bool clienteVip) { return valorCompra >= 150.0 && clienteVip; }",
+          "B": "public bool PodeResgatarDesconto(double valorCompra, bool clienteVip) { return valorCompra >= 150.0 || clienteVip; }",
+          "C": "public void PodeResgatarDesconto(double valorCompra, bool clienteVip) { return valorCompra >= 150.0 || clienteVip; }",
+          "D": "public bool PodeResgatarDesconto(int valorCompra, string clienteVip) { return valorCompra > 150 || clienteVip == \"true\"; }",
+          "E": "public string PodeResgatarDesconto(double valorCompra, bool clienteVip) { return \"true\"; }"
+        },
+        "correct": "B",
+        "explanation": "Usa tipo de retorno bool, parâmetros double e bool, e operador lógico || (OU)."
+      },
+      {
+        "id": "logic-18",
+        "number": 18,
+        "title": "Questão 18",
+        "statement": "Observe os métodos de encapsulamento de uma classe Veiculo. Em qual alternativa há um erro de código que impedirá a compilação ou o funcionamento correto?",
+        "options": {
+          "A": "public string getPlaca() { return this.placa; }",
+          "B": "public void setPlaca(string placa) { this.placa = placa; }",
+          "C": "public void setAnoFabricacao(int ano) { this.anoFabricacao = ano; }",
+          "D": "public string getPlaca() { this.placa = placa; }",
+          "E": "public int getAnoFabricacao() { return this.anoFabricacao; } Simulado de Lógica e Programação — 20 Questões Page 4 of 6"
+        },
+        "correct": "D",
+        "explanation": "getPlaca() promete retornar string, mas não tem return e atribui uma variável"
+      },
+      {
+        "id": "logic-19",
+        "number": 19,
+        "title": "Questão 19",
+        "statement": "Sobre o método Conectar() apresentado nos Estudos Autônomos (server=localhost; database=DB_EscolaCRUD; uid=root; pwd=;), assinale a alternativa que apresenta uma situação que NÃO causará erro de conexão:",
+        "options": {
+          "A": "O serviço do servidor MySQL estar desligado no computador.",
+          "B": "O banco de dados DB_EscolaCRUD não existir no servidor MySQL.",
+          "C": "A senha do usuário root estar configurada como \"1234\", enquanto a string tem pwd=;.",
+          "D": "O servidor MySQL estar ativo em localhost, o banco DB_EscolaCRUD existir e o usuário root não exigir senha.",
+          "E": "O nome do banco de dados estar escrito errado na string de conexão."
+        },
+        "correct": "D",
+        "explanation": "Com serviço ativo, banco existente e credenciais compatíveis, conn.Open() funciona"
+      },
+      {
+        "id": "logic-20",
+        "number": 20,
+        "title": "Questão 20",
+        "statement": "No projeto CRUD_ANIMAIS, um aluno criou a classe Animal com os atributos privados idAnimal (int), nome (string), idade (int), raca (string), peso (double), dataNascimento (DateTime) e nomeDono (string). Ao configurar o DataGridView após clicar em CADASTRAR, qual é a sequência lógica correta para atualizar a tabela na tela?",
+        "options": {
+          "A": "Executar o INSERT no MySQL, chamar ListarAnimal() (que executa o SELECT e retorna um DataTable) e atribuir esse retorno ao dataGridView.DataSource.",
+          "B": "Chamar dataGridView.DataSource = null antes de abrir a conexão e nunca executar SELECT.",
+          "C": "Executar apenas UPDATE e fechar o formulário sem recarregar os dados.",
+          "D": "Converter o objeto Animal em void e passar para o método ExcluirAnimal().",
+          "E": "Salvar os dados apenas na variável local do botão, sem usar a classe Conexao."
+        },
+        "correct": "A",
+        "explanation": "Após gravar com INSERT, o DataGridView é atualizado atribuindo o DataTable"
+      }
+    ]
+  },
+  "physics": {
+    "title": "Física",
+    "questions": [
+      {
+        "id": "physics-1",
+        "number": 1,
+        "title": "Questão 1",
+        "statement": "Na óptica geométrica, o vidro fosco e o papel vegetal permitem a passagem da luz, mas de forma irregular, impedindo a visualização nítida dos objetos atrás deles. Esses materiais são classificados como meios:",
+        "options": {
+          "A": "Transparentes.",
+          "B": "Opacos.",
+          "C": "Translúcidos.",
+          "D": "Refletores.",
+          "E": "Luminosos."
+        },
+        "correct": "C",
+        "explanation": "Meios translúcidos deixam a luz passar de modo irregular, dificultando a visão nítida."
+      },
+      {
+        "id": "physics-2",
+        "number": 2,
+        "title": "Questão 2",
+        "statement": "Uma lanterna acesa em um quarto escuro é considerada uma fonte de luz primária, enquanto um livro sobre a mesa iluminado por essa lanterna atua como:",
+        "options": {
+          "A": "Fonte de luz secundária, pois reflete difusamente a luz recebida.",
+          "B": "Fonte de luz primária, pois produz sua própria radiação visível.",
+          "C": "Meio transparente, pois absorve toda a luz incidente.",
+          "D": "Corpo luminoso incandescente.",
+          "E": "Objeto emissor de fótons por efeito fotoelétrico."
+        },
+        "correct": "A",
+        "explanation": "O livro não gera luz própria; ele reflete a luz da lanterna (fonte secundária)."
+      },
+      {
+        "id": "physics-3",
+        "number": 3,
+        "title": "Questão 3",
+        "statement": "A formação de eclipses solares e lunares, bem como a projeção de sombras com contornos definidos, é explicada diretamente por qual princípio da óptica geométrica?",
+        "options": {
+          "A": "Princípio da independência dos raios de luz.",
+          "B": "Princípio da reversibilidade dos raios de luz.",
+          "C": "Princípio da propagação retilínea da luz.",
+          "D": "Princípio da polarização da luz.",
+          "E": "Princípio da dualidade onda-partícula."
+        },
+        "correct": "C",
+        "explanation": "Sombras, penumbras e eclipses decorrem da propagação retilínea da luz."
+      },
+      {
+        "id": "physics-4",
+        "number": 4,
+        "title": "Questão 4",
+        "statement": "Nos processos cotidianos de eletrização (como esfregar um pente no cabelo ou um bastão em um tecido), a alteração da carga elétrica de um corpo ocorre exclusivamente devido à transferência de:",
+        "options": {
+          "A": "Prótons.",
+          "B": "Nêutrons.",
+          "C": "Elétrons.",
+          "D": "Fótons.",
+          "E": "Núcleos atômicos."
+        },
+        "correct": "C",
+        "explanation": "Apenas elétrons se transferem entre corpos na eletrização comum."
+      },
+      {
+        "id": "physics-5",
+        "number": 5,
+        "title": "Questão 5",
+        "statement": "Quando dois corpos inicialmente neutros e de materiais diferentes são atritados entre si e isolados do ambiente, eles adquirem cargas elétricas de:",
+        "options": {
+          "A": "Mesmo módulo e mesmo sinal.",
+          "B": "Módulos diferentes e mesmo sinal.",
+          "C": "Mesmo módulo e sinais opostos.",
+          "D": "Módulos diferentes e sinais opostos.",
+          "E": "Carga nula, pois a carga sempre se anula no atrito. Simulado de Física — Óptica e Eletrostática (20 Questões) Page 1 of 5 Nível 2 — Médio (Questões 6 a 10)"
+        },
+        "correct": "C",
+        "explanation": "No atrito, um corpo perde elétrons e o outro ganha os mesmos elétrons (módulos iguais,"
+      },
+      {
+        "id": "physics-6",
+        "number": 6,
+        "title": "Questão 6",
+        "statement": "De acordo com o modelo quântico de Einstein para o efeito fotoelétrico, a energia de cada fóton de luz incidente em uma placa metálica depende exclusivamente:",
+        "options": {
+          "A": "Da intensidade (brilho) da fonte luminosa.",
+          "B": "Do tempo de exposição da placa à luz.",
+          "C": "Da frequência da radiação luminosa.",
+          "D": "Da área da superfície metálica iluminada.",
+          "E": "Da temperatura do ambiente ao redor."
+        },
+        "correct": "C",
+        "explanation": "A energia do fóton é proporcional apenas à sua frequência (intensidade define a"
+      },
+      {
+        "id": "physics-7",
+        "number": 7,
+        "title": "Questão 7",
+        "statement": "Uma câmara escura de orifício tem profundidade de 20 cm. Ao apontar seu orifício para um prédio de 15 m de altura localizado a 30 m de distância, qual será a altura da imagem projetada no anteparo interno da câmara e qual sua característica?",
+        "options": {
+          "A": "10 cm; real e invertida.",
+          "B": "10 cm; virtual e direita.",
+          "C": "15 cm; real e invertida.",
+          "D": "20 cm; real e maior.",
+          "E": "5 cm; virtual e menor."
+        },
+        "correct": "A",
+        "explanation": "i / o = p′ / p ⇒  i / 15 = 0,20 / 30 ⇒  i = 0,10 m = 10 cm. Em câmara escura, a imagem é real"
+      },
+      {
+        "id": "physics-8",
+        "number": 8,
+        "title": "Questão 8",
+        "statement": "Uma pessoa está parada em frente a um espelho plano vertical a uma distância de 2,5 m dele. Se ela caminhar 0,8 m em direção ao espelho, qual será a nova distância entre a pessoa e sua imagem conjugada?",
+        "options": {
+          "A": "1,7 m",
+          "B": "3,4 m",
+          "C": "4,2 m",
+          "D": "5,0 m",
+          "E": "6,6 m"
+        },
+        "correct": "B",
+        "explanation": "Nova distância ao espelho: 2,5 − 0,8 = 1,7 m. Distância objeto–imagem: 2 × 1,7 = 3,4 m."
+      },
+      {
+        "id": "physics-9",
+        "number": 9,
+        "title": "Questão 9",
+        "statement": "Três esferas metálicas idênticas e isoladas possuem cargas iniciais QA = +10 μC, QB = −4 μC e QC = +6 μC. Após serem colocadas em contato simultâneo e separadas, qual será a carga final de cada esfera?",
+        "options": {
+          "A": "+2 μC",
+          "B": "+3 μC",
+          "C": "+4 μC",
+          "D": "+6 μC",
+          "E": "+12 μC"
+        },
+        "correct": "C",
+        "explanation": "Qfinal = (10 − 4 + 6) / 3 = 12 / 3 = +4 μC em cada esfera."
+      },
+      {
+        "id": "physics-10",
+        "number": 10,
+        "title": "Questão 10",
+        "statement": "Um bastão carregado negativamente é aproximado, sem tocar, de uma esfera metálica neutra apoiada em suporte isolante. Em seguida, liga-se a esfera à Terra por um fio condutor. Se o fio terra for desconectado antes de afastar o bastão, a esfera ficará:",
+        "options": {
+          "A": "Eletricamente neutra.",
+          "B": "Carregada negativamente.",
+          "C": "Carregada positivamente.",
+          "D": "Polarizada permanentemente com carga total nula.",
+          "E": "Com o mesmo módulo de carga do bastão e sinal negativo. Simulado de Física — Óptica e Eletrostática (20 Questões) Page 2 of 5 Nível 3 — Difícil (Questões 11 a 15)"
+        },
+        "correct": "C",
+        "explanation": "O indutor negativo repele elétrons para a Terra. Desligar o terra antes mantém a esfera"
+      },
+      {
+        "id": "physics-11",
+        "number": 11,
+        "title": "Questão 11",
+        "statement": "Ao atravessar um prisma de vidro, um feixe de luz branca se decompõe nas cores do espectro visível, com a luz violeta sofrendo um desvio maior do que a luz vermelha. Isso ocorre porque:",
+        "options": {
+          "A": "O vidro cria novas cores ao absorver energia térmica da luz branca.",
+          "B": "Todas as cores têm a mesma frequência, mas comprimentos de onda idênticos no vidro.",
+          "C": "Cada cor tem uma frequência distinta, fazendo com que o vidro apresente um índice de refração diferente para cada uma.",
+          "D": "O prisma reflete totalmente a luz vermelha e absorve a luz violeta.",
+          "E": "A velocidade da luz no vácuo varia de acordo com a cor."
+        },
+        "correct": "C",
+        "explanation": "Cada cor tem frequência própria, resultando em índice de refração e desvio diferentes no"
+      },
+      {
+        "id": "physics-12",
+        "number": 12,
+        "title": "Questão 12",
+        "statement": "Em um dia ensolarado, um poste vertical projeta uma sombra horizontal de 6,0 m no chão. No mesmo instante, um estudante de 1,6 m de altura projeta uma sombra de 1,2 m. Qual é a altura do poste?",
+        "options": {
+          "A": "4,5 m",
+          "B": "6,4 m",
+          "C": "7,2 m",
+          "D": "8,0 m",
+          "E": "9,6 m"
+        },
+        "correct": "D",
+        "explanation": "Semelhança de triângulos: H / 6,0 = 1,6 / 1,2 ⇒  H = 8,0 m."
+      },
+      {
+        "id": "physics-13",
+        "number": 13,
+        "title": "Questão 13",
+        "statement": "Três esferas condutoras idênticas A, B e C possuem cargas iniciais QA = 0, QB = +8,0 μC e QC = −2,0 μC. A esfera A é encostada primeiramente na esfera B, separada, e em seguida encostada na esfera C. Quais são as cargas finais de A, B e C, respectivamente?",
+        "options": {
+          "A": "+1,0 μC, +4,0 μC e +1,0 μC",
+          "B": "+2,0 μC, +2,0 μC e +2,0 μC",
+          "C": "+4,0 μC, +4,0 μC e −2,0 μC",
+          "D": "+1,0 μC, +1,0 μC e +4,0 μC",
+          "E": "0 μC, +3,0 μC e +3,0 μC"
+        },
+        "correct": "A",
+        "explanation": "1º (A e B): (0 + 8)/2 = +4 μC cada. 2º (A e C): (4 − 2)/2 = +1 μC cada. Final: A=+1, B=+4,"
+      },
+      {
+        "id": "physics-14",
+        "number": 14,
+        "title": "Questão 14",
+        "statement": "Duas pequenas cargas elétricas puntiformes q1 = +4,0 μC e q2 = +9,0 μC estão fixas no vácuo a uma distância de 0,3 m uma da outra. Dado k0 = 9,0 × 109 N·m2/C2, qual é a intensidade da força de repulsão entre elas?",
+        "options": {
+          "A": "1,2 N",
+          "B": "2,4 N",
+          "C": "3,6 N",
+          "D": "4,8 N",
+          "E": "9,0 N"
+        },
+        "correct": "C",
+        "explanation": "F = 9×109 × (4×10−6 × 9×10−6) / 0,09 = 324×10−3 / 0,09 = 3,6 N."
+      },
+      {
+        "id": "physics-15",
+        "number": 15,
+        "title": "Questão 15",
+        "statement": "Duas cargas elétricas puntiformes interagem no vácuo com uma força elétrica de intensidade F. Se o módulo de uma das cargas for triplicado, o módulo da outra for quadruplicado e a distância entre elas for dobrada, a nova força elétrica será igual a:",
+        "options": {
+          "A": "2F",
+          "B": "3F",
+          "C": "6F",
+          "D": "12F",
+          "E": "F / 2 Simulado de Física — Óptica e Eletrostática (20 Questões) Page 3 of 5 Nível 4 — Muito Difícil (Questões 16 a 20)"
+        },
+        "correct": "B",
+        "explanation": "F′ = (3 × 4) / 22 × F = (12 / 4) F = 3F."
+      },
+      {
+        "id": "physics-16",
+        "number": 16,
+        "title": "Questão 16",
+        "statement": "Um espelho plano vertical é colocado diante de uma pessoa. Para que a pessoa consiga enxergar seu corpo inteiro refletido, o espelho deve ter altura mínima igual a metade da altura da pessoa. Se uma pessoa de 1,80 m tem os olhos a 1,68 m do chão, qual deve ser a altura mínima do espelho e a que altura do chão deve ficar sua borda inferior?",
+        "options": {
+          "A": "0,90 m e 0,84 m",
+          "B": "0,90 m e 0,78 m",
+          "C": "1,00 m e 0,84 m",
+          "D": "0,84 m e 0,90 m",
+          "E": "1,80 m e 0 m"
+        },
+        "correct": "A",
+        "explanation": "Altura mínima = 1,80 / 2 = 0,90 m. Borda inferior = metade da altura dos olhos = 1,68 / 2 ="
+      },
+      {
+        "id": "physics-17",
+        "number": 17,
+        "title": "Questão 17",
+        "statement": "A luz do Sol penetra por um pequeno orifício no teto de um galpão escuro e projeta no chão, situado a 5,0 m abaixo do orifício, um círculo luminoso de raio aproximadamente 2,3 cm. Sabendo que a distância Terra– Sol é de cerca de 1,5 × 108 km, qual é o raio aproximado do Sol?",
+        "options": {
+          "A": "6,9 × 104 km",
+          "B": "6,9 × 105 km",
+          "C": "3,4 × 105 km",
+          "D": "1,4 × 106 km",
+          "E": "4,6 × 105 km"
+        },
+        "correct": "B",
+        "explanation": "RS / dS = r / h ⇒  RS = (0,023 / 5,0) × 1,5×108 = 6,9×105 km."
+      },
+      {
+        "id": "physics-18",
+        "number": 18,
+        "title": "Questão 18",
+        "statement": "Três pequenas esferas metálicas idênticas A, B e C têm cargas iniciais QA = +10 μC, QB = −2 μC e QC = +6 μC. Primeiro coloca-se A em contato com B e separa-se; depois coloca-se B em contato com C e separa-se. Por fim, A e C são fixadas no vácuo a uma distância de 0,6 m. Dado k0 = 9,0 × 109 N·m2/C2, a força elétrica entre A e C vale:",
+        "options": {
+          "A": "0,25 N",
+          "B": "0,50 N",
+          "C": "0,75 N",
+          "D": "1,00 N",
+          "E": "1,50 N"
+        },
+        "correct": "B",
+        "explanation": "A e B: (10−2)/2 = +4 μC. B e C: (4+6)/2 = +5 μC. F = 9×109×(4×10−6×5×10−6)/0,36 ="
+      },
+      {
+        "id": "physics-19",
+        "number": 19,
+        "title": "Questão 19",
+        "statement": "Duas cargas puntiformes idênticas de 4,0 × 10−6 C interagem no vácuo com uma força elétrica repulsiva de módulo 0,4 N. Adotando k0 = 9,0 × 109 N·m2/C2, a distância entre os centros dessas cargas é:",
+        "options": {
+          "A": "0,3 m",
+          "B": "0,4 m",
+          "C": "0,5 m",
+          "D": "0,6 m",
+          "E": "0,9 m"
+        },
+        "correct": "D",
+        "explanation": "d2 = 9×109×(16×10−12) / 0,4 = 0,144 / 0,4 = 0,36 ⇒  d = 0,6 m."
+      },
+      {
+        "id": "physics-20",
+        "number": 20,
+        "title": "Questão 20",
+        "statement": "Usando uma série triboelétrica onde a ordem (do mais positivo ao mais negativo) é: Pele humana → Vidro → Cabelo humano → Náilon → Seda → Isopor → PVC → Teflon, analise as afirmativas: (I) Ao atritar vidro com seda, o vidro cede elétrons e fica positivo. (II) Ao atritar cabelo humano com PVC, ambos ficam com cargas de sinais opostos e mesmo módulo. (III) Se um bastão de vidro é atritado com seda e outro de teflon com pele humana, ao aproximá-los haverá atração. (IV) Ao atritar náilon com isopor, o isopor cede elétrons ao náilon. Estão corretas apenas: Simulado de Física — Óptica e Eletrostática (20 Questões) Page 4 of 5",
+        "options": {
+          "A": "I e II.",
+          "B": "I, II e III.",
+          "C": "II, III e IV.",
+          "D": "I e IV.",
+          "E": "I, II, III e IV."
+        },
+        "correct": "B",
+        "explanation": "I, II e III corretas (vidro fica + e teflon fica −, atraindo-se). IV falsa: náilon fica + e isopor"
+      }
+    ]
+  },
+  "math": {
+    "title": "Geometria Analítica",
+    "questions": [
+      {
+        "id": "math-1",
+        "number": 1,
+        "title": "Questão 1",
+        "statement": "Um drone de entrega está posicionado no ponto A(3, 5) de um plano cartesiano. Ele se desloca 5 unidades para a esquerda (no eixo x) e 9 unidades para baixo (no eixo y). Quais são as suas novas coordenadas e a que distância ele se encontra do eixo x?",
+        "options": {
+          "A": "(-2, -4) e -4",
+          "B": "(-2, -4) e 4",
+          "C": "(8, 14) e 14",
+          "D": "(-2, 4) e 4",
+          "E": "(2, -4) e 2"
+        },
+        "correct": "B",
+        "explanation": "x = 3 − 5 = −2; y = 5 − 9 = −4. Distância ao eixo x é |y| = |−4| = 4."
+      },
+      {
+        "id": "math-2",
+        "number": 2,
+        "title": "Questão 2",
+        "statement": "Uma passarela retilínea conecta dois quiosques localizados nos pontos P(-6, 8) e Q(4, -2). Um bebedouro será instalado exatamente no ponto médio desse segmento. Quais são as coordenadas do bebedouro?",
+        "options": {
+          "A": "(-1, 3)",
+          "B": "(-2, 6)",
+          "C": "(5, -5)",
+          "D": "(1, -3)",
+          "E": "(-10, 10)"
+        },
+        "correct": "A",
+        "explanation": "M = ((−6+4)/2, (8−2)/2) = (−1, 3)."
+      },
+      {
+        "id": "math-3",
+        "number": 3,
+        "title": "Questão 3",
+        "statement": "Calcule a distância entre os pontos A(1, 2) e B(4, 6) no plano cartesiano.",
+        "options": {
+          "A": "3",
+          "B": "4",
+          "C": "5",
+          "D": "7",
+          "E": "25"
+        },
+        "correct": "C",
+        "explanation": "d = √((4−1)2 + (6−2)2) = √(9 + 16) = √25 = 5."
+      },
+      {
+        "id": "math-4",
+        "number": 4,
+        "title": "Questão 4",
+        "statement": "Determine as coordenadas do baricentro G do triângulo de vértices A(-2, 1), B(5, 7) e C(3, 4).",
+        "options": {
+          "A": "(2, 4)",
+          "B": "(3, 4)",
+          "C": "(6, 12)",
+          "D": "(2, 3)",
+          "E": "(4, 2)"
+        },
+        "correct": "A",
+        "explanation": "G = ((−2+5+3)/3, (1+7+4)/3) = (6/3, 12/3) = (2, 4)."
+      },
+      {
+        "id": "math-5",
+        "number": 5,
+        "title": "Questão 5",
+        "statement": "Qual é o coeficiente angular da reta que passa pelos pontos A(2, 3) e B(6, 11)?",
+        "options": {
+          "A": "1/2",
+          "B": "-2",
+          "C": "2",
+          "D": "4",
+          "E": "8 Simulado de Geometria Analítica — 20 Questões Page 1 of 5 Nível 2 — Médio (Questões 6 a 10)"
+        },
+        "correct": "C",
+        "explanation": "m = (11 − 3) / (6 − 2) = 8 / 4 = 2."
+      },
+      {
+        "id": "math-6",
+        "number": 6,
+        "title": "Questão 6",
+        "statement": "Uma loja A está no ponto A(2, 3). O ponto médio entre a loja A e a loja B é o ponto M(6, 7). Quais são as coordenadas da loja B?",
+        "options": {
+          "A": "(4, 5)",
+          "B": "(8, 10)",
+          "C": "(10, 11)",
+          "D": "(12, 14)",
+          "E": "(-2, -1)"
+        },
+        "correct": "C",
+        "explanation": "(2+xB)/2 = 6 ⇒  xB = 10; (3+yB)/2 = 7 ⇒  yB = 11."
+      },
+      {
+        "id": "math-7",
+        "number": 7,
+        "title": "Questão 7",
+        "statement": "Sabendo que os pontos A(k, 1), B(2, 5) e C(4, 9) são colineares (estão alinhados na mesma reta), qual é o valor de k?",
+        "options": {
+          "A": "-1",
+          "B": "0",
+          "C": "1",
+          "D": "2",
+          "E": "3"
+        },
+        "correct": "B",
+        "explanation": "Inclinação de BC é (9−5)/(4−2) = 2. Logo (5−1)/(2−k) = 2 ⇒  4 = 4 − 2k ⇒  k = 0."
+      },
+      {
+        "id": "math-8",
+        "number": 8,
+        "title": "Questão 8",
+        "statement": "Qual é a equação geral da reta que passa pelos pontos A(1, 2) e B(3, 8)?",
+        "options": {
+          "A": "3x − y − 1 = 0",
+          "B": "3x + y − 1 = 0",
+          "C": "x − 3y + 1 = 0",
+          "D": "3x − y + 1 = 0",
+          "E": "−3x − y − 1 = 0"
+        },
+        "correct": "A",
+        "explanation": "m = (8−2)/(3−1) = 3. y − 2 = 3(x − 1) ⇒  3x − y − 1 = 0."
+      },
+      {
+        "id": "math-9",
+        "number": 9,
+        "title": "Questão 9",
+        "statement": "Dada a equação da circunferência x2 + y2 − 4x + 6y − 3 = 0, quais são as coordenadas do centro C e a medida do raio r?",
+        "options": {
+          "A": "C(-2, 3) e r = 4",
+          "B": "C(2, -3) e r = 4",
+          "C": "C(4, -6) e r = 16",
+          "D": "C(2, -3) e r = 16",
+          "E": "C(-2, -3) e r = 3"
+        },
+        "correct": "B",
+        "explanation": "C = (4/2, −6/2) = (2, −3). r2 = 22 + (−3)2 − (−3) = 4 + 9 + 3 = 16 ⇒  r = 4."
+      },
+      {
+        "id": "math-10",
+        "number": 10,
+        "title": "Questão 10",
+        "statement": "Uma reta r tem equação 3y = 6x − 9. Uma reta s é paralela à reta r e passa pelo ponto P(1, 5). Qual é a equação reduzida da reta s?",
+        "options": {
+          "A": "y = 2x + 3",
+          "B": "y = 6x − 1",
+          "C": "y = −2x + 7",
+          "D": "y = (1/2)x + 3",
+          "E": "y = 2x − 3 Simulado de Geometria Analítica — 20 Questões Page 2 of 5 Nível 3 — Difícil (Questões 11 a 15)"
+        },
+        "correct": "A",
+        "explanation": "r: y = 2x − 3 (m = 2). Paralela por (1, 5): y − 5 = 2(x − 1) ⇒  y = 2x + 3."
+      },
+      {
+        "id": "math-11",
+        "number": 11,
+        "title": "Questão 11",
+        "statement": "Duas antenas estão posicionadas em A(1, 2) e B(5, 4). Deseja-se instalar uma estação de apoio P(x, 0) sobre o eixo das abscissas (eixo x) equidistante das duas antenas. Qual é o valor de x?",
+        "options": {
+          "A": "3",
+          "B": "4",
+          "C": "4,5",
+          "D": "5",
+          "E": "6"
+        },
+        "correct": "C",
+        "explanation": "(x−1)2 + 4 = (x−5)2 + 16 ⇒  −2x + 5 = −10x + 41 ⇒  8x = 36 ⇒  x = 4,5."
+      },
+      {
+        "id": "math-12",
+        "number": 12,
+        "title": "Questão 12",
+        "statement": "Qual é a equação geral da reta perpendicular à reta 2x − y + 5 = 0 que passa pelo ponto P(4, 2)?",
+        "options": {
+          "A": "x + 2y − 8 = 0",
+          "B": "x − 2y = 0",
+          "C": "2x + y − 10 = 0",
+          "D": "2x − y − 6 = 0",
+          "E": "x + 2y + 8 = 0"
+        },
+        "correct": "A",
+        "explanation": "r tem m = 2 ⇒  perpendicular tem m = −1/2. y − 2 = −(1/2)(x − 4) ⇒  x + 2y − 8 = 0."
+      },
+      {
+        "id": "math-13",
+        "number": 13,
+        "title": "Questão 13",
+        "statement": "Um terreno triangular possui vértices em A(1, 2), B(5, 2) e C(3, 8) no plano cartesiano (em km). Qual é a área desse triângulo, em km2?",
+        "options": {
+          "A": "10",
+          "B": "12",
+          "C": "16",
+          "D": "24",
+          "E": "32"
+        },
+        "correct": "B",
+        "explanation": "Base AB = 4 (de x=1 a x=5 na altura y=2) e altura = 8 − 2 = 6. Área = (4×6)/2 = 12"
+      },
+      {
+        "id": "math-14",
+        "number": 14,
+        "title": "Questão 14",
+        "statement": "A distância entre os pontos A(2, 1) e B(8, y), com B localizado no primeiro quadrante, é igual a 10 unidades. Determine o valor de y.",
+        "options": {
+          "A": "-7",
+          "B": "6",
+          "C": "7",
+          "D": "9",
+          "E": "11"
+        },
+        "correct": "D",
+        "explanation": "(8−2)2 + (y−1)2 = 100 ⇒  (y−1)2 = 64 ⇒  y − 1 = ±8. Como y > 0, y = 9."
+      },
+      {
+        "id": "math-15",
+        "number": 15,
+        "title": "Questão 15",
+        "statement": "Os pontos A(2, 6) e B(6, 2) são as extremidades do diâmetro de uma circunferência. Qual é a equação reduzida dessa circunferência?",
+        "options": {
+          "A": "(x − 4)2 + (y − 4)2 = 8",
+          "B": "(x − 4)2 + (y − 4)2 = 4",
+          "C": "(x − 4)2 + (y − 4)2 = 16",
+          "D": "(x + 4)2 + (y + 4)2 = 8",
+          "E": "x2 + y2 = 32 Simulado de Geometria Analítica — 20 Questões Page 3 of 5 Nível 4 — Muito Difícil (Questões 16 a 20)"
+        },
+        "correct": "A",
+        "explanation": "Centro C = ((2+6)/2, (6+2)/2) = (4, 4). r2 = (6−4)2 + (2−4)2 = 4 + 4 = 8."
+      },
+      {
+        "id": "math-16",
+        "number": 16,
+        "title": "Questão 16",
+        "statement": "As retas r: x + y − 5 = 0 e s: 2x − y − 1 = 0 se interceptam em um ponto P. Qual é a equação geral da reta perpendicular à reta r que passa pelo ponto P?",
+        "options": {
+          "A": "x − y + 1 = 0",
+          "B": "x + y − 5 = 0",
+          "C": "x − y − 1 = 0",
+          "D": "2x + y − 7 = 0",
+          "E": "x + 2y − 8 = 0"
+        },
+        "correct": "A",
+        "explanation": "Somando r e s: 3x − 6 = 0 ⇒  x = 2, y = 3 ⇒  P(2,3). Perpendicular a r (m=−1) tem"
+      },
+      {
+        "id": "math-17",
+        "number": 17,
+        "title": "Questão 17",
+        "statement": "A reta de equação 4x + 3y − 12 = 0 cruza os eixos coordenados nos pontos A e B. Qual é a distância entre A e B e a equação da circunferência de diâmetro AB?",
+        "options": {
+          "A": "5 e (x − 1,5)2 + (y − 2)2 = 6,25",
+          "B": "5 e (x − 3)2 + (y − 4)2 = 25",
+          "C": "7 e (x − 1,5)2 + (y − 2)2 = 25",
+          "D": "5 e (x + 1,5)2 + (y + 2)2 = 6,25",
+          "E": "4 e (x − 2)2 + (y − 1,5)2 = 4"
+        },
+        "correct": "A",
+        "explanation": "Eixos: A(3, 0) e B(0, 4). Distância = 5 ⇒  raio = 2,5 ⇒  r2 = 6,25. Centro = (1,5; 2)."
+      },
+      {
+        "id": "math-18",
+        "number": 18,
+        "title": "Questão 18",
+        "statement": "Um arquiteto desenhou uma praça pentagonal de vértices A(0, 0), B(4, 0), C(5, 3), D(2, 5) e E(0, 3) em um plano cartesiano onde cada unidade linear vale 10 m. Qual é a área real dessa praça, em m2?",
+        "options": {
+          "A": "190",
+          "B": "1.900",
+          "C": "2.000",
+          "D": "3.800",
+          "E": "4.000"
+        },
+        "correct": "B",
+        "explanation": "Pelo método de cadarço (determinante), |D| = 38 ⇒  Área no plano = 19. Como escala"
+      },
+      {
+        "id": "math-19",
+        "number": 19,
+        "title": "Questão 19",
+        "statement": "Determine a equação geral da circunferência concêntrica à circunferência x2 + y2 − 6x + 4y − 12 = 0 e que passa pelo ponto P(6, 2).",
+        "options": {
+          "A": "x2 + y2 − 6x + 4y − 12 = 0",
+          "B": "x2 + y2 − 6x + 4y + 12 = 0",
+          "C": "x2 + y2 + 6x − 4y − 12 = 0",
+          "D": "x2 + y2 − 6x + 4y − 25 = 0",
+          "E": "x2 + y2 − 3x + 2y − 12 = 0"
+        },
+        "correct": "A",
+        "explanation": "Centro C(3, −2). r2 = (6−3)2 + (2+2)2 = 9 + 16 = 25. (x−3)2+(y+2)2=25 ⇒"
+      },
+      {
+        "id": "math-20",
+        "number": 20,
+        "title": "Questão 20",
+        "statement": "Considere o ponto P(2, 3) e a reta r: 3x + 4y − 8 = 0. Qual é a menor distância possível entre o ponto P e um ponto qualquer Q pertencente à reta r?",
+        "options": {
+          "A": "1",
+          "B": "2",
+          "C": "3",
+          "D": "4",
+          "E": "5 Simulado de Geometria Analítica — 20 Questões Page 4 of 5"
+        },
+        "correct": "B",
+        "explanation": "d(P, r) = |3(2) + 4(3) − 8| / √(32 + 42) = |6 + 12 − 8| / 5 = 10 / 5 = 2."
+      }
+    ]
+  },
+  "javascript": {
+    "title": "JavaScript",
+    "questions": [
+      {
+        "id": "javascript-1",
+        "number": 1,
+        "title": "Questão 1",
+        "statement": "Qual é o tipo de dado retornado por typeof \"123\" em JavaScript?",
+        "options": {
+          "A": "\"number\"",
+          "B": "\"string\"",
+          "C": "\"boolean\"",
+          "D": "\"undefined\""
+        },
+        "correct": "B",
+        "explanation": "Tudo entre aspas é do tipo primitivo \"string\"."
+      },
+      {
+        "id": "javascript-2",
+        "number": 2,
+        "title": "Questão 2",
+        "statement": "Qual palavra-chave deve ser usada para declarar uma variável cujo valor pode ser reatribuído e que possui escopo de bloco?",
+        "options": {
+          "A": "const",
+          "B": "let",
+          "C": "static",
+          "D": "fixed"
+        },
+        "correct": "B",
+        "explanation": "let permite reatribuição e tem escopo de bloco { }."
+      },
+      {
+        "id": "javascript-3",
+        "number": 3,
+        "title": "Questão 3",
+        "statement": "Qual é o resultado exibido no console ao executar console.log(\"20\" + 5);?",
+        "options": {
+          "A": "25",
+          "B": "NaN",
+          "C": "\"205\"",
+          "D": "undefined"
+        },
+        "correct": "C",
+        "explanation": "O operador + com uma string realiza concatenação (\"205\")."
+      },
+      {
+        "id": "javascript-4",
+        "number": 4,
+        "title": "Questão 4",
+        "statement": "Qual método de array adiciona um novo elemento ao final de uma lista?",
+        "options": {
+          "A": ".pop()",
+          "B": ".shift()",
+          "C": ".push()",
+          "D": ".trim()"
+        },
+        "correct": "C",
+        "explanation": ".push() insere um ou mais itens no final do array."
+      },
+      {
+        "id": "javascript-5",
+        "number": 5,
+        "title": "Questão 5",
+        "statement": "Qual método do objeto document seleciona um único elemento HTML pelo seu atributo id?",
+        "options": {
+          "A": "document.getElementById()",
+          "B": "document.getElementsByClassName()",
+          "C": "document.getElementsByTagName()",
+          "D": "document.querySelectorID() Simulado de JavaScript — 20 Questões Page 1 of 7 Nível 2 — Médio (Questões 6 a 10)"
+        },
+        "correct": "A",
+        "explanation": "document.getElementById() seleciona pelo id exclusivo (sem #)."
+      },
+      {
+        "id": "javascript-6",
+        "number": 6,
+        "title": "Questão 6",
+        "statement": "O que será exibido no console ao executar o código abaixo? let a = \"15\"; let b = 5; console.log(a - b); console.log(a === 15);",
+        "options": {
+          "A": "\"155\" e true",
+          "B": "10 e false",
+          "C": "10 e true",
+          "D": "NaN e false"
+        },
+        "correct": "B",
+        "explanation": "- converte para número (10); === compara valor e tipo (\"15\" === 15"
+      },
+      {
+        "id": "javascript-7",
+        "number": 7,
+        "title": "Questão 7",
+        "statement": "Qual é o problema do trecho a seguir e como corrigi-lo? const taxa = 0.1; taxa = 0.2; console.log(taxa);",
+        "options": {
+          "A": "const gera um TypeError ao tentar reatribuir; deve-se trocar const por let.",
+          "B": "0.2 precisa estar entre aspas para funcionar.",
+          "C": "Não há erro; o valor impresso será 0.2.",
+          "D": "Falta chamar return taxa; antes do console.log."
+        },
+        "correct": "A",
+        "explanation": "const impede reatribuição e lança TypeError; use let para variáveis"
+      },
+      {
+        "id": "javascript-8",
+        "number": 8,
+        "title": "Questão 8",
+        "statement": "Qual será a saída do código abaixo? function calcularDobro(n) { return n * 2; console.log(\"Finalizado\"); } console.log(calcularDobro(6));",
+        "options": {
+          "A": "\"Finalizado\" e depois 12",
+          "B": "12 e depois \"Finalizado\"",
+          "C": "Apenas 12",
+          "D": "undefined"
+        },
+        "correct": "C",
+        "explanation": "return devolve 12 e encerra a função imediatamente antes do"
+      },
+      {
+        "id": "javascript-9",
+        "number": 9,
+        "title": "Questão 9",
+        "statement": "Para alternar a visibilidade de um modal (remover a classe \"escondido\" se existir, ou adicioná-la se não existir), qual instrução é usada?",
+        "options": {
+          "A": "modal.classList.delete(\"escondido\")",
+          "B": "modal.classList.toggle(\"escondido\")",
+          "C": "modal.style.toggle(\"escondido\")",
+          "D": "document.getElementById(\"escondido\")"
+        },
+        "correct": "B",
+        "explanation": ".classList.toggle() adiciona a classe se não existir ou remove se já"
+      },
+      {
+        "id": "javascript-10",
+        "number": 10,
+        "title": "Questão 10",
+        "statement": "Qual das alternativas apresenta uma string com sintaxe JSON estritamente válida?",
+        "options": {
+          "A": "{nome: \"Lucas\", idade: 18}",
+          "B": "{'nome': 'Lucas', 'idade': 18}",
+          "C": "{\"nome\": \"Lucas\", \"idade\": 18,}",
+          "D": "{\"nome\": \"Lucas\", \"idade\": 18} Simulado de JavaScript — 20 Questões Page 2 of 7 Nível 3 — Difícil (Questões 11 a 15)"
+        },
+        "correct": "D",
+        "explanation": "JSON válido exige aspas duplas nas chaves/textos e não aceita vírgula final."
+      },
+      {
+        "id": "javascript-11",
+        "number": 11,
+        "title": "Questão 11",
+        "statement": "Observe o código com escopo de bloco. O que será impresso no console? let x = 10; if (true) { let x = 25; console.log(x); } console.log(x);",
+        "options": {
+          "A": "25 e depois 25",
+          "B": "25 e depois 10",
+          "C": "10 e depois 25",
+          "D": "Gera erro de redeclaração (SyntaxError)"
+        },
+        "correct": "B",
+        "explanation": "O let x = 25 interno só vale dentro do bloco if; fora dele vale 10."
+      },
+      {
+        "id": "javascript-12",
+        "number": 12,
+        "title": "Questão 12",
+        "statement": "Analise a manipulação do array declarado com const. Qual é o resultado final? const items = [\"A\", \"B\", \"C\", \"D\"]; items.shift(); items.pop(); items.push(\"E\"); items.unshift(\"Z\"); console.log(items);",
+        "options": {
+          "A": "TypeError porque items é const",
+          "B": "[\"Z\", \"B\", \"C\", \"E\"]",
+          "C": "[\"Z\", \"A\", \"B\", \"E\"]",
+          "D": "[\"B\", \"C\", \"D\", \"E\"]"
+        },
+        "correct": "B",
+        "explanation": "const impede reatribuir a variável, mas permite mutar o array: tira \"A\","
+      },
+      {
+        "id": "javascript-13",
+        "number": 13,
+        "title": "Questão 13",
+        "statement": "O que a função de máscara de CPF abaixo retorna ao receber \"12a.345-678/90123\"? function mascaraCPF(valor) { return valor .replace(/\\D/g, \"\") .slice(0, 11) .replace(/(\\d{3})(\\d)/, \"$1.$2\") .replace(/(\\d{3})(\\d)/, \"$1.$2\") .replace(/(\\d{3})(\\d{1,2})$/, \"$1-$2\"); }",
+        "options": {
+          "A": "\"123.456.789-01\"",
+          "B": "\"123.456.789-0123\"",
+          "C": "\"12.345.678-90\"",
+          "D": "\"12a.345-678/90\""
+        },
+        "correct": "A",
+        "explanation": "\\D remove não dígitos, .slice(0, 11) corta nos 11 primeiros e os"
+      },
+      {
+        "id": "javascript-14",
+        "number": 14,
+        "title": "Questão 14",
+        "statement": "Você quer salvar o objeto { nome: \"Ana\", nota: 9 } no localStorage e depois lê-lo de volta como objeto JS. Qual par de comandos está correto? Simulado de JavaScript — 20 Questões Page 3 of 7",
+        "options": {
+          "A": "localStorage.setItem(\"aluna\", JSON.stringify(obj)) e JSON.parse(localStorage.getItem(\"aluna\"))",
+          "B": "localStorage.setItem(\"aluna\", JSON.parse(obj)) e JSON.stringify(localStorage.getItem(\"aluna\"))",
+          "C": "localStorage.save(\"aluna\", obj) e localStorage.read(\"aluna\")",
+          "D": "localStorage.setItem(\"aluna\", obj) e localStorage.getItem(\"aluna\").toObject()"
+        },
+        "correct": "A",
+        "explanation": "JSON.stringify() converte para string ao salvar; JSON.parse()"
+      },
+      {
+        "id": "javascript-15",
+        "number": 15,
+        "title": "Questão 15",
+        "statement": "Em um formulário HTML, qual trecho impede o recarregamento padrão da página ao clicar em enviar e valida se o campo #email não está vazio?",
+        "options": {
+          "A": "form.addEventListener(\"submit\", (e) => { e.preventDefault(); if (email.value.trim() === \"\") return; });",
+          "B": "form.addEventListener(\"click\", () => { if (email.textContent === \"\") return; });",
+          "C": "form.addEventListener(\"submit\", (e) => { e.stop(); if (email.value === 0) return; });",
+          "D": "form.addEventListener(\"input\", (e) => { e.preventDefault(); email.innerHTML = \"\"; }); Nível 4 — Muito Difícil (Questões 16 a 20)"
+        },
+        "correct": "A",
+        "explanation": "e.preventDefault() evita recarregar no evento \"submit\" e"
+      },
+      {
+        "id": "javascript-16",
+        "number": 16,
+        "title": "Questão 16",
+        "statement": "Qual será a saída exata no console ao executar a expressão abaixo? console.log(\"10\" - \"2\" + \"3\"); console.log(typeof (\"10\" - \"2\" + \"3\")); console.log(Boolean(\"false\") && !0);",
+        "options": {
+          "A": "11, \"number\", false",
+          "B": "\"83\", \"string\", true",
+          "C": "\"83\", \"string\", false",
+          "D": "NaN, \"number\", true"
+        },
+        "correct": "B",
+        "explanation": "\"10\" - \"2\" dá 8; 8 + \"3\" concatena para \"83\" (\"string\")."
+      },
+      {
+        "id": "javascript-17",
+        "number": 17,
+        "title": "Questão 17",
+        "statement": "Você precisa fechar um modal tanto ao clicar no botão #btnFechar quanto ao clicar no fundo escuro (#overlay), mas não pode fechar se o usuário clicar na caixa de conteúdo interna do modal. Além disso, deve fechar ao pressionar Escape. Qual implementação está correta?",
+        "options": {
+          "A": " overlay.addEventListener(\"click\", (e) => { if (e.target === overlay) overlay.classList.remove(\"aberto\"); }); btnFechar.addEventListener(\"click\", () => overlay.classList.remove(\"aberto\")); document.addEventListener(\"keydown\", (e) => { if (e.key === \"Escape\") overlay.classList.remove(\"aberto\"); });",
+          "B": " overlay.addEventListener(\"click\", () => overlay.classList.remove(\"aberto\")); document.addEventListener(\"click\", (e) => { if (e.value === \"Escape\") overlay.classList.remove(\"aberto\"); });",
+          "C": " overlay.addEventListener(\"input\", (e) => { if (e.target !== overlay) overlay.classList.add(\"aberto\"); }); Simulado de JavaScript — 20 Questões Page 4 of 7",
+          "D": " btnFechar.addEventListener(\"keydown\", (e) => { if (e.key === \"Escape\") overlay.classList.delete(\"aberto\"); });"
+        },
+        "correct": "A",
+        "explanation": "e.target === overlay evita fechar ao clicar no conteúdo interno, e"
+      },
+      {
+        "id": "javascript-18",
+        "number": 18,
+        "title": "Questão 18",
+        "statement": "Analise a função de máscara dinâmica de telefone (funciona para fixo de 10 dígitos e celular de 11 dígitos). O que será impresso para as duas chamadas? function mascaraTel(v) { v = v.replace(/\\D/g, \"\").slice(0, 11); v = v.replace(/^(\\d{2})(\\d)/, \"($1) $2\"); v = v.replace(/(\\d)(\\d{4})$/, \"$1-$2\"); return v; } console.log(mascaraTel(\"31988887777\")); console.log(mascaraTel(\"3133334444\"));",
+        "options": {
+          "A": "\"(31) 98888-7777\" e \"(31) 3333-4444\"",
+          "B": "\"(31) 9888-87777\" e \"(31) 3333-4444\"",
+          "C": "\"(31) 98888-7777\" e \"(31) 333-34444\"",
+          "D": "\"31 98888-7777\" e \"31 3333-4444\""
+        },
+        "correct": "A",
+        "explanation": "A âncora $ em (\\d)(\\d{4})$ fixa os 4 últimos dígitos, atendendo 10 e"
+      },
+      {
+        "id": "javascript-19",
+        "number": 19,
+        "title": "Questão 19",
+        "statement": "Você quer adicionar um novo produto a um array salvo em localStorage sob a chave \"carrinho\", garantindo que não ocorra erro caso a chave ainda não exista no navegador. Qual código faz isso corretamente?",
+        "options": {
+          "A": " const carrinho = JSON.parse(localStorage.getItem(\"carrinho\")) || []; carrinho.push({ item: \"Teclado\", preco: 120 }); localStorage.setItem(\"carrinho\", JSON.stringify(carrinho));",
+          "B": " const carrinho = localStorage.getItem(\"carrinho\") || []; carrinho.push({ item: \"Teclado\", preco: 120 }); localStorage.setItem(\"carrinho\", carrinho);",
+          "C": " const carrinho = JSON.parse(localStorage.getItem(\"carrinho\")); carrinho.push({ item: \"Teclado\", preco: 120 }); localStorage.setItem(\"carrinho\", JSON.stringify(carrinho));",
+          "D": " const carrinho = JSON.stringify(localStorage.getItem(\"carrinho\")) || []; carrinho.push({ item: \"Teclado\", preco: 120 }); localStorage.setItem(\"carrinho\", JSON.parse(carrinho)); Simulado de JavaScript — 20 Questões Page 5 of 7"
+        },
+        "correct": "A",
+        "explanation": "O operador || [] previne erro quando getItem retorna null,"
+      },
+      {
+        "id": "javascript-20",
+        "number": 20,
+        "title": "Questão 20",
+        "statement": "O que será exibido no console ao executar o código abaixo quando a chave \"perfil\" ainda não foi salva? sessionStorage.setItem(\"temp\", JSON.stringify({ ativo: true })); const perfil = JSON.parse(localStorage.getItem(\"perfil\")); const tempTipo = typeof sessionStorage.getItem(\"temp\"); console.log(perfil, tempTipo);",
+        "options": {
+          "A": "undefined e \"object\"",
+          "B": "null e \"string\"",
+          "C": "{} e \"string\"",
+          "D": "SyntaxError ao tentar rodar JSON.parse(null)"
+        },
+        "correct": "B",
+        "explanation": "getItem de chave inexistente retorna null (JSON.parse(null) é"
+      }
+    ]
+  }
+}

@@ -51,3 +51,7 @@ O site não envia suas respostas para nenhum servidor. Todo o progresso fica no 
 - A aba “Questões escritas” foi convertida em desafios de programação: 10 de Front End (HTML/CSS/JavaScript), 10 de Lógica e Programação (C#) e 10 de Física (JavaScript aplicado a fórmulas físicas).
 - O código digitado é salvo automaticamente no navegador.
 - “Corrigir código” verifica automaticamente a presença dos elementos essenciais definidos em cada desafio e mostra os critérios encontrados e os que precisam ser revistos. Essa correção estrutural não substitui executar e testar o programa.
+
+
+## Revisão FINAL
+A aba Revisão FINAL usa o arquivo `final-review.json`, criado a partir dos quatro simulados fornecidos: LOGP, Física, Geometria Analítica e JavaScript. Inclui 20 questões por matéria, correção automática, justificativa e salvamento separado em localStorage (`atlas_final_review_v1`). Envie também `final-review.json` para a raiz do repositório GitHub.

@@ -7,6 +7,8 @@ const SUBJECTS=[
 const KEY="atlas_study_progress_v1";
 const ELIMINATION_KEY="atlas_eliminated_options_v1";
 const REVIEW_KEY="atlas_review_questions_v1";
+const finalReviewState={sets:{},subjectId:"",index:0,answers:{},selected:null};
+const FINAL_REVIEW_KEY="atlas_final_review_v1";
 const state={banks:{},subject:null,questions:[],index:0,progress:readProgress(),eliminated:readEliminated(),review:readReview(),errorFilter:"all",reviewFilter:"all",selectedChoice:null,optionMaps:{}};
 const UI_THEME_KEY="atlas_theme_preference";
 const UI_MENU_KEY="atlas_menu_collapsed";
@@ -62,6 +64,10 @@ async function start(){
  try{
   const loaded=await Promise.all(SUBJECTS.map(async s=>{const response=await fetch(s.file);if(!response.ok)throw new Error(`Não foi possível abrir ${s.file}`);return [s.id,await response.json()]}));
   loaded.forEach(([id,data])=>state.banks[id]=data);
+  const finalResponse=await fetch("final-review.json");
+  if(!finalResponse.ok)throw new Error("Não foi possível abrir final-review.json");
+  finalReviewState.sets=await finalResponse.json();
+  try{finalReviewState.answers=JSON.parse(localStorage.getItem(FINAL_REVIEW_KEY)||"{}")}catch{finalReviewState.answers={}}
   buildNavigation();renderDashboard();updateErrorCount(collectErrors().length);updateReviewCount();
  }catch(error){
   document.querySelector(".app").innerHTML=`<div style="max-width:650px;margin:12vh auto;padding:30px;font:16px Arial;color:#26334b"><h1>Não foi possível carregar o Atlas</h1><p>${escapeHTML(error.message)}</p><p>Abra a pasta pelo VS Code com a extensão Live Server e acesse pelo endereço local. Os arquivos JSON precisam ser carregados por um servidor local.</p></div>`;
@@ -145,7 +151,7 @@ function showErrors(filter="all"){
 function showReview(filter=state.reviewFilter){
  state.reviewFilter=filter;
  const subjectFilter=$("review-subject-filter");if(subjectFilter&&subjectFilter.value!==filter)subjectFilter.value=filter;
- $("dashboard").classList.add("hidden");$("study-page").classList.add("hidden");$("study-review-page").classList.add("hidden");$("errors-page").classList.add("hidden");$("review-page").classList.remove("hidden");$("written-page").classList.add("hidden");$("top-title").textContent="Questões marcadas para revisão";
+ $("final-review-page").classList.add("hidden");$("dashboard").classList.add("hidden");$("study-page").classList.add("hidden");$("study-review-page").classList.add("hidden");$("errors-page").classList.add("hidden");$("review-page").classList.remove("hidden");$("written-page").classList.add("hidden");$("top-title").textContent="Questões marcadas para revisão";
  const allEntries=Object.values(state.review),entries=filter==="all"?allEntries:allEntries.filter(entry=>entry.subjectId===filter),list=$("review-list");list.innerHTML="";
  $("review-total").textContent=`${entries.length} ${entries.length===1?"questão marcada":"questões marcadas"}`;
  if(!entries.length){list.innerHTML=`<div class="errors-empty"><div class="empty-mark">☆</div><h3>${allEntries.length?"Nenhuma questão marcada nesta matéria":"Nenhuma questão marcada"}</h3><p>${allEntries.length?"Escolha outra matéria ou selecione Todas as matérias.":"Use “Marcar para revisão” durante os estudos para guardar questões que deseja rever depois."}</p></div>`;return}
@@ -164,6 +170,49 @@ function showReview(filter=state.reviewFilter){
   });
   list.append(group);
  });
+}
+
+async function openFinalReview(){
+ $("dashboard").classList.add("hidden");$("study-page").classList.add("hidden");$("study-review-page").classList.add("hidden");$("errors-page").classList.add("hidden");$("review-page").classList.add("hidden");$("written-page").classList.add("hidden");$("final-review-page").classList.remove("hidden");
+ $("top-title").textContent="Revisão FINAL";
+ const select=$("final-review-subject");
+ if(!finalReviewState.answers||!Object.keys(finalReviewState.answers).length){try{finalReviewState.answers=JSON.parse(localStorage.getItem(FINAL_REVIEW_KEY)||"{}")}catch{finalReviewState.answers={}}}
+ if(select.value)renderFinalReview(select.value);
+}
+function saveFinalReview(){localStorage.setItem(FINAL_REVIEW_KEY,JSON.stringify(finalReviewState.answers))}
+function renderFinalReview(subjectId){
+ finalReviewState.subjectId=subjectId;
+ const box=$("final-review-content");
+ if(!subjectId){box.innerHTML=`<div class="errors-empty"><div class="empty-mark">⚑</div><h3>Prepare sua revisão</h3><p>Selecione uma matéria para começar o simulado de revisão final.</p></div>`;return}
+ const set=finalReviewState.sets[subjectId];
+ if(!set){box.innerHTML=`<div class="errors-empty"><h3>Carregando questões...</h3></div>`;return}
+ const records=finalReviewState.answers[subjectId]||{};
+ const answered=Object.keys(records).length;
+ const correct=Object.values(records).filter(r=>r.correct).length;
+ if(answered>=set.questions.length){
+  box.innerHTML=`<div class="final-review-result"><div class="eyebrow">SIMULADO CONCLUÍDO</div><h3>${escapeHTML(set.title)}</h3><div class="final-review-score">${correct}<small> / ${set.questions.length} acertos</small></div><p>Seu aproveitamento foi de ${Math.round(correct/set.questions.length*100)}%.</p><button class="review-question-button" id="final-review-restart">Refazer esta matéria</button></div>`;
+  $("final-review-restart").addEventListener("click",()=>{delete finalReviewState.answers[subjectId];saveFinalReview();finalReviewState.index=0;renderFinalReview(subjectId)});return;
+ }
+ let index=Math.min(finalReviewState.index||0,set.questions.findIndex(q=>!records[q.id]));
+ if(index<0)index=0;
+ while(records[set.questions[index]?.id]&&index<set.questions.length-1)index++;
+ finalReviewState.index=index;
+ const q=set.questions[index],record=records[q.id];
+ const options=Object.entries(q.options).map(([letter,value])=>`<button class="final-option ${record?(letter===q.correct?"correct":letter===record.choice?"incorrect":""):""}" data-letter="${letter}" ${record?"disabled":""}><b>${letter}</b><span>${escapeHTML(value)}</span></button>`).join("");
+ box.innerHTML=`<div class="final-review-progress"><div><span>${escapeHTML(set.title)}</span><b>Questão ${index+1} de ${set.questions.length}</b></div><div class="progress-track"><span style="width:${answered/set.questions.length*100}%"></span></div><small>${answered} respondidas · ${correct} acertos</small></div>
+ <article class="final-question-card"><div class="final-question-meta"><span>QUESTÃO ${String(q.number).padStart(2,"0")}</span><span>${record?"RESPONDIDA":"ESCOLHA UMA ALTERNATIVA"}</span></div><h3>${escapeHTML(q.statement)}</h3><div class="final-options">${options}</div>
+ ${record?`<div class="final-feedback ${record.correct?"good":"bad"}"><strong>${record.correct?"Resposta correta!":"Resposta incorreta. Gabarito: "+q.correct}</strong><p>${escapeHTML(q.explanation||"")}</p></div>`:""}
+ <div class="final-question-actions">${record?`<button class="review-question-button" id="final-next">${index===set.questions.length-1?"Ver resultado":"Próxima questão"} →</button>`:`<span class="final-hint">Sua resposta será salva nesta revisão.</span>`}</div></article>`;
+ if(!record){
+  box.querySelectorAll(".final-option").forEach(button=>button.addEventListener("click",()=>{
+   const choice=button.dataset.letter,correctAnswer=choice===q.correct;
+   if(!finalReviewState.answers[subjectId])finalReviewState.answers[subjectId]={};
+   finalReviewState.answers[subjectId][q.id]={choice,correct:correctAnswer,answeredAt:new Date().toISOString()};
+   saveFinalReview();renderFinalReview(subjectId);
+  }));
+ }else{
+  $("final-next").addEventListener("click",()=>{finalReviewState.index=index+1;renderFinalReview(subjectId)});
+ }
 }
 function updateErrorCount(count){$("nav-error-count").textContent=count;$("nav-error-count").classList.toggle("has-errors",count>0)}
 function renderSubjectStats(){
@@ -190,7 +239,7 @@ function renderSubjectStats(){
  panel.classList.remove("hidden");
 }
 function showStudyReview(){
- $("dashboard").classList.add("hidden");$("study-page").classList.add("hidden");$("errors-page").classList.add("hidden");$("review-page").classList.add("hidden");$("study-review-page").classList.remove("hidden");$("written-page").classList.add("hidden");
+ $("final-review-page").classList.add("hidden");$("dashboard").classList.add("hidden");$("study-page").classList.add("hidden");$("errors-page").classList.add("hidden");$("review-page").classList.add("hidden");$("study-review-page").classList.remove("hidden");$("written-page").classList.add("hidden");
  $("top-title").textContent="Revisão";
  const selector=$("study-review-subject");
  if(!selector.value){$("study-review-output").innerHTML=`<div class="errors-empty"><div class="empty-mark">▤</div><h3>Escolha uma matéria</h3><p>O Atlas vai montar uma revisão com os conteúdos e explicações do material de cada matéria.</p></div>`}
@@ -249,6 +298,7 @@ async function renderWrittenQuestions(subjectId){
  }catch(error){output.innerHTML=`<div class="errors-empty"><h3>Não foi possível carregar os desafios</h3><p>Verifique se written.json está na raiz do projeto junto com os demais arquivos.</p></div>`}
 }
 function openSubject(id){
+ $("final-review-page").classList.add("hidden");
  state.subject=SUBJECTS.find(s=>s.id===id);state.questions=state.banks[id].questions;state.index=0;
  state.optionMaps={};
  state.questions.forEach(q=>{
@@ -347,8 +397,8 @@ function answer(choice){
 }
 $("retry-button").addEventListener("click",()=>{if(!canRetrySubject(state.subject.id)){notify("Você só poderá refazer questões depois de responder às 100 questões desta matéria.");return}const q=state.questions[state.index];delete state.progress[state.subject.id][q.id];writeProgress();renderQuestion();renderDashboard();notify("Questão liberada para uma nova tentativa.")});
 $("continue-button").addEventListener("click",()=>{if(state.index<state.questions.length-1){state.index++;renderQuestion()}else{goHome();notify("Sessão concluída. Seu progresso está salvo.")}});
-function goHome(){$("study-page").classList.add("hidden");$("errors-page").classList.add("hidden");$("review-page").classList.add("hidden");$("study-review-page").classList.add("hidden");$("written-page").classList.add("hidden");$("dashboard").classList.remove("hidden");$("top-title").textContent="Visão geral";renderDashboard();window.scrollTo({top:0,behavior:"smooth"})}
-$("back-home").addEventListener("click",goHome);$("home-link").addEventListener("click",goHome);$("errors-link").addEventListener("click",()=>showErrors("all"));$("review-link").addEventListener("click",showReview);$("study-review-link").addEventListener("click",showStudyReview);$("written-link").addEventListener("click",showWrittenPage);$("written-subject").addEventListener("change",event=>renderWrittenQuestions(event.target.value));$("study-review-subject").addEventListener("change",event=>renderStudyReview(event.target.value));$("review-mark-button").addEventListener("click",toggleReviewMark);$("go-home").addEventListener("click",event=>{event.preventDefault();goHome()});
+function goHome(){$("final-review-page").classList.add("hidden");$("study-page").classList.add("hidden");$("errors-page").classList.add("hidden");$("review-page").classList.add("hidden");$("study-review-page").classList.add("hidden");$("written-page").classList.add("hidden");$("dashboard").classList.remove("hidden");$("top-title").textContent="Visão geral";renderDashboard();window.scrollTo({top:0,behavior:"smooth"})}
+$("back-home").addEventListener("click",goHome);$("home-link").addEventListener("click",goHome);$("errors-link").addEventListener("click",()=>showErrors("all"));$("review-link").addEventListener("click",showReview);$("study-review-link").addEventListener("click",showStudyReview);$("written-link").addEventListener("click",showWrittenPage);$("final-review-link").addEventListener("click",openFinalReview);$("final-review-subject").addEventListener("change",event=>{finalReviewState.index=0;renderFinalReview(event.target.value)});$("written-subject").addEventListener("change",event=>renderWrittenQuestions(event.target.value));$("study-review-subject").addEventListener("change",event=>renderStudyReview(event.target.value));$("review-mark-button").addEventListener("click",toggleReviewMark);$("go-home").addEventListener("click",event=>{event.preventDefault();goHome()});
 $("reset-open").addEventListener("click",()=>$("reset-modal").classList.remove("hidden"));
 $("reset-open-dashboard").addEventListener("click",()=>$("reset-modal").classList.remove("hidden"));
 $("reset-cancel").addEventListener("click",()=>$("reset-modal").classList.add("hidden"));
