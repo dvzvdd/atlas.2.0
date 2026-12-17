@@ -55,3 +55,7 @@ O site não envia suas respostas para nenhum servidor. Todo o progresso fica no 
 
 ## Revisão FINAL
 A aba Revisão FINAL usa o arquivo `final-review.json`, criado a partir dos quatro simulados fornecidos: LOGP, Física, Geometria Analítica e JavaScript. Inclui 20 questões por matéria, correção automática, justificativa e salvamento separado em localStorage (`atlas_final_review_v1`). Envie também `final-review.json` para a raiz do repositório GitHub.
+
+
+## Seletor da Revisão FINAL
+O seletor nativo foi substituído por cartões responsivos: Matemática, Física, Lógica e Programação e Front End. Front End usa o simulado de JavaScript fornecido, mantendo o banco e o progresso interno existentes.

@@ -610,7 +610,7 @@
     ]
   },
   "math": {
-    "title": "Geometria Analítica",
+    "title": "Matemática",
     "questions": [
       {
         "id": "math-1",
@@ -915,7 +915,7 @@
     ]
   },
   "javascript": {
-    "title": "JavaScript",
+    "title": "Front End",
     "questions": [
       {
         "id": "javascript-1",

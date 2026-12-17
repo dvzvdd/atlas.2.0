@@ -152,15 +152,14 @@
         <div><strong>80 questões de revisão</strong><span>Conteúdo extraído dos seus quatro PDFs de simulado.</span></div>
         <div class="final-review-pills"><span>20 LOGP</span><span>20 Física</span><span>20 Geometria</span><span>20 JavaScript</span></div>
       </div>
-      <div class="study-review-selector final-review-selector">
-        <label for="final-review-subject">Escolha a matéria</label>
-        <select id="final-review-subject">
-          <option value="">Selecione uma matéria</option>
-          <option value="logic">Lógica e Programação — C#, POO e MySQL</option>
-          <option value="physics">Física — Óptica e Eletrostática</option>
-          <option value="math">Geometria Analítica</option>
-          <option value="javascript">JavaScript</option>
-        </select>
+      <div class="final-subject-picker">
+        <div class="final-picker-heading"><label>Escolha a matéria</label><span>Selecione uma área para começar</span></div>
+        <div class="final-subject-grid" role="group" aria-label="Matérias da revisão final">
+          <button class="final-subject-card" type="button" data-final-subject="math"><span class="final-subject-icon">∑</span><span class="final-subject-name">Matemática</span><span class="final-subject-detail">Geometria Analítica</span></button>
+          <button class="final-subject-card" type="button" data-final-subject="physics"><span class="final-subject-icon">ϟ</span><span class="final-subject-name">Física</span><span class="final-subject-detail">Óptica e Eletrostática</span></button>
+          <button class="final-subject-card" type="button" data-final-subject="logic"><span class="final-subject-icon">{ }</span><span class="final-subject-name">Lógica e Programação</span><span class="final-subject-detail">C#, POO e MySQL</span></button>
+          <button class="final-subject-card" type="button" data-final-subject="javascript"><span class="final-subject-icon">‹/›</span><span class="final-subject-name">Front End</span><span class="final-subject-detail">JavaScript</span></button>
+        </div>
       </div>
       <div id="final-review-content" class="final-review-content">
         <div class="errors-empty"><div class="empty-mark">⚑</div><h3>Prepare sua revisão</h3><p>Selecione uma matéria para começar o simulado de revisão final.</p></div>
