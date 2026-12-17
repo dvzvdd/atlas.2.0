@@ -288,3 +288,64 @@ body[data-theme="dark"] .review-subject-filter{background:#202b3b;color:#f4f6fb;
 body[data-theme="dark"] .final-review-intro,body[data-theme="dark"] .final-review-progress,body[data-theme="dark"] .final-question-card,body[data-theme="dark"] .final-review-result{background:#1b2432}
 body[data-theme="dark"] .final-option{background:#202b3b;color:#f1f4fa}
 @media(max-width:640px){.final-review-intro{align-items:flex-start;flex-direction:column}.final-question-card{padding:16px}.final-question-card h3{font-size:15px}.final-review-progress>div:first-child{flex-direction:column}}
+
+/* Revisão FINAL: contraste e adaptação mobile */
+.final-review-page,.final-review-content{min-width:0}
+.final-question-card,.final-review-progress,.final-review-intro,.final-review-result{background:#fff;color:#1e293b}
+.final-question-card h3,.final-review-progress>div:first-child,.final-option{color:#1e293b}
+.final-option{background:#f7f9fc;border:1px solid #dce3ed;color:#1e293b;min-height:54px;align-items:center}
+.final-option b{background:#e8edf5;color:#334155;flex-basis:30px;height:30px}
+.final-option span{color:#1e293b;display:block;flex:1;min-width:0;overflow-wrap:anywhere}
+.final-option:hover:not(:disabled){background:#eef2ff;border-color:#7888e8}
+.final-option.correct{background:#e9f8f0;border-color:#279768;color:#176b4c}
+.final-option.correct span,.final-option.correct b{color:#176b4c}
+.final-option.incorrect{background:#fff0f0;border-color:#d45b65;color:#a8323e}
+.final-option.incorrect span,.final-option.incorrect b{color:#a8323e}
+.final-question-meta{color:#64748b}
+.final-feedback.good{color:#176b4c}
+.final-feedback.bad{color:#a8323e}
+body[data-theme="dark"] .final-review-intro,
+body[data-theme="dark"] .final-review-progress,
+body[data-theme="dark"] .final-question-card,
+body[data-theme="dark"] .final-review-result{background:#1b2432;color:#f1f5f9}
+body[data-theme="dark"] .final-question-card h3,
+body[data-theme="dark"] .final-review-progress>div:first-child,
+body[data-theme="dark"] .final-option{color:#f1f5f9}
+body[data-theme="dark"] .final-option{background:#263449;border-color:#40516a}
+body[data-theme="dark"] .final-option span{color:#f1f5f9}
+body[data-theme="dark"] .final-option b{background:#35465f;color:#f1f5f9}
+body[data-theme="dark"] .final-option:hover:not(:disabled){background:#334765}
+body[data-theme="dark"] .final-option.correct{background:#153d32;border-color:#279768}
+body[data-theme="dark"] .final-option.correct span,body[data-theme="dark"] .final-option.correct b{color:#b9f2d7}
+body[data-theme="dark"] .final-option.incorrect{background:#492b34;border-color:#d45b65}
+body[data-theme="dark"] .final-option.incorrect span,body[data-theme="dark"] .final-option.incorrect b{color:#ffd1d5}
+@media(max-width:760px){
+ .main{margin-left:0;width:100%;padding:0 16px 90px}
+ .topbar{height:66px}
+ .final-review-intro{padding:15px;gap:12px}
+ .final-review-pills{width:100%;gap:6px}
+ .final-review-pills span{font-size:10px;padding:6px 9px}
+ .final-review-selector{width:100%;margin-bottom:14px}
+ .final-review-selector select{width:100%;max-width:100%;min-height:46px}
+ .final-review-content{width:100%;max-width:none}
+ .final-review-progress{padding:13px;margin-bottom:12px}
+ .final-review-progress>div:first-child{font-size:11px;flex-direction:column;gap:4px}
+ .final-question-card{padding:15px;border-radius:12px}
+ .final-question-meta{font-size:9px;letter-spacing:.05em;margin-bottom:12px}
+ .final-question-card h3{font-size:15px;line-height:1.55;margin-bottom:16px;overflow-wrap:anywhere}
+ .final-options{gap:8px}
+ .final-option{padding:12px 11px;gap:10px;min-height:52px;font-size:14px;line-height:1.45;border-radius:9px}
+ .final-option b{flex-basis:28px;height:28px}
+ .final-question-actions{margin-top:14px;flex-wrap:wrap;gap:10px}
+ .final-question-actions button{width:100%;min-height:46px}
+ .final-hint{font-size:11px}
+ .final-feedback{padding:12px;font-size:12px;line-height:1.5}
+ .final-review-result{padding:22px 16px}
+ .final-review-score{font-size:42px}
+}
+@media(max-width:380px){
+ .main{padding-left:12px;padding-right:12px}
+ .final-question-card{padding:12px}
+ .final-option{font-size:13px;padding:10px 9px}
+ .final-question-meta{font-size:8px}
+}
