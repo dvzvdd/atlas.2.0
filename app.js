@@ -7,7 +7,7 @@ const SUBJECTS=[
 const KEY="atlas_study_progress_v1";
 const ELIMINATION_KEY="atlas_eliminated_options_v1";
 const REVIEW_KEY="atlas_review_questions_v1";
-const finalReviewState={sets:{},subjectId:"",index:0,answers:{},selected:null};
+const finalReviewState={sets:{},subjectId:"",index:0,answers:{},selected:null,eliminated:{}};
 const FINAL_REVIEW_KEY="atlas_final_review_v1";
 const state={banks:{},subject:null,questions:[],index:0,progress:readProgress(),eliminated:readEliminated(),review:readReview(),errorFilter:"all",reviewFilter:"all",selectedChoice:null,optionMaps:{}};
 const UI_THEME_KEY="atlas_theme_preference";
@@ -180,6 +180,21 @@ async function openFinalReview(){
  if(finalReviewState.subjectId)renderFinalReview(finalReviewState.subjectId);
 }
 function saveFinalReview(){localStorage.setItem(FINAL_REVIEW_KEY,JSON.stringify(finalReviewState.answers))}
+function finalQuestionStatement(q){
+ let statement=escapeHTML(q.statement||"");
+ // Highlight inline C#/JavaScript code and move longer code fragments to a readable block.
+ const markers=["public bool ","let a = ","const ","function "];
+ let splitAt=-1;
+ markers.forEach(marker=>{const at=(q.statement||"").indexOf(marker);if(at>=0&&(splitAt<0||at<splitAt))splitAt=at});
+ if(splitAt>0){
+  const before=escapeHTML(q.statement.slice(0,splitAt).trim());
+  const code=escapeHTML(q.statement.slice(splitAt).trim());
+  statement=`${before}<pre class="final-code"><code>${code}</code></pre>`;
+ }else{
+  statement=statement.replace(/(public bool|return|let |const |console\.log|new |class )/g,'<code class="final-inline-code">$1</code>');
+ }
+ return statement;
+}
 function renderFinalReview(subjectId){
  finalReviewState.subjectId=subjectId;
  const box=$("final-review-content");
@@ -198,17 +213,26 @@ function renderFinalReview(subjectId){
  while(records[set.questions[index]?.id]&&index<set.questions.length-1)index++;
  finalReviewState.index=index;
  const q=set.questions[index],record=records[q.id];
- const options=Object.entries(q.options).map(([letter,value])=>`<button class="final-option ${record?(letter===q.correct?"correct":letter===record.choice?"incorrect":""):""}" data-letter="${letter}" ${record?"disabled":""}><b>${letter}</b><span>${escapeHTML(value)}</span></button>`).join("");
+ const eliminated=finalReviewState.eliminated[q.id]||[];
+ const options=Object.entries(q.options).map(([letter,value])=>`<div class="final-option-wrap"><button class="final-option ${record?(letter===q.correct?"correct":letter===record.choice?"incorrect":""):""} ${eliminated.includes(letter)?"eliminated":""}" data-letter="${letter}" ${record||eliminated.includes(letter)?"disabled":""}><b>${letter}</b><span>${escapeHTML(value)}</span></button>${!record?`<button class="final-eliminate" type="button" data-eliminate="${letter}" aria-label="Eliminar alternativa ${letter}" title="Eliminar alternativa">${eliminated.includes(letter)?"↶":"×"}</button>`:""}</div>`).join("");
+ const difficulty=q.difficulty||"Médio";
  box.innerHTML=`<div class="final-review-progress"><div><span>${escapeHTML(set.title)}</span><b>Questão ${index+1} de ${set.questions.length}</b></div><div class="progress-track"><span style="width:${answered/set.questions.length*100}%"></span></div><small>${answered} respondidas · ${correct} acertos</small></div>
- <article class="final-question-card"><div class="final-question-meta"><span>QUESTÃO ${String(q.number).padStart(2,"0")}</span><span>${record?"RESPONDIDA":"ESCOLHA UMA ALTERNATIVA"}</span></div><h3>${escapeHTML(q.statement)}</h3><div class="final-options">${options}</div>
- ${record?`<div class="final-feedback ${record.correct?"good":"bad"}"><strong>${record.correct?"Resposta correta!":"Resposta incorreta. Gabarito: "+q.correct}</strong><p>${escapeHTML(q.explanation||"")}</p></div>`:""}
- <div class="final-question-actions">${record?`<button class="review-question-button" id="final-next">${index===set.questions.length-1?"Ver resultado":"Próxima questão"} →</button>`:`<span class="final-hint">Sua resposta será salva nesta revisão.</span>`}</div></article>`;
+ <article class="final-question-card"><div class="final-question-meta"><span>QUESTÃO ${String(q.number).padStart(2,"0")}</span><span class="final-difficulty ${difficulty.toLowerCase().replaceAll(" ","-")}">${escapeHTML(difficulty.toUpperCase())}</span></div><h3>${finalQuestionStatement(q)}</h3><div class="final-options">${options}</div>
+ ${record?`<div class="final-feedback ${record.correct?"good":"bad"}"><strong>${record.correct?"Resposta correta.":"Resposta incorreta. Alternativa correta: "+q.correct}</strong><p>${escapeHTML(q.explanation||"")}</p></div>`:""}
+ <div class="final-question-actions">${record?`<button class="review-question-button" id="final-next">${index===set.questions.length-1?"Finalizar revisão":"Próxima questão"} <span>→</span></button>`:`<span class="final-hint">Use o X para eliminar alternativas que considerar incorretas.</span>`}</div></article>`;
  if(!record){
   box.querySelectorAll(".final-option").forEach(button=>button.addEventListener("click",()=>{
-   const choice=button.dataset.letter,correctAnswer=choice===q.correct;
+   const choice=button.dataset.letter;
+   if((finalReviewState.eliminated[q.id]||[]).includes(choice))return;
    if(!finalReviewState.answers[subjectId])finalReviewState.answers[subjectId]={};
-   finalReviewState.answers[subjectId][q.id]={choice,correct:correctAnswer,answeredAt:new Date().toISOString()};
+   finalReviewState.answers[subjectId][q.id]={choice,correct:choice===q.correct,answeredAt:new Date().toISOString()};
    saveFinalReview();renderFinalReview(subjectId);
+  }));
+  box.querySelectorAll("[data-eliminate]").forEach(button=>button.addEventListener("click",()=>{
+   const letter=button.dataset.eliminate;
+   const list=finalReviewState.eliminated[q.id]||[];
+   finalReviewState.eliminated[q.id]=list.includes(letter)?list.filter(x=>x!==letter):[...list,letter];
+   renderFinalReview(subjectId);
   }));
  }else{
   $("final-next").addEventListener("click",()=>{finalReviewState.index=index+1;renderFinalReview(subjectId)});

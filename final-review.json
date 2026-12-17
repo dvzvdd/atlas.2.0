@@ -15,7 +15,8 @@
           "E": "private"
         },
         "correct": "C",
-        "explanation": "void indica que o método executa uma ação sem retornar nenhum valor."
+        "explanation": "void indica que o método executa uma ação sem retornar nenhum valor.",
+        "difficulty": "Fácil"
       },
       {
         "id": "logic-2",
@@ -30,7 +31,8 @@
           "E": "Copy (Copiar), Reset (Reiniciar), Use (Usar) e Drop (Apagar)."
         },
         "correct": "A",
-        "explanation": "CRUD significa Create, Read, Update e Delete (Cadastrar, Consultar, Alterar e Excluir)."
+        "explanation": "CRUD significa Create, Read, Update e Delete (Cadastrar, Consultar, Alterar e Excluir).",
+        "difficulty": "Fácil"
       },
       {
         "id": "logic-3",
@@ -45,7 +47,8 @@
           "E": "using"
         },
         "correct": "C",
-        "explanation": "A palavra reservada new instancia objetos em memória a partir de uma classe."
+        "explanation": "A palavra reservada new instancia objetos em memória a partir de uma classe.",
+        "difficulty": "Fácil"
       },
       {
         "id": "logic-4",
@@ -60,7 +63,8 @@
           "E": "Newtonsoft.Json"
         },
         "correct": "B",
-        "explanation": "O pacote MySql.Data fornece as classes de integração entre C# e MySQL."
+        "explanation": "O pacote MySql.Data fornece as classes de integração entre C# e MySQL.",
+        "difficulty": "Fácil"
       },
       {
         "id": "logic-5",
@@ -75,7 +79,8 @@
           "E": "public ExibirSaudacao(nome) Simulado de Lógica e Programação — 20 Questões Page 1 of 6 Nível 2 — Médio (Questões 6 a 10)"
         },
         "correct": "C",
-        "explanation": "Ordem correta em C#: visibilidade + retorno + nome + (tipo parâmetro)."
+        "explanation": "Ordem correta em C#: visibilidade + retorno + nome + (tipo parâmetro).",
+        "difficulty": "Fácil"
       },
       {
         "id": "logic-6",
@@ -90,7 +95,8 @@
           "E": "Erro de compilação"
         },
         "correct": "B",
-        "explanation": "(16 >= 18) é false; no operador &&, false && true resulta em false."
+        "explanation": "(16 >= 18) é false; no operador &&, false && true resulta em false.",
+        "difficulty": "Médio"
       },
       {
         "id": "logic-7",
@@ -105,7 +111,8 @@
           "E": "Obrigar todos os métodos a retornarem valores do tipo string."
         },
         "correct": "C",
-        "explanation": "Métodos get e set protegem atributos private e permitem validações."
+        "explanation": "Métodos get e set protegem atributos private e permitem validações.",
+        "difficulty": "Médio"
       },
       {
         "id": "logic-8",
@@ -120,7 +127,8 @@
           "E": "AdicionarEstoque.p(10);"
         },
         "correct": "A",
-        "explanation": "Como o método não é estático, instancia-se new Produto() e chama-se pelo objeto p."
+        "explanation": "Como o método não é estático, instancia-se new Produto() e chama-se pelo objeto p.",
+        "difficulty": "Médio"
       },
       {
         "id": "logic-9",
@@ -135,7 +143,8 @@
           "E": "DataGridView Simulado de Lógica e Programação — 20 Questões Page 2 of 6"
         },
         "correct": "C",
-        "explanation": "MySqlConnection gerencia e abre (.Open()) a conexão com o banco."
+        "explanation": "MySqlConnection gerencia e abre (.Open()) a conexão com o banco.",
+        "difficulty": "Médio"
       },
       {
         "id": "logic-10",
@@ -150,7 +159,8 @@
           "E": "Porque métodos public exigem sempre ponto decimal. Nível 3 — Difícil (Questões 11 a 15)"
         },
         "correct": "B",
-        "explanation": "Em C#, dividir int / int descarta as casas decimais; usar 3.0 força divisão real"
+        "explanation": "Em C#, dividir int / int descarta as casas decimais; usar 3.0 força divisão real",
+        "difficulty": "Médio"
       },
       {
         "id": "logic-11",
@@ -165,7 +175,8 @@
           "E": "private, string, double, char"
         },
         "correct": "C",
-        "explanation": "private restringe à própria classe, retorno string, parâmetros int id e string"
+        "explanation": "private restringe à própria classe, retorno string, parâmetros int id e string",
+        "difficulty": "Difícil"
       },
       {
         "id": "logic-12",
@@ -180,7 +191,8 @@
           "E": "string.Format() sem abrir conexão."
         },
         "correct": "B",
-        "explanation": "Comandos sem retorno de tabela (INSERT, UPDATE, DELETE) usam MySqlCommand."
+        "explanation": "Comandos sem retorno de tabela (INSERT, UPDATE, DELETE) usam MySqlCommand.",
+        "difficulty": "Difícil"
       },
       {
         "id": "logic-13",
@@ -195,7 +207,8 @@
           "E": "DB_EscolaCRUD não é o banco, e sim a tabela principal. Simulado de Lógica e Programação — 20 Questões Page 3 of 6"
         },
         "correct": "B",
-        "explanation": "database=DB_EscolaCRUD indica o banco; catch (MySqlException ex) captura"
+        "explanation": "database=DB_EscolaCRUD indica o banco; catch (MySqlException ex) captura",
+        "difficulty": "Difícil"
       },
       {
         "id": "logic-14",
@@ -210,7 +223,8 @@
           "E": "Erro de execução"
         },
         "correct": "B",
-        "explanation": "80 / (1,80 × 1,80) ≈ 24,69, que satisfaz >= 18.5 && < 24.9 (Peso normal)."
+        "explanation": "80 / (1,80 × 1,80) ≈ 24,69, que satisfaz >= 18.5 && < 24.9 (Peso normal).",
+        "difficulty": "Difícil"
       },
       {
         "id": "logic-15",
@@ -225,7 +239,8 @@
           "E": "Console.ReadLine() para converter SQL em int. Nível 4 — Muito Difícil (Questões 16 a 20)"
         },
         "correct": "A",
-        "explanation": "MySqlDataAdapter preenche um DataTable com os registros retornados pelo"
+        "explanation": "MySqlDataAdapter preenche um DataTable com os registros retornados pelo",
+        "difficulty": "Difícil"
       },
       {
         "id": "logic-16",
@@ -240,7 +255,8 @@
           "E": "35.0"
         },
         "correct": "C",
-        "explanation": "Valores entre 24,9 e 25,0 (como 24,95) falham nas condições anteriores e caem no else"
+        "explanation": "Valores entre 24,9 e 25,0 (como 24,95) falham nas condições anteriores e caem no else",
+        "difficulty": "Muito Difícil"
       },
       {
         "id": "logic-17",
@@ -255,7 +271,8 @@
           "E": "public string PodeResgatarDesconto(double valorCompra, bool clienteVip) { return \"true\"; }"
         },
         "correct": "B",
-        "explanation": "Usa tipo de retorno bool, parâmetros double e bool, e operador lógico || (OU)."
+        "explanation": "Usa tipo de retorno bool, parâmetros double e bool, e operador lógico || (OU).",
+        "difficulty": "Muito Difícil"
       },
       {
         "id": "logic-18",
@@ -270,7 +287,8 @@
           "E": "public int getAnoFabricacao() { return this.anoFabricacao; } Simulado de Lógica e Programação — 20 Questões Page 4 of 6"
         },
         "correct": "D",
-        "explanation": "getPlaca() promete retornar string, mas não tem return e atribui uma variável"
+        "explanation": "getPlaca() promete retornar string, mas não tem return e atribui uma variável",
+        "difficulty": "Muito Difícil"
       },
       {
         "id": "logic-19",
@@ -285,7 +303,8 @@
           "E": "O nome do banco de dados estar escrito errado na string de conexão."
         },
         "correct": "D",
-        "explanation": "Com serviço ativo, banco existente e credenciais compatíveis, conn.Open() funciona"
+        "explanation": "Com serviço ativo, banco existente e credenciais compatíveis, conn.Open() funciona",
+        "difficulty": "Muito Difícil"
       },
       {
         "id": "logic-20",
@@ -300,7 +319,8 @@
           "E": "Salvar os dados apenas na variável local do botão, sem usar a classe Conexao."
         },
         "correct": "A",
-        "explanation": "Após gravar com INSERT, o DataGridView é atualizado atribuindo o DataTable"
+        "explanation": "Após gravar com INSERT, o DataGridView é atualizado atribuindo o DataTable",
+        "difficulty": "Muito Difícil"
       }
     ]
   },
@@ -320,7 +340,8 @@
           "E": "Luminosos."
         },
         "correct": "C",
-        "explanation": "Meios translúcidos deixam a luz passar de modo irregular, dificultando a visão nítida."
+        "explanation": "Meios translúcidos deixam a luz passar de modo irregular, dificultando a visão nítida.",
+        "difficulty": "Fácil"
       },
       {
         "id": "physics-2",
@@ -335,7 +356,8 @@
           "E": "Objeto emissor de fótons por efeito fotoelétrico."
         },
         "correct": "A",
-        "explanation": "O livro não gera luz própria; ele reflete a luz da lanterna (fonte secundária)."
+        "explanation": "O livro não gera luz própria; ele reflete a luz da lanterna (fonte secundária).",
+        "difficulty": "Fácil"
       },
       {
         "id": "physics-3",
@@ -350,7 +372,8 @@
           "E": "Princípio da dualidade onda-partícula."
         },
         "correct": "C",
-        "explanation": "Sombras, penumbras e eclipses decorrem da propagação retilínea da luz."
+        "explanation": "Sombras, penumbras e eclipses decorrem da propagação retilínea da luz.",
+        "difficulty": "Fácil"
       },
       {
         "id": "physics-4",
@@ -365,7 +388,8 @@
           "E": "Núcleos atômicos."
         },
         "correct": "C",
-        "explanation": "Apenas elétrons se transferem entre corpos na eletrização comum."
+        "explanation": "Apenas elétrons se transferem entre corpos na eletrização comum.",
+        "difficulty": "Fácil"
       },
       {
         "id": "physics-5",
@@ -380,7 +404,8 @@
           "E": "Carga nula, pois a carga sempre se anula no atrito. Simulado de Física — Óptica e Eletrostática (20 Questões) Page 1 of 5 Nível 2 — Médio (Questões 6 a 10)"
         },
         "correct": "C",
-        "explanation": "No atrito, um corpo perde elétrons e o outro ganha os mesmos elétrons (módulos iguais,"
+        "explanation": "No atrito, um corpo perde elétrons e o outro ganha os mesmos elétrons (módulos iguais,",
+        "difficulty": "Fácil"
       },
       {
         "id": "physics-6",
@@ -395,7 +420,8 @@
           "E": "Da temperatura do ambiente ao redor."
         },
         "correct": "C",
-        "explanation": "A energia do fóton é proporcional apenas à sua frequência (intensidade define a"
+        "explanation": "A energia do fóton é proporcional apenas à sua frequência (intensidade define a",
+        "difficulty": "Médio"
       },
       {
         "id": "physics-7",
@@ -410,7 +436,8 @@
           "E": "5 cm; virtual e menor."
         },
         "correct": "A",
-        "explanation": "i / o = p′ / p ⇒  i / 15 = 0,20 / 30 ⇒  i = 0,10 m = 10 cm. Em câmara escura, a imagem é real"
+        "explanation": "i / o = p′ / p ⇒  i / 15 = 0,20 / 30 ⇒  i = 0,10 m = 10 cm. Em câmara escura, a imagem é real",
+        "difficulty": "Médio"
       },
       {
         "id": "physics-8",
@@ -425,7 +452,8 @@
           "E": "6,6 m"
         },
         "correct": "B",
-        "explanation": "Nova distância ao espelho: 2,5 − 0,8 = 1,7 m. Distância objeto–imagem: 2 × 1,7 = 3,4 m."
+        "explanation": "Nova distância ao espelho: 2,5 − 0,8 = 1,7 m. Distância objeto–imagem: 2 × 1,7 = 3,4 m.",
+        "difficulty": "Médio"
       },
       {
         "id": "physics-9",
@@ -440,7 +468,8 @@
           "E": "+12 μC"
         },
         "correct": "C",
-        "explanation": "Qfinal = (10 − 4 + 6) / 3 = 12 / 3 = +4 μC em cada esfera."
+        "explanation": "Qfinal = (10 − 4 + 6) / 3 = 12 / 3 = +4 μC em cada esfera.",
+        "difficulty": "Médio"
       },
       {
         "id": "physics-10",
@@ -455,7 +484,8 @@
           "E": "Com o mesmo módulo de carga do bastão e sinal negativo. Simulado de Física — Óptica e Eletrostática (20 Questões) Page 2 of 5 Nível 3 — Difícil (Questões 11 a 15)"
         },
         "correct": "C",
-        "explanation": "O indutor negativo repele elétrons para a Terra. Desligar o terra antes mantém a esfera"
+        "explanation": "O indutor negativo repele elétrons para a Terra. Desligar o terra antes mantém a esfera",
+        "difficulty": "Médio"
       },
       {
         "id": "physics-11",
@@ -470,7 +500,8 @@
           "E": "A velocidade da luz no vácuo varia de acordo com a cor."
         },
         "correct": "C",
-        "explanation": "Cada cor tem frequência própria, resultando em índice de refração e desvio diferentes no"
+        "explanation": "Cada cor tem frequência própria, resultando em índice de refração e desvio diferentes no",
+        "difficulty": "Difícil"
       },
       {
         "id": "physics-12",
@@ -485,7 +516,8 @@
           "E": "9,6 m"
         },
         "correct": "D",
-        "explanation": "Semelhança de triângulos: H / 6,0 = 1,6 / 1,2 ⇒  H = 8,0 m."
+        "explanation": "Semelhança de triângulos: H / 6,0 = 1,6 / 1,2 ⇒  H = 8,0 m.",
+        "difficulty": "Difícil"
       },
       {
         "id": "physics-13",
@@ -500,7 +532,8 @@
           "E": "0 μC, +3,0 μC e +3,0 μC"
         },
         "correct": "A",
-        "explanation": "1º (A e B): (0 + 8)/2 = +4 μC cada. 2º (A e C): (4 − 2)/2 = +1 μC cada. Final: A=+1, B=+4,"
+        "explanation": "1º (A e B): (0 + 8)/2 = +4 μC cada. 2º (A e C): (4 − 2)/2 = +1 μC cada. Final: A=+1, B=+4,",
+        "difficulty": "Difícil"
       },
       {
         "id": "physics-14",
@@ -515,7 +548,8 @@
           "E": "9,0 N"
         },
         "correct": "C",
-        "explanation": "F = 9×109 × (4×10−6 × 9×10−6) / 0,09 = 324×10−3 / 0,09 = 3,6 N."
+        "explanation": "F = 9×109 × (4×10−6 × 9×10−6) / 0,09 = 324×10−3 / 0,09 = 3,6 N.",
+        "difficulty": "Difícil"
       },
       {
         "id": "physics-15",
@@ -530,7 +564,8 @@
           "E": "F / 2 Simulado de Física — Óptica e Eletrostática (20 Questões) Page 3 of 5 Nível 4 — Muito Difícil (Questões 16 a 20)"
         },
         "correct": "B",
-        "explanation": "F′ = (3 × 4) / 22 × F = (12 / 4) F = 3F."
+        "explanation": "F′ = (3 × 4) / 22 × F = (12 / 4) F = 3F.",
+        "difficulty": "Difícil"
       },
       {
         "id": "physics-16",
@@ -545,7 +580,8 @@
           "E": "1,80 m e 0 m"
         },
         "correct": "A",
-        "explanation": "Altura mínima = 1,80 / 2 = 0,90 m. Borda inferior = metade da altura dos olhos = 1,68 / 2 ="
+        "explanation": "Altura mínima = 1,80 / 2 = 0,90 m. Borda inferior = metade da altura dos olhos = 1,68 / 2 =",
+        "difficulty": "Muito Difícil"
       },
       {
         "id": "physics-17",
@@ -560,7 +596,8 @@
           "E": "4,6 × 105 km"
         },
         "correct": "B",
-        "explanation": "RS / dS = r / h ⇒  RS = (0,023 / 5,0) × 1,5×108 = 6,9×105 km."
+        "explanation": "RS / dS = r / h ⇒  RS = (0,023 / 5,0) × 1,5×108 = 6,9×105 km.",
+        "difficulty": "Muito Difícil"
       },
       {
         "id": "physics-18",
@@ -575,7 +612,8 @@
           "E": "1,50 N"
         },
         "correct": "B",
-        "explanation": "A e B: (10−2)/2 = +4 μC. B e C: (4+6)/2 = +5 μC. F = 9×109×(4×10−6×5×10−6)/0,36 ="
+        "explanation": "A e B: (10−2)/2 = +4 μC. B e C: (4+6)/2 = +5 μC. F = 9×109×(4×10−6×5×10−6)/0,36 =",
+        "difficulty": "Muito Difícil"
       },
       {
         "id": "physics-19",
@@ -590,7 +628,8 @@
           "E": "0,9 m"
         },
         "correct": "D",
-        "explanation": "d2 = 9×109×(16×10−12) / 0,4 = 0,144 / 0,4 = 0,36 ⇒  d = 0,6 m."
+        "explanation": "d2 = 9×109×(16×10−12) / 0,4 = 0,144 / 0,4 = 0,36 ⇒  d = 0,6 m.",
+        "difficulty": "Muito Difícil"
       },
       {
         "id": "physics-20",
@@ -605,7 +644,8 @@
           "E": "I, II, III e IV."
         },
         "correct": "B",
-        "explanation": "I, II e III corretas (vidro fica + e teflon fica −, atraindo-se). IV falsa: náilon fica + e isopor"
+        "explanation": "I, II e III corretas (vidro fica + e teflon fica −, atraindo-se). IV falsa: náilon fica + e isopor",
+        "difficulty": "Muito Difícil"
       }
     ]
   },
@@ -625,7 +665,8 @@
           "E": "(2, -4) e 2"
         },
         "correct": "B",
-        "explanation": "x = 3 − 5 = −2; y = 5 − 9 = −4. Distância ao eixo x é |y| = |−4| = 4."
+        "explanation": "x = 3 − 5 = −2; y = 5 − 9 = −4. Distância ao eixo x é |y| = |−4| = 4.",
+        "difficulty": "Fácil"
       },
       {
         "id": "math-2",
@@ -640,7 +681,8 @@
           "E": "(-10, 10)"
         },
         "correct": "A",
-        "explanation": "M = ((−6+4)/2, (8−2)/2) = (−1, 3)."
+        "explanation": "M = ((−6+4)/2, (8−2)/2) = (−1, 3).",
+        "difficulty": "Fácil"
       },
       {
         "id": "math-3",
@@ -655,7 +697,8 @@
           "E": "25"
         },
         "correct": "C",
-        "explanation": "d = √((4−1)2 + (6−2)2) = √(9 + 16) = √25 = 5."
+        "explanation": "d = √((4−1)2 + (6−2)2) = √(9 + 16) = √25 = 5.",
+        "difficulty": "Fácil"
       },
       {
         "id": "math-4",
@@ -670,7 +713,8 @@
           "E": "(4, 2)"
         },
         "correct": "A",
-        "explanation": "G = ((−2+5+3)/3, (1+7+4)/3) = (6/3, 12/3) = (2, 4)."
+        "explanation": "G = ((−2+5+3)/3, (1+7+4)/3) = (6/3, 12/3) = (2, 4).",
+        "difficulty": "Fácil"
       },
       {
         "id": "math-5",
@@ -685,7 +729,8 @@
           "E": "8 Simulado de Geometria Analítica — 20 Questões Page 1 of 5 Nível 2 — Médio (Questões 6 a 10)"
         },
         "correct": "C",
-        "explanation": "m = (11 − 3) / (6 − 2) = 8 / 4 = 2."
+        "explanation": "m = (11 − 3) / (6 − 2) = 8 / 4 = 2.",
+        "difficulty": "Fácil"
       },
       {
         "id": "math-6",
@@ -700,7 +745,8 @@
           "E": "(-2, -1)"
         },
         "correct": "C",
-        "explanation": "(2+xB)/2 = 6 ⇒  xB = 10; (3+yB)/2 = 7 ⇒  yB = 11."
+        "explanation": "(2+xB)/2 = 6 ⇒  xB = 10; (3+yB)/2 = 7 ⇒  yB = 11.",
+        "difficulty": "Médio"
       },
       {
         "id": "math-7",
@@ -715,7 +761,8 @@
           "E": "3"
         },
         "correct": "B",
-        "explanation": "Inclinação de BC é (9−5)/(4−2) = 2. Logo (5−1)/(2−k) = 2 ⇒  4 = 4 − 2k ⇒  k = 0."
+        "explanation": "Inclinação de BC é (9−5)/(4−2) = 2. Logo (5−1)/(2−k) = 2 ⇒  4 = 4 − 2k ⇒  k = 0.",
+        "difficulty": "Médio"
       },
       {
         "id": "math-8",
@@ -730,7 +777,8 @@
           "E": "−3x − y − 1 = 0"
         },
         "correct": "A",
-        "explanation": "m = (8−2)/(3−1) = 3. y − 2 = 3(x − 1) ⇒  3x − y − 1 = 0."
+        "explanation": "m = (8−2)/(3−1) = 3. y − 2 = 3(x − 1) ⇒  3x − y − 1 = 0.",
+        "difficulty": "Médio"
       },
       {
         "id": "math-9",
@@ -745,7 +793,8 @@
           "E": "C(-2, -3) e r = 3"
         },
         "correct": "B",
-        "explanation": "C = (4/2, −6/2) = (2, −3). r2 = 22 + (−3)2 − (−3) = 4 + 9 + 3 = 16 ⇒  r = 4."
+        "explanation": "C = (4/2, −6/2) = (2, −3). r2 = 22 + (−3)2 − (−3) = 4 + 9 + 3 = 16 ⇒  r = 4.",
+        "difficulty": "Médio"
       },
       {
         "id": "math-10",
@@ -760,7 +809,8 @@
           "E": "y = 2x − 3 Simulado de Geometria Analítica — 20 Questões Page 2 of 5 Nível 3 — Difícil (Questões 11 a 15)"
         },
         "correct": "A",
-        "explanation": "r: y = 2x − 3 (m = 2). Paralela por (1, 5): y − 5 = 2(x − 1) ⇒  y = 2x + 3."
+        "explanation": "r: y = 2x − 3 (m = 2). Paralela por (1, 5): y − 5 = 2(x − 1) ⇒  y = 2x + 3.",
+        "difficulty": "Médio"
       },
       {
         "id": "math-11",
@@ -775,7 +825,8 @@
           "E": "6"
         },
         "correct": "C",
-        "explanation": "(x−1)2 + 4 = (x−5)2 + 16 ⇒  −2x + 5 = −10x + 41 ⇒  8x = 36 ⇒  x = 4,5."
+        "explanation": "(x−1)2 + 4 = (x−5)2 + 16 ⇒  −2x + 5 = −10x + 41 ⇒  8x = 36 ⇒  x = 4,5.",
+        "difficulty": "Difícil"
       },
       {
         "id": "math-12",
@@ -790,7 +841,8 @@
           "E": "x + 2y + 8 = 0"
         },
         "correct": "A",
-        "explanation": "r tem m = 2 ⇒  perpendicular tem m = −1/2. y − 2 = −(1/2)(x − 4) ⇒  x + 2y − 8 = 0."
+        "explanation": "r tem m = 2 ⇒  perpendicular tem m = −1/2. y − 2 = −(1/2)(x − 4) ⇒  x + 2y − 8 = 0.",
+        "difficulty": "Difícil"
       },
       {
         "id": "math-13",
@@ -805,7 +857,8 @@
           "E": "32"
         },
         "correct": "B",
-        "explanation": "Base AB = 4 (de x=1 a x=5 na altura y=2) e altura = 8 − 2 = 6. Área = (4×6)/2 = 12"
+        "explanation": "Base AB = 4 (de x=1 a x=5 na altura y=2) e altura = 8 − 2 = 6. Área = (4×6)/2 = 12",
+        "difficulty": "Difícil"
       },
       {
         "id": "math-14",
@@ -820,7 +873,8 @@
           "E": "11"
         },
         "correct": "D",
-        "explanation": "(8−2)2 + (y−1)2 = 100 ⇒  (y−1)2 = 64 ⇒  y − 1 = ±8. Como y > 0, y = 9."
+        "explanation": "(8−2)2 + (y−1)2 = 100 ⇒  (y−1)2 = 64 ⇒  y − 1 = ±8. Como y > 0, y = 9.",
+        "difficulty": "Difícil"
       },
       {
         "id": "math-15",
@@ -835,7 +889,8 @@
           "E": "x2 + y2 = 32 Simulado de Geometria Analítica — 20 Questões Page 3 of 5 Nível 4 — Muito Difícil (Questões 16 a 20)"
         },
         "correct": "A",
-        "explanation": "Centro C = ((2+6)/2, (6+2)/2) = (4, 4). r2 = (6−4)2 + (2−4)2 = 4 + 4 = 8."
+        "explanation": "Centro C = ((2+6)/2, (6+2)/2) = (4, 4). r2 = (6−4)2 + (2−4)2 = 4 + 4 = 8.",
+        "difficulty": "Difícil"
       },
       {
         "id": "math-16",
@@ -850,7 +905,8 @@
           "E": "x + 2y − 8 = 0"
         },
         "correct": "A",
-        "explanation": "Somando r e s: 3x − 6 = 0 ⇒  x = 2, y = 3 ⇒  P(2,3). Perpendicular a r (m=−1) tem"
+        "explanation": "Somando r e s: 3x − 6 = 0 ⇒  x = 2, y = 3 ⇒  P(2,3). Perpendicular a r (m=−1) tem",
+        "difficulty": "Muito Difícil"
       },
       {
         "id": "math-17",
@@ -865,7 +921,8 @@
           "E": "4 e (x − 2)2 + (y − 1,5)2 = 4"
         },
         "correct": "A",
-        "explanation": "Eixos: A(3, 0) e B(0, 4). Distância = 5 ⇒  raio = 2,5 ⇒  r2 = 6,25. Centro = (1,5; 2)."
+        "explanation": "Eixos: A(3, 0) e B(0, 4). Distância = 5 ⇒  raio = 2,5 ⇒  r2 = 6,25. Centro = (1,5; 2).",
+        "difficulty": "Muito Difícil"
       },
       {
         "id": "math-18",
@@ -880,7 +937,8 @@
           "E": "4.000"
         },
         "correct": "B",
-        "explanation": "Pelo método de cadarço (determinante), |D| = 38 ⇒  Área no plano = 19. Como escala"
+        "explanation": "Pelo método de cadarço (determinante), |D| = 38 ⇒  Área no plano = 19. Como escala",
+        "difficulty": "Muito Difícil"
       },
       {
         "id": "math-19",
@@ -895,7 +953,8 @@
           "E": "x2 + y2 − 3x + 2y − 12 = 0"
         },
         "correct": "A",
-        "explanation": "Centro C(3, −2). r2 = (6−3)2 + (2+2)2 = 9 + 16 = 25. (x−3)2+(y+2)2=25 ⇒"
+        "explanation": "Centro C(3, −2). r2 = (6−3)2 + (2+2)2 = 9 + 16 = 25. (x−3)2+(y+2)2=25 ⇒",
+        "difficulty": "Muito Difícil"
       },
       {
         "id": "math-20",
@@ -910,7 +969,8 @@
           "E": "5 Simulado de Geometria Analítica — 20 Questões Page 4 of 5"
         },
         "correct": "B",
-        "explanation": "d(P, r) = |3(2) + 4(3) − 8| / √(32 + 42) = |6 + 12 − 8| / 5 = 10 / 5 = 2."
+        "explanation": "d(P, r) = |3(2) + 4(3) − 8| / √(32 + 42) = |6 + 12 − 8| / 5 = 10 / 5 = 2.",
+        "difficulty": "Muito Difícil"
       }
     ]
   },
@@ -929,7 +989,8 @@
           "D": "\"undefined\""
         },
         "correct": "B",
-        "explanation": "Tudo entre aspas é do tipo primitivo \"string\"."
+        "explanation": "Tudo entre aspas é do tipo primitivo \"string\".",
+        "difficulty": "Fácil"
       },
       {
         "id": "javascript-2",
@@ -943,7 +1004,8 @@
           "D": "fixed"
         },
         "correct": "B",
-        "explanation": "let permite reatribuição e tem escopo de bloco { }."
+        "explanation": "let permite reatribuição e tem escopo de bloco { }.",
+        "difficulty": "Fácil"
       },
       {
         "id": "javascript-3",
@@ -957,7 +1019,8 @@
           "D": "undefined"
         },
         "correct": "C",
-        "explanation": "O operador + com uma string realiza concatenação (\"205\")."
+        "explanation": "O operador + com uma string realiza concatenação (\"205\").",
+        "difficulty": "Fácil"
       },
       {
         "id": "javascript-4",
@@ -971,7 +1034,8 @@
           "D": ".trim()"
         },
         "correct": "C",
-        "explanation": ".push() insere um ou mais itens no final do array."
+        "explanation": ".push() insere um ou mais itens no final do array.",
+        "difficulty": "Fácil"
       },
       {
         "id": "javascript-5",
@@ -985,7 +1049,8 @@
           "D": "document.querySelectorID() Simulado de JavaScript — 20 Questões Page 1 of 7 Nível 2 — Médio (Questões 6 a 10)"
         },
         "correct": "A",
-        "explanation": "document.getElementById() seleciona pelo id exclusivo (sem #)."
+        "explanation": "document.getElementById() seleciona pelo id exclusivo (sem #).",
+        "difficulty": "Fácil"
       },
       {
         "id": "javascript-6",
@@ -999,7 +1064,8 @@
           "D": "NaN e false"
         },
         "correct": "B",
-        "explanation": "- converte para número (10); === compara valor e tipo (\"15\" === 15"
+        "explanation": "- converte para número (10); === compara valor e tipo (\"15\" === 15",
+        "difficulty": "Médio"
       },
       {
         "id": "javascript-7",
@@ -1013,7 +1079,8 @@
           "D": "Falta chamar return taxa; antes do console.log."
         },
         "correct": "A",
-        "explanation": "const impede reatribuição e lança TypeError; use let para variáveis"
+        "explanation": "const impede reatribuição e lança TypeError; use let para variáveis",
+        "difficulty": "Médio"
       },
       {
         "id": "javascript-8",
@@ -1027,7 +1094,8 @@
           "D": "undefined"
         },
         "correct": "C",
-        "explanation": "return devolve 12 e encerra a função imediatamente antes do"
+        "explanation": "return devolve 12 e encerra a função imediatamente antes do",
+        "difficulty": "Médio"
       },
       {
         "id": "javascript-9",
@@ -1041,7 +1109,8 @@
           "D": "document.getElementById(\"escondido\")"
         },
         "correct": "B",
-        "explanation": ".classList.toggle() adiciona a classe se não existir ou remove se já"
+        "explanation": ".classList.toggle() adiciona a classe se não existir ou remove se já",
+        "difficulty": "Médio"
       },
       {
         "id": "javascript-10",
@@ -1055,7 +1124,8 @@
           "D": "{\"nome\": \"Lucas\", \"idade\": 18} Simulado de JavaScript — 20 Questões Page 2 of 7 Nível 3 — Difícil (Questões 11 a 15)"
         },
         "correct": "D",
-        "explanation": "JSON válido exige aspas duplas nas chaves/textos e não aceita vírgula final."
+        "explanation": "JSON válido exige aspas duplas nas chaves/textos e não aceita vírgula final.",
+        "difficulty": "Médio"
       },
       {
         "id": "javascript-11",
@@ -1069,7 +1139,8 @@
           "D": "Gera erro de redeclaração (SyntaxError)"
         },
         "correct": "B",
-        "explanation": "O let x = 25 interno só vale dentro do bloco if; fora dele vale 10."
+        "explanation": "O let x = 25 interno só vale dentro do bloco if; fora dele vale 10.",
+        "difficulty": "Difícil"
       },
       {
         "id": "javascript-12",
@@ -1083,7 +1154,8 @@
           "D": "[\"B\", \"C\", \"D\", \"E\"]"
         },
         "correct": "B",
-        "explanation": "const impede reatribuir a variável, mas permite mutar o array: tira \"A\","
+        "explanation": "const impede reatribuir a variável, mas permite mutar o array: tira \"A\",",
+        "difficulty": "Difícil"
       },
       {
         "id": "javascript-13",
@@ -1097,7 +1169,8 @@
           "D": "\"12a.345-678/90\""
         },
         "correct": "A",
-        "explanation": "\\D remove não dígitos, .slice(0, 11) corta nos 11 primeiros e os"
+        "explanation": "\\D remove não dígitos, .slice(0, 11) corta nos 11 primeiros e os",
+        "difficulty": "Difícil"
       },
       {
         "id": "javascript-14",
@@ -1111,7 +1184,8 @@
           "D": "localStorage.setItem(\"aluna\", obj) e localStorage.getItem(\"aluna\").toObject()"
         },
         "correct": "A",
-        "explanation": "JSON.stringify() converte para string ao salvar; JSON.parse()"
+        "explanation": "JSON.stringify() converte para string ao salvar; JSON.parse()",
+        "difficulty": "Difícil"
       },
       {
         "id": "javascript-15",
@@ -1125,7 +1199,8 @@
           "D": "form.addEventListener(\"input\", (e) => { e.preventDefault(); email.innerHTML = \"\"; }); Nível 4 — Muito Difícil (Questões 16 a 20)"
         },
         "correct": "A",
-        "explanation": "e.preventDefault() evita recarregar no evento \"submit\" e"
+        "explanation": "e.preventDefault() evita recarregar no evento \"submit\" e",
+        "difficulty": "Difícil"
       },
       {
         "id": "javascript-16",
@@ -1139,7 +1214,8 @@
           "D": "NaN, \"number\", true"
         },
         "correct": "B",
-        "explanation": "\"10\" - \"2\" dá 8; 8 + \"3\" concatena para \"83\" (\"string\")."
+        "explanation": "\"10\" - \"2\" dá 8; 8 + \"3\" concatena para \"83\" (\"string\").",
+        "difficulty": "Muito Difícil"
       },
       {
         "id": "javascript-17",
@@ -1153,7 +1229,8 @@
           "D": " btnFechar.addEventListener(\"keydown\", (e) => { if (e.key === \"Escape\") overlay.classList.delete(\"aberto\"); });"
         },
         "correct": "A",
-        "explanation": "e.target === overlay evita fechar ao clicar no conteúdo interno, e"
+        "explanation": "e.target === overlay evita fechar ao clicar no conteúdo interno, e",
+        "difficulty": "Muito Difícil"
       },
       {
         "id": "javascript-18",
@@ -1167,7 +1244,8 @@
           "D": "\"31 98888-7777\" e \"31 3333-4444\""
         },
         "correct": "A",
-        "explanation": "A âncora $ em (\\d)(\\d{4})$ fixa os 4 últimos dígitos, atendendo 10 e"
+        "explanation": "A âncora $ em (\\d)(\\d{4})$ fixa os 4 últimos dígitos, atendendo 10 e",
+        "difficulty": "Muito Difícil"
       },
       {
         "id": "javascript-19",
@@ -1181,7 +1259,8 @@
           "D": " const carrinho = JSON.stringify(localStorage.getItem(\"carrinho\")) || []; carrinho.push({ item: \"Teclado\", preco: 120 }); localStorage.setItem(\"carrinho\", JSON.parse(carrinho)); Simulado de JavaScript — 20 Questões Page 5 of 7"
         },
         "correct": "A",
-        "explanation": "O operador || [] previne erro quando getItem retorna null,"
+        "explanation": "O operador || [] previne erro quando getItem retorna null,",
+        "difficulty": "Muito Difícil"
       },
       {
         "id": "javascript-20",
@@ -1195,7 +1274,8 @@
           "D": "SyntaxError ao tentar rodar JSON.parse(null)"
         },
         "correct": "B",
-        "explanation": "getItem de chave inexistente retorna null (JSON.parse(null) é"
+        "explanation": "getItem de chave inexistente retorna null (JSON.parse(null) é",
+        "difficulty": "Muito Difícil"
       }
     ]
   }
